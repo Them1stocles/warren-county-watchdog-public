@@ -857,6 +857,15 @@
       ],
       "evidence": [
         {
+          "title": "October 27 Water & Wastewater Committee minutes",
+          "locator": "PDF page 1, Action Items, b",
+          "url": "https://www.mcminnvilletn.gov/20261027%20Water%20Wastewater%20Committee.pdf?t=202611031036440#page=1",
+          "sha256": "1400551c6ad12ab6d95597686752f6c7fe8f17e25875788d80b97e62df249a8e",
+          "date": "2026-12-07T23:12:14+00:00",
+          "observation": "The committee voted to recommend the low bidder, Applied Industrial Technologies, Inc., to the full board. The minute distinguishes referral from final board action.",
+          "limitation": "Look for the signed order, ledger and receiving or grant records to establish the outcome."
+        },
+        {
           "title": "November 10 city packet",
           "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=6",
           "locator": "PDF page 6, proposed Resolution 2026-46",
@@ -2394,6 +2403,69 @@
         }
       ],
       "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-southern-gate",
+      "title": "Trace the gate purchase and grant reimbursement",
+      "question": "Who received the gate order and payment, did the city receive its grant reimbursement, and when was the gate accepted?",
+      "owner": "City contracts investigator",
+      "custodian": "Water & Wastewater and City Finance",
+      "evidence_standard": "Match the committee motion and any full-board action to the exact contracting party and signed order. Join the invoice and city payment to a receiving or installation report. Check the grant deposit and fund separately against the $5,000 expected reimbursement.",
+      "request_draft": "Please point me to existing records for the October 27 Water & Wastewater gate purchase, including the accepted supplier order, approved invoice, payment entry, installation or receiving report, grant award and reimbursement entry.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "gate",
+            "grant"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "gate",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "October 27 Water & Wastewater Committee minutes",
+          "locator": "PDF page 1, Action Items, c",
+          "url": "https://www.mcminnvilletn.gov/20261027%20Water%20Wastewater%20Committee.pdf?t=202611031036440#page=1",
+          "sha256": "1400551c6ad12ab6d95597686752f6c7fe8f17e25875788d80b97e62df249a8e",
+          "date": "2026-12-07T23:12:14+00:00",
+          "observation": "The committee carried a motion to accept Southern Gate & Fence’s bid of $14,340 for a gate, with $5,000 reimbursable by grant. The recorded motion does not specify referral to the full board.",
+          "limitation": "Look for the signed order, ledger and receiving or grant records to establish the outcome."
+        },
+        {
+          "title": "October 27 Water & Wastewater Committee packet",
+          "locator": "PDF page 22, proposed motion and financial impact",
+          "url": "https://www.mcminnvilletn.gov/10%2027%202026%20Committee%20Agenda%20Packet.pdf?t=202610231106500#page=22",
+          "sha256": "1d4df316137f96aa74796b24fbfe317a9d91ea660712bbea6369087e5c7c7722",
+          "date": "2026-12-07T23:12:20+00:00",
+          "observation": "The staff proposal called for referral to the full board and projected a $9,340 net cost after a $5,000 grant. Payment, grant receipt and installation require separate records.",
+          "limitation": "Look for the signed order, ledger and receiving or grant records to establish the outcome."
+        }
+      ]
     }
   ]
 }

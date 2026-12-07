@@ -14,6 +14,7 @@ assets/issues/edupoint.png
 assets/issues/engine-procurement.png
 assets/issues/ford-of-murfreesboro.png
 assets/issues/foster-and-foster.png
+assets/issues/independent-southern-gate.png
 assets/issues/instructure.png
 assets/issues/last-outlaws.png
 assets/issues/magness-drive.png
@@ -41,6 +42,7 @@ contractors/ecco-ride/index.html
 contractors/edupoint/index.html
 contractors/ford-of-murfreesboro/index.html
 contractors/foster-and-foster/index.html
+contractors/independent-southern-gate/index.html
 contractors/index.html
 contractors/instructure/index.html
 contractors/last-outlaws/index.html
