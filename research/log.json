@@ -3203,7 +3203,356 @@
       "extractor_version": "2026-12-07.2",
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47942467607/attempts/1"
+    },
+    {
+      "id": "county-bid-followup-0002",
+      "sequence": 2,
+      "task_id": "county-bid-followup",
+      "checked_at": "2026-12-07T23:28:36Z",
+      "owner": "County audit investigator",
+      "status": "waiting_for_record",
+      "summary": "The scoped checks did not locate a passage satisfying the search criteria. The task stays open for recheck.",
+      "registry_digest": "dae52615e5b6cbf528f9e9555e6581fc8b4993be33b65224544c9a61a7f94b42",
+      "consecutive_failures": 0,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-21T23:28:36Z",
+      "sources": [
+        {
+          "source_id": "state-audits",
+          "title": "Comptroller · county audit report catalog",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "checked_at": "2026-12-07T23:28:36Z",
+          "status": "checked",
+          "locator": "Warren County link in the county-by-county list",
+          "method": "Read Warren County’s listing and the FY2026 publication legend",
+          "sha256": "97aadef37c36144ead69c0a17a7dc07115ffedaf8f405689959db644232f96d0",
+          "detail": "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47944673254/attempts/1"
+    },
+    {
+      "id": "trace-baseline-1-0002",
+      "sequence": 2,
+      "task_id": "trace-baseline-1",
+      "checked_at": "2026-12-07T23:28:36Z",
+      "owner": "County oversight investigator",
+      "status": "waiting_for_record",
+      "summary": "The scoped checks did not locate a passage satisfying the search criteria. The task stays open for recheck.",
+      "registry_digest": "462eec6081e0ab20e2c8dd784727c0ff4d24e9483fe2509cdcfd05ab1472e235",
+      "consecutive_failures": 0,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-21T23:28:36Z",
+      "sources": [
+        {
+          "source_id": "county-bids",
+          "title": "County procurement notices and awards",
+          "url": "https://www.warrencountytn.gov/government/bid_opportunities/index.php",
+          "checked_at": "2026-12-07T23:28:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "38d392e50611fc21ac06f2a346ee7373cbd0ac1841e3fcd7b284a3d25b141ae5",
+          "detail": "0 eligible document links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "audit-catalog",
+          "title": "Comptroller Warren-specific FY2026 audit marker",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "checked_at": "2026-12-07T23:28:36Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Read Warren County’s listing and the FY2026 publication legend",
+          "sha256": "97aadef37c36144ead69c0a17a7dc07115ffedaf8f405689959db644232f96d0",
+          "detail": "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47944673254/attempts/1"
+    },
+    {
+      "id": "trace-baseline-1b-0002",
+      "sequence": 2,
+      "task_id": "trace-baseline-1b",
+      "checked_at": "2026-12-07T23:28:36Z",
+      "owner": "School payroll records investigator",
+      "status": "waiting_for_record",
+      "summary": "The scoped checks did not locate a passage satisfying the search criteria. The task stays open for recheck.",
+      "registry_digest": "8725c2f2aa091b33cfeccbbb13e27ea9ab334f2b1b4ed5ed8a6d3b7a439e90f2",
+      "consecutive_failures": 0,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-14T23:28:36Z",
+      "sources": [
+        {
+          "source_id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "checked_at": "2026-12-07T23:28:38Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "1f6c910e9959663a5bf47fe748d565b9303a192c81b6f95f565d2b2c49ede2dc",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "checked_at": "2026-12-07T23:28:39Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Read HTML text · check registered search terms",
+          "sha256": "e81187f1cde186adc813b3496ca6a9ab0da5b16ae05e010f6b42f32d8ccaf26f",
+          "detail": "The required terms did not occur together on the registered web page."
+        },
+        {
+          "source_id": "audit-catalog",
+          "title": "Tennessee Comptroller, Warren County FY2026 audit entry",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "checked_at": "2026-12-07T23:28:36Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Read Warren County’s listing and the FY2026 publication legend",
+          "sha256": "97aadef37c36144ead69c0a17a7dc07115ffedaf8f405689959db644232f96d0",
+          "detail": "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
+        },
+        {
+          "source_id": "county-finance",
+          "title": "County Finance published schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-07T23:28:39Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "0 eligible document links matched the link terms; 0 selected."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47944673254/attempts/1"
+    },
+    {
+      "id": "trace-baseline-2-0002",
+      "sequence": 2,
+      "task_id": "trace-baseline-2",
+      "checked_at": "2026-12-07T23:28:36Z",
+      "owner": "Schools procurement investigator",
+      "status": "candidate_for_review",
+      "summary": "Source text matched the task’s search criteria. The evidence standard still requires editorial verification.",
+      "registry_digest": "eb46ae6a66235900071989fc14aa8c51687d3a71216e06b0626ccac2695517ca",
+      "consecutive_failures": 0,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-11T07:05:00Z",
+      "sources": [
+        {
+          "source_id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "checked_at": "2026-12-07T23:28:38Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "1f6c910e9959663a5bf47fe748d565b9303a192c81b6f95f565d2b2c49ede2dc",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "checked_at": "2026-12-07T23:28:39Z",
+          "status": "candidate",
+          "locator": "Official web page",
+          "method": "Read HTML text · check registered search terms",
+          "sha256": "e81187f1cde186adc813b3496ca6a9ab0da5b16ae05e010f6b42f32d8ccaf26f",
+          "detail": "The registered terms appear on the web page. A reviewer must verify the supporting record."
+        },
+        {
+          "source_id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-07T23:28:39Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "0 eligible document links matched the link terms; 0 selected."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47944673254/attempts/1"
+    },
+    {
+      "id": "trace-baseline-3-0002",
+      "sequence": 2,
+      "task_id": "trace-baseline-3",
+      "checked_at": "2026-12-07T23:28:36Z",
+      "owner": "County oversight investigator",
+      "status": "candidate_for_review",
+      "summary": "Source text matched the task’s search criteria. The evidence standard still requires editorial verification. Some sources could not be fully checked.",
+      "registry_digest": "57cc9ddb0171585a88532579a520ff37bf0f06480c31ba1c7d3b3da886c19843",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T05:28:36Z",
+      "sources": [
+        {
+          "source_id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-07T23:28:40Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/June%2023,%202025%20-%20Agenda.pdf",
+          "checked_at": "2026-12-07T23:28:36Z",
+          "status": "restricted",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources."
+        },
+        {
+          "source_id": "roster",
+          "title": "County Commission committees and appointment documents",
+          "url": "https://www.warrencountytn.gov/government/county_commission/committees.php",
+          "checked_at": "2026-12-07T23:28:42Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "2f26be816ab19899559fe9841e5b5b3be3b58a3a14262d94d64c5fce67ff43e9",
+          "detail": "0 eligible document links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "court-index",
+          "title": "County-linked Granicus meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "checked_at": "2026-12-07T23:28:43Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "ec2d52b52279566058c6de5c2564b9e8ec306fc20be05c2d1cf4d9a557e5deb4",
+          "detail": "64 eligible document links matched the link terms; 3 selected."
+        },
+        {
+          "source_id": "court-index",
+          "title": "County-linked Granicus meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "checked_at": "2026-12-07T23:28:44Z",
+          "status": "candidate",
+          "locator": "PDF page 23",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "3ccc875ac04ce4fa895c88ba326b490270b0f8615cb28ffa9fe2586554a3b1f1",
+          "detail": "The specified terms occur together. An editor must check the period, fund and meaning.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "court-index",
+          "title": "County-linked Granicus meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "checked_at": "2026-12-07T23:28:45Z",
+          "status": "candidate",
+          "locator": "PDF page 7, 17",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "0833d992a4dfff19d00da13c9d047a7925e6eb2747e5956c9bdf3490b6e82f17",
+          "detail": "The specified terms occur together. An editor must check the period, fund and meaning.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "court-index",
+          "title": "County-linked Granicus meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "checked_at": "2026-12-07T23:28:46Z",
+          "status": "candidate",
+          "locator": "PDF page 87",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "f007bbdec6e2c86cde0b148055607c8b71c1bb7f428053358fc3dc668e0293c4",
+          "detail": "The specified terms occur together. An editor must check the period, fund and meaning.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47944673254/attempts/1"
+    },
+    {
+      "id": "trace-baseline-7-0002",
+      "sequence": 2,
+      "task_id": "trace-baseline-7",
+      "checked_at": "2026-12-07T23:28:36Z",
+      "owner": "County oversight investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "7746e79f2f53e820a63efbf1793fda431f2610d39973bc8839c1c0d7abf5cf0e",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T05:28:36Z",
+      "sources": [
+        {
+          "source_id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-07T23:28:40Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/June%2023,%202025%20-%20Agenda.pdf",
+          "checked_at": "2026-12-07T23:28:36Z",
+          "status": "restricted",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources."
+        },
+        {
+          "source_id": "county-finance",
+          "title": "County Finance appropriations and disbursements",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-07T23:28:39Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "county-finance",
+          "title": "County Finance appropriations and disbursements",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-07T23:28:36Z",
+          "status": "restricted",
+          "locator": "Linked document from registered index",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47944673254/attempts/1"
     }
   ],
-  "as_of": "2026-12-07T23:15:22Z"
+  "as_of": "2026-12-07T23:28:36Z"
 }
