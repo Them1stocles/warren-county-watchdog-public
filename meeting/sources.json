@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"id":"city-board","jurisdiction":"city","role":"meeting","url":"https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php"},
+    {"id":"city-committees","jurisdiction":"city","role":"meeting","url":"https://www.mcminnvilletn.gov/city_government/agendas___minutes/agendas_and_minutes.php"},
+    {"id":"county-minutes","jurisdiction":"county","role":"county_years","url":"https://drive.google.com/drive/folders/1hKf_bVlq-sTZIvUIBPCFtO7N9LrJ2fgI","authority":"https://www.warrencountytn.gov/government/county_commission/index.php","official_folder":"1re_IsKTDF71M8Qih5RgGb9OonLRQlqwx"},
+    {"id":"school-board","jurisdiction":"schools","role":"meeting","url":"https://meeting.boeconnect.net/Public/Organization/3213"},
+    {"id":"city-bids","jurisdiction":"city","role":"procurement","url":"https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php"},
+    {"id":"city-finance","jurisdiction":"city","role":"finance","url":"https://www.mcminnvilletn.gov/departments/administration/finance/reports.php"}
+  ]
+}

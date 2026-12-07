@@ -1,0 +1,60 @@
+name: Review new government meetings
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 2,8,14,20 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: watchdog-private-meeting-ledger
+  cancel-in-progress: false
+jobs:
+  meeting-review:
+    if: github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify privacy of the research destination
+        run: |
+          set -eu
+          # An anonymous request must not be able to read the private repository.
+          test "$(curl -sS -o /dev/null --max-time 15 -w '%{http_code}' https://api.github.com/repos/Them1stocles/warren-county-watchdog-operations)" = 404
+          command -v pdftotext >/dev/null
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Them1stocles/warren-county-watchdog-operations
+          ref: main
+          path: private-store
+          ssh-key: ${{ secrets.WATCHDOG_MEETING_LEDGER_KEY }}
+          persist-credentials: false
+      - name: Check official records and follow up privately
+        run: |
+          set -eu
+          umask 077
+          python3 meeting/worker.py --state private-store/state.json --archive private-store/originals --reader research/runner.py >"$RUNNER_TEMP/meeting-check.txt" 2>&1 || { echo "Meeting check needs operator review."; exit 1; }
+      - name: Preserve private research receipts
+        env:
+          LEDGER_KEY: ${{ secrets.WATCHDOG_MEETING_LEDGER_KEY }}
+        run: |
+          set -eu
+          umask 077
+          cd private-store
+          case "$(git remote get-url origin)" in
+            git@github.com:Them1stocles/warren-county-watchdog-operations|git@github.com:Them1stocles/warren-county-watchdog-operations.git) ;;
+            *) exit 1 ;;
+          esac
+          git add -- state.json
+          if test -d originals; then git add -- originals; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='Watchdog research worker' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Preserve scheduled meeting research'
+          printf '%s\n' "$LEDGER_KEY" > "$RUNNER_TEMP/ledger-key"
+          unset LEDGER_KEY
+          trap 'unlink "$RUNNER_TEMP/ledger-key"' EXIT
+          echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/ledger-host"
+          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/ledger-key -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/ledger-host"
+          # A competing write is rejected. The next pass starts from remote main.
+          git push -q origin HEAD:main
