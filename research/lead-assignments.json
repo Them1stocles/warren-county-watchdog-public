@@ -1,0 +1,906 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "assignments": [
+    {
+      "lead_id": "party-16",
+      "task_id": "trace-party-16",
+      "title": "Wascon, Inc.",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Water & Wastewater and City Finance",
+      "question": "Verify accepted order, method, legal payee and receipt.",
+      "evidence_standard": "Join Resolution 2026-43 and the accepted Wascon order to the Hill Street station receiving or installation record, invoice and actual dated disbursement. Compare the authorization with the final cost.",
+      "award": "The full board approved $18,135.17 through Wascon for the Hill Street pump on October 13. Five members voted yes and two were absent.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "October 13 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=2",
+          "locator": "PDF page 2, Resolution 2026-43",
+          "observation": "Council voted five yes and two absent for the Wascon pump at $18,135.17. The vote does not show that the pump arrived.",
+          "date": "2026-12-07T23:07:00+00:00",
+          "sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000098322",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-5",
+      "task_id": "trace-party-5",
+      "title": "Applied Industrial Technologies",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Water & Wastewater and City Finance",
+      "question": "Match quotation 516098180 to invoice and dated registration. Distinguish Dixie affiliate.",
+      "evidence_standard": "Document board action on Resolution 2026-46. Join quote 516098180 to the exact order and legal payee, wastewater receiving or installation report and the paid ledger entry, including the fund and amount.",
+      "award": "The November 10 packet recommends Applied Industrial Technologies at $24,302.28 for quote 516098180. The city index listed the packet without adopted minutes for that date.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "November 10 city packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=6",
+          "locator": "PDF page 6, proposed Resolution 2026-46",
+          "observation": "The proposed resolution identifies quotation 516098180 for the wastewater plant’s Dodge gearbox at $24,302.28. Its authorization to issue a purchase order is in the proposed text.",
+          "date": "2026-12-07T23:07:04+00:00",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1"
+        },
+        {
+          "title": "City meeting index",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "locator": "Board of Mayor and Aldermen, 11/10/26 row",
+          "observation": "On the date checked, this row linked the packet and had no minutes link.",
+          "date": "2026-12-07T23:07:09+00:00",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 002128425 and 000008991",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-18",
+      "task_id": "trace-party-18",
+      "title": "Ford of Murfreesboro",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Fire Department and City Finance",
+      "question": "Match statewide award, vendor legal name, PO, delivery and payment.",
+      "evidence_standard": "Join Resolution 2026-42 and statewide contract 88762 to the fire truck order, fund ledger payment and dated receiving or fleet entry. Keep police and Water & Sewer trucks separate.",
+      "award": "On September 22 the board authorized $51,674.27 from Ford of Murfreesboro through SWC209 for a Fire Department F250.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "September 22 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2009%2022%202026.pdf#page=1",
+          "locator": "PDF page 1, Resolution 2026-42",
+          "observation": "The board voted six yes and one absent on the $51,674.27 fire vehicle purchase.",
+          "date": "2026-12-07T23:07:01+00:00",
+          "sha256": "87e25a9f28c674c0e2143a2b0bd7bcb18482d0282f968cb5d0a1c821009ca078"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000651417",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-17",
+      "task_id": "trace-party-17",
+      "title": "Axon",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": "camera-procurement",
+      "office": "McMinnville Police and City Finance",
+      "question": "Identify entity and cooperative contract, amendment and actual payments.",
+      "evidence_standard": "Join each June purchase and alleged October renewal to its own signed cooperative order, dated inventory receipt and actual installment disbursements. Exclude protected footage, serial details and personal data from publication.",
+      "award": "The city’s June 9 consent vote authorized the $38,456.50 Axon body-camera purchase through BuyBoard. A separate October renewal needs its own signed order.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "June 9 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=1",
+          "locator": "PDF page 1, consent agenda",
+          "observation": "Resolution 2026-32 approved the cooperative Axon purchase.",
+          "date": "2026-12-07T23:07:05+00:00",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=22",
+          "locator": "PDF page 22",
+          "observation": "The non-binding estimate lists an August 2026 installment of $7,691.30 before estimated tax. It does not document a payment.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T19:49:03+00:00"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000851426",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-15",
+      "task_id": "trace-party-15",
+      "title": "NAPA of McMinnville",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": "engine-procurement",
+      "office": "Water & Wastewater and City Finance",
+      "question": "Match quoted store to invoicing legal entity; track returned-core credit.",
+      "evidence_standard": "Match the committee decision, order and payee on the NAPA or competing Stowers quote to the installed replacement and invoice. Reconcile the core deposit, actual return credit and net disbursement.",
+      "award": "The November 24 bid tab lists NAPA as the lower bidder. The December 8 packet requests approval at $15,368.38 before a $2,500 core charge and possible $1,250 credit.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 8 Water and Sewer packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=18",
+          "locator": "PDF pages 18–19, staff memo and bidder table",
+          "observation": "The city records two bids and a possible core credit. The attachment is a recommendation.",
+          "date": "2026-12-07T23:07:03+00:00",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d"
+        },
+        {
+          "title": "Purchasing Solutions Alliance · historical NAPA roster",
+          "url": "https://psabuy.org/Portals/0/Contracts/20-201%20NAPA/Executed_DocuSign_PSA_Contract_20-201_Docusign.pdf?ver=2020-04-21-110521-233#page=252",
+          "locator": "PDF page 252",
+          "observation": "In 2020 this cooperative listed McMinnville Auto Parts Inc. at row KNO142. A 2026 city order or invoice must identify the actual vendor on this bid.",
+          "sha256": "41b4a987d5c5efad480f79fde0d68f63b95407887dba3da6cf118ab08e7f8b83",
+          "date": "2026-12-07T22:27:56+00:00"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000547477 and historical 000019228",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-19",
+      "task_id": "trace-party-19",
+      "title": "The Last Outlaws, Inc.",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Park Theater, Parks & Recreation and City Finance",
+      "question": "Verify agreement, guarantees, reimbursable cap and settlement.",
+      "evidence_standard": "Verify the December committee action and signed agreement for April 22, 2027. Match actual guarantee, event expenses, refunds and ticket settlement to the booked fund and evidence that the show occurred.",
+      "award": "The December 8 agenda seeks a BlackHawk performance agreement. The staff proposal includes a $17,500 guarantee and up to $2,250 in other costs.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 8 Parks & Recreation committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=3",
+          "locator": "PDF page 3, Park Theater proposal",
+          "observation": "Staff proposed an April 22, 2027 BlackHawk performance with a $17,500 guarantee, up to $2,250 in other show costs and $30,690 potential gross ticket revenue. The motion and vote fields are blank.",
+          "date": "2026-12-07T23:07:03+00:00",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d"
+        },
+        {
+          "title": "December 8 committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=6",
+          "locator": "PDF page 6, artist rider",
+          "observation": "The rider names Last Outlaws, Inc. Signing, payment and a completed performance remain to be documented.",
+          "date": "2026-12-07T23:07:03+00:00",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000570930",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-5",
+      "task_id": "trace-baseline-5",
+      "title": "Under-threshold purchases",
+      "jurisdiction": "City",
+      "group": "Oversight question",
+      "case_id": "engine-procurement",
+      "office": "City Recorder, Finance and purchasing departments",
+      "question": "Compare like purchases during the policy period with the bids, order and actual payments.",
+      "evidence_standard": "Verify the governing rule by date, class and approval stage. Reconcile the complete purchasing population to general ledger and disbursements, group like requirements by project and fiscal period, and check distinct scopes, emergencies, exemptions, credits and authorized approvals before drawing a conclusion.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "McMinnville municipal code",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=81",
+          "locator": "PDF page 81, §5-502",
+          "observation": "Start with the written purchasing classes, exceptions and definition of a purchase. Review the fund and aggregate provisions for the period."
+        },
+        {
+          "title": "October 13 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=2",
+          "locator": "PDF page 2, Resolution 2026-43",
+          "observation": "The full board approved the $18,135.17 pump purchase. The size of a purchase does not alone show which approval path was used.",
+          "date": "2026-12-07T23:07:00+00:00",
+          "sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-1",
+      "task_id": "trace-party-1",
+      "title": "Wholesalers Property Co., LLC",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": "magness-drive",
+      "office": "City Recorder, Finance and county Register of Deeds",
+      "question": "Match offer and deed to FL M24000003590 and DE 3142446. Check TN only for the applicable activity and date.",
+      "evidence_standard": "Match the signed buyer to its dated state filing, recorded grantee and exact parcel. Test the proposed Winsupply connection only with dated corporate or transaction records. Reconcile sale price, lien/ROW adjustments, fees, net settlement and city deposit.",
+      "award": "The buyer signed an $875,000 offer. A recorded conveyance and the city’s net proceeds remain open.",
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        },
+        {
+          "title": "Florida Division of Corporations · application and certificate",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ConvertTiffToPDF?documentNumber=M24000003590&storagePath=COR%5C2024%5C0322%5C25589231.Tif#page=1",
+          "locator": "PDF page 1",
+          "observation": "The Florida application package carries document number M24000003590. It does not establish ownership, Tennessee qualification or sale completion.",
+          "sha256": "edb793ec184763545478303a87ef20d0035026108660f08452d9635a3460cb70",
+          "date": "2026-12-07T19:34:01+00:00"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Business Entity Search, December 7 name-prefix check, including inactive filings",
+          "observation": "The checked name did not resolve the legal identity used in this transaction. A trade name, another legal form or a different jurisdiction could explain that result. The filing rules applicable to the specific activity remain to be verified.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-2",
+      "task_id": "trace-party-2",
+      "title": "Foster & Foster Realty, LLC",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": "magness-drive",
+      "office": "City Recorder and Finance",
+      "question": "Signed brokerage agreement, firm license, closing fees and exact legal name.",
+      "evidence_standard": "Match the broker on the listing agreement to the seller’s closing statement, the actual fee payee and ledger. Test the Foster & Foster Realty & Auction trade-name alternative against the firm license; distinguish the separately listed Shopping Center Group.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        },
+        {
+          "title": "Board of Mayor and Aldermen minutes, January 27",
+          "url": "https://www.mcminnvilletn.gov/Minutes%201%2027%202026.docx?t=202603061354580",
+          "locator": "Word paragraph 28",
+          "observation": "On January 27 the board approved an exclusive listing agreement with The Shopping Center Group, LLC. The vote table following Resolution 2026-07 records seven yes votes.",
+          "sha256": "69c134be2557dc9379bedc0506109e36421baad90dfab49373ff63de6701a0a0",
+          "date": "2026-12-07T20:57:05+00:00"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Business Entity Search, December 7 name-prefix check, including inactive filings",
+          "observation": "The checked name did not resolve the legal identity used in this transaction. A trade name, another legal form or a different jurisdiction could explain that result. The filing rules applicable to the specific activity remain to be verified.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-3",
+      "task_id": "trace-party-3",
+      "title": "Baker Realty Company",
+      "jurisdiction": "City",
+      "group": "Business check",
+      "case_id": "magness-drive",
+      "office": "City Recorder and Finance",
+      "question": "Read signature capacity or brokerage disclosure before attributing a role.",
+      "evidence_standard": "Compare the form’s printed name to a signed engagement, the license in force and the settlement disbursements. A same-name filing cannot identify this party.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "November 10 city packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=26",
+          "locator": "PDF page 26, form label",
+          "observation": "The printed form includes the name Baker Realty Company. The name alone does not identify a retained broker or a fee.",
+          "date": "2026-12-07T23:07:04+00:00",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000123362",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-4",
+      "task_id": "trace-baseline-4",
+      "title": "Magness Drive property disposition",
+      "jurisdiction": "City",
+      "group": "Oversight question",
+      "case_id": "magness-drive",
+      "office": "City Recorder and Finance; county Register of Deeds",
+      "question": "Match the offer to the authorized conveyance, recorded deed, settlement statement and deposit.",
+      "evidence_standard": "Compare the approved scope and method of sale with all dated offers, independent valuation and ROW description. Trace the executed conveyance, recorded deed, settlement expenses and deposited net proceeds.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        },
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=27",
+          "locator": "PDF page 27",
+          "observation": "The offer sets December 15, 2026 as the intended closing date and allows the parties to change it in writing. Section 6.A, lines 89–90.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-9",
+      "task_id": "trace-baseline-9",
+      "title": "Appointments and overlapping city roles",
+      "jurisdiction": "City",
+      "group": "Oversight question",
+      "case_id": null,
+      "office": "City Recorder and Board of Mayor and Aldermen",
+      "question": "Compare appointment dates, formal duties and approval authority with dated minutes and policies.",
+      "evidence_standard": "Compare the dated appointments and duties with the signature, independent approval and reconciliation on a specific transaction. Record delegations and independent controls before evaluating any overlap.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "City meeting index",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "locator": "Board of Mayor and Aldermen meeting records",
+          "observation": "The city lists dated board packets and minutes; verify particular officer duties and actual signatures in the relevant versions.",
+          "date": "2026-12-07T23:07:09+00:00",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-1",
+      "task_id": "trace-baseline-1",
+      "title": "County procurement",
+      "jurisdiction": "County",
+      "group": "Oversight question",
+      "case_id": "county-bid-audit",
+      "office": "County Finance and School Purchasing",
+      "question": "Compare the corrective action with the next audit and any new bid or award for the same category.",
+      "evidence_standard": "Check the subsequent audit and files for school roofing and insurance. Match bid exception or rebid, broker compensation, actual award, inspection and paid invoice. Keep corrected historical findings dated.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF page 195",
+          "observation": "The FY2024 audit reported a failure to solicit competitive bids for $933,953 in county and highway employee insurance and a $60,724 school roof project. Those figures describe purchases, not established losses.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T21:00:11+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-1b",
+      "task_id": "trace-baseline-1b",
+      "title": "School timekeeping",
+      "jurisdiction": "Schools",
+      "group": "Oversight question",
+      "case_id": "school-amendment",
+      "office": "School Finance and Board of Education",
+      "question": "Which dated record verifies the timekeeping correction, and what services does the separate contract amendment actually cover?",
+      "evidence_standard": "Compare the corrected FY2025 finding with the latest dated testing of payroll controls using aggregated results. Separately identify any signed amendment and exclude individual employee time records.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 audit marks FY2024 finding 2024-004 on school employee time records corrected. The schedule identifies no vendor connection to the amendment.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-2",
+      "task_id": "trace-baseline-2",
+      "title": "School consent and contracts",
+      "jurisdiction": "Schools",
+      "group": "Oversight question",
+      "case_id": "school-amendment",
+      "office": "Board of Education secretary and school Finance",
+      "question": "Match each consent item to the signed contract, delegated authority and adopted minutes.",
+      "evidence_standard": "For December 10 items 3.A–3.C match each motion and adopted minutes to delegation in force, signature and date on each agreement, amount and service receipt. A published agenda cannot establish a vote.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A–3.C, consent items",
+          "observation": "The agenda identifies executive minutes and contracts to be considered. It is a starting point for comparing delegated and board action.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-3",
+      "task_id": "trace-baseline-3",
+      "title": "County Commission meeting records and committee rosters",
+      "jurisdiction": "County",
+      "group": "Oversight question",
+      "case_id": null,
+      "office": "County Commission and County Clerk",
+      "question": "Compare each county meeting packet and certified committee appointment with its published index entry.",
+      "evidence_standard": "Compare named, dated committee appointments against the contemporaneous roster and signed minutes; check the successor archive and alternate official copies when the index lacks a link.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "County Commission records directory",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "locator": "Commission records links",
+          "observation": "The county links a committee roster and dated archives. Verify the underlying dated appointment and adopted minutes."
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-6",
+      "task_id": "trace-baseline-6",
+      "title": "School transportation award and leases",
+      "jurisdiction": "Schools",
+      "group": "Oversight question",
+      "case_id": null,
+      "office": "School Transportation, Board secretary and County Commission",
+      "question": "Compare the school transport bid tab, adopted award, signed leases and payments over the same term.",
+      "evidence_standard": "Compare all scored transport bids with the dated award, adopted recorded vote, signed bus and facility leases, actual route coverage and payments for July 2026–June 2029. Verify any abstention from primary minutes.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "School bus services request for proposals",
+          "url": "https://www.warrenschools.com/uploaded/personal/Warren_County_BOE_School_Bus_RFP_%281%29.pdf#page=2",
+          "locator": "PDF page 2, RFP term and instructions",
+          "observation": "The district sought proposals. The solicitation does not identify the winning bid or actual payments."
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-7",
+      "task_id": "trace-baseline-7",
+      "title": "Community appropriations and reports",
+      "jurisdiction": "County",
+      "group": "Oversight question",
+      "case_id": null,
+      "office": "County Commission and Finance",
+      "question": "Match the county appropriation to the signed resolution, payment ledger and recipient report.",
+      "evidence_standard": "Match each dated community grant resolution to the recipient’s verified legal form, fund and check, any repayment, and the required recipient report. Verify the source period and recalculate totals before comparing.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "County Finance",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "locator": "Finance Department, published financial records",
+          "observation": "Locate signed appropriation and fund-level entries before assigning a recipient or amount."
+        }
+      ]
+    },
+    {
+      "lead_id": "baseline-8",
+      "task_id": "trace-baseline-8",
+      "title": "County property tax rate",
+      "jurisdiction": "County",
+      "group": "Oversight question",
+      "case_id": null,
+      "office": "County Trustee, Finance and Commission",
+      "question": "What rate does the signed levy set, and does the trustee’s rate for the same year agree?",
+      "evidence_standard": "Compare the signed levy for the same fiscal year to each component fund, amendments and the trustee’s certified billing rate or rate sheet. Confirm that the rates have the same tax base.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "County levy resolution",
+          "url": "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",
+          "locator": "Resolution 9-2025, section 1",
+          "observation": "The levy schedule is the starting record for a same-year comparison with the trustee’s certified rate."
+        }
+      ]
+    },
+    {
+      "lead_id": "party-4",
+      "task_id": "trace-party-4",
+      "title": "ECCO Ride LLC",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Schools Transportation and Finance; County Commission for leases",
+      "question": "Match exact contracting entity and lease parties; distinguish ECCO Ride of Tennessee. Obtain bid tabs, executed agreements and disbursements.",
+      "evidence_standard": "Match the winning bid and dated signed transportation and lease instruments to exact company identifiers, lease prices, service period, redacted route performance and actual payments. Check other bids and distinguish any predecessor.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "8.B, Transportation Supervisor Update",
+          "observation": "The agenda lists ECCO Ride for a transportation update. The entry does not identify which company signed the leases.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 001381510 and 000822226",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-6",
+      "task_id": "trace-party-6",
+      "title": "Boyce Ballard Construction, LLC",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "School Facilities, Board and Finance",
+      "question": "Check executed AIA agreement, dated license and classification, approved change, payment/application number.",
+      "evidence_standard": "Obtain the executed West Gymnasium AIA agreement and change 001, verify dated license classification for the work, and join the numbered payment application to inspection, approval and disbursement.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "June 1 school agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=745753",
+          "locator": "4.C.(21), West Gymnasium Renovation",
+          "observation": "The board agenda lists an AIA contract with Boyce Ballard Construction LLC for the West Gymnasium renovation.",
+          "date": "2026-12-07T23:07:08+00:00",
+          "sha256": "060679feece6884775ce58db0f5a16bf6d99ed45fbaf0d1fb0dd44292fe89ff9"
+        },
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(9), executive minutes",
+          "observation": "The agenda lists change order 001. Price and acceptance require the signed order and inspection.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000753766",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-7",
+      "task_id": "trace-party-7",
+      "title": "Unidentified roofing contractor",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "School Facilities, Finance and the county purchasing office",
+      "question": "Identify actual awardee from invoice; verify license as of bid only after classification and value are documented.",
+      "evidence_standard": "Identify the actual roofer through the OMNIA task order or paid invoice for the FY2024 project. Match service date, license classification, inspection and actual payment; audit finding 2024-003 by itself omits the payee.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF page 195",
+          "observation": "The FY2024 audit reported a failure to solicit competitive bids for $933,953 in county and highway employee insurance and a $60,724 school roof project. Those figures describe purchases, not established losses.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T21:00:11+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-8",
+      "task_id": "trace-party-8",
+      "title": "Swope Educational Consulting",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "School procurement and Finance",
+      "question": "Match vendor and legal form on redacted procurement file and USAC award.",
+      "evidence_standard": "Obtain the executed consulting agreement, legal payee and public USAC commitment or certification identifier. Trace deliverables received and the school’s paid ledger row, protecting taxpayer and student identifiers.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.C.(10), Swope",
+          "observation": "The agenda lists a consulting contract and 2026 USAC certifications.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Business Entity Search, December 7 name-prefix check, including inactive filings",
+          "observation": "The checked name did not resolve the legal identity used in this transaction. A trade name, another legal form or a different jurisdiction could explain that result. The filing rules applicable to the specific activity remain to be verified.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-9",
+      "task_id": "trace-party-9",
+      "title": "Navigate360, LLC",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Board of Education and Finance",
+      "question": "Verify agreement counterparty, authority, effective date and payments.",
+      "evidence_standard": "Join signed procurement terms to the dated legal entity and service period, redacted service acceptance and the actual invoice disbursement.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(6), November 3 executive minutes",
+          "observation": "The agenda identifies the Navigate 360 agreement.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000800391",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-10",
+      "task_id": "trace-party-10",
+      "title": "Edupoint Educational Systems, LLC",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "School technology office and Finance",
+      "question": "Match exact quote, executing entity and payment.",
+      "evidence_standard": "Join the SIS training quote to its signed order and legal payee, dated training completion or aggregate attendance, invoice and disbursement. Do not collect participant identities.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(8), November 22 executive minutes",
+          "observation": "The posted entry names an Edupoint SIS Training Quote.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000793645",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-11",
+      "task_id": "trace-party-11",
+      "title": "Instructure",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "School technology office and Finance",
+      "question": "Confirm contracting subsidiary on order before consulting parent filings.",
+      "evidence_standard": "Identify the legal signing subsidiary on the school order, purchased service period and licensing units. Match service activation or acceptance to the school’s payments.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(2), October 23 executive minutes",
+          "observation": "The agenda names an Instructure order form.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000698874",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-12",
+      "task_id": "trace-party-12",
+      "title": "Right on Cue Services, LLC",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Board of Education and Finance",
+      "question": "Match provider on signed agreement and applicable licensing terms.",
+      "evidence_standard": "Identify the legal counterparty and license period from the signed agreement. Match the delivered service, invoice and actual disbursement; consider a trade name or out-of-state service.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(10), November 13 executive minutes",
+          "observation": "The agenda lists a Right on Cue Service Agreement.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Business Entity Search, December 7 name-prefix check, including inactive filings",
+          "observation": "The checked name did not resolve the legal identity used in this transaction. A trade name, another legal form or a different jurisdiction could explain that result. The filing rules applicable to the specific activity remain to be verified.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-13",
+      "task_id": "trace-party-13",
+      "title": "My Benefits Channel",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": "school-amendment",
+      "office": "Board of Education and Finance",
+      "question": "Verify legal vendor on signed amendment and check register.",
+      "evidence_standard": "Identify the actual payee and signed amendment 2, changes in service or cost, authority, redacted acceptance and disbursement. Keep the prior timekeeping finding separate.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(5), November 3 executive minutes",
+          "observation": "The board agenda names My Benefits Channel Amendment #2.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Business Entity Search, December 7 name-prefix check, including inactive filings",
+          "observation": "The checked name did not resolve the legal identity used in this transaction. A trade name, another legal form or a different jurisdiction could explain that result. The filing rules applicable to the specific activity remain to be verified.",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "lead_id": "party-14",
+      "task_id": "trace-party-14",
+      "title": "Volunteer Behavioral Health Care System",
+      "jurisdiction": "Schools",
+      "group": "Business check",
+      "case_id": null,
+      "office": "Board of Education and Finance",
+      "question": "Confirm nonprofit entity and executed agreement; exclude service-recipient information.",
+      "evidence_standard": "Match the signed agreement to its legal entity and service term, redacted aggregate performance and school payments. No student, patient or treatment-level records are necessary.",
+      "award": null,
+      "payment": null,
+      "delivery": null,
+      "receipts": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(7), November 10 executive minutes",
+          "observation": "The agenda names the Volunteer Behavioral Health Agreement.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c"
+        },
+        {
+          "title": "Tennessee business filings lookup",
+          "url": "https://tncab.tnsos.gov/business-entity-search",
+          "locator": "Control 000289179",
+          "observation": "December 7 directory lookup. Use the control number to repeat the search. A filing is evidence about an entity; the order or agreement must identify the transaction party.",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ]
+}

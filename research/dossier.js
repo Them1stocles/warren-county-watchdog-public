@@ -263,7 +263,7 @@ async function display() {
     if (Date.parse(entry.date) < Date.now()) item.append(element('small','Recheck due · awaiting the next run'));
     calendar.append(item);
   }
-  if (due.length) calendar.after(calendarDownload(due, log.value.as_of));
+  if (due.length) calendar.after(calendarDownload(due, logAvailable ? log.value.as_of : null));
   if (!due.length) {
     const message = tasks.length && closed === tasks.length ? 'All assigned checks are closed with cited evidence.' : 'Recheck dates appear after the first attempt.';
     calendar.append(element('li', logAvailable ? message : 'The published schedule is unavailable.'));

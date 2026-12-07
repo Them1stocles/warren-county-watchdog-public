@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-07",
+  "brief": "A single $20,000 purchase needs full-board approval. So do recurring purchases of like items or services that total more than $20,000 in 12 months. We still need the department ledgers to test for split orders.",
+  "rules_note": "Find all purchases, including charges to different vendors, funds and departments. Group comparable goods or services over a rolling 12 months. Check the contract, ordering dates, delivery, credits, bid exceptions and approval before drawing a conclusion. Similar amounts alone cannot show someone intended to divide an order.",
+  "records": [
+    {
+      "title": "The board adopted the rule in public",
+      "detail": "On May 14, 2024, the minutes name all seven members voting yes on the second and final reading of Ordinance 2024-06. The minutes record no questions or comments on that item. They establish what happened at the meeting. How many residents knew about it is unknown.",
+      "url": "https://www.mcminnvilletn.gov/Minutes%2005%2014%202024.docx?t=202405291404060",
+      "locator": "Board minutes · Ordinances · 2024-06, second and final reading"
+    },
+    {
+      "title": "Which purchases need a full-board vote?",
+      "detail": "Under the published code, a single purchase of $20,000 or more requires prior board approval. The rule also counts recurring purchases of like items or services that together exceed $20,000 in any 12 months. For a single purchase above $10,000 and through $19,999.99, the code specifies prior approval by the relevant committee.",
+      "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=81",
+      "locator": "PDF page 81 · §5-502(a)–(b)"
+    },
+    {
+      "title": "How bids and delivery are checked",
+      "detail": "The general procedures specify competition and public advertising for covered purchases and identify exceptions. For a Class A purchase, the purchasing agent verifies that the department received it before approving payment unless the agreement provides otherwise.",
+      "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=83",
+      "locator": "PDF pages 82–83 · §5-503"
+    },
+    {
+      "title": "Where the accounting should be",
+      "detail": "Each department head must maintain a purchase ledger for each applicable fund code, enter each purchase and keep a running fund balance. The code also directs staff to put the fund code on requisitions, orders or invoices sent to accounting. These provisions identify records a resident can request.",
+      "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=85",
+      "locator": "PDF page 85 · §§5-504 and 5-505"
+    },
+    {
+      "title": "A smaller purchase that went to the full board",
+      "detail": "On October 13, 2026, the board authorized the $18,135.17 Hill Street pump purchase from Wascon. This is one documented counterexample to the idea that every smaller purchase bypasses the board. The vote establishes authorization. Payment and acceptance still need records.",
+      "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=2",
+      "locator": "Adopted minutes · PDF page 2 · resolution 2026-43"
+    },
+    {
+      "title": "Why staff proposed the change",
+      "detail": "The March 26, 2024 committee packet says staff wanted to speed up smaller purchases. Compare the proposal with the ordinance the board subsequently adopted.",
+      "url": "https://cms2.revize.com/revize/mcminnville/Committee%20Meeting%20Packet%203%2026%202024.pdf#page=12",
+      "locator": "Committee packet · PDF page 12"
+    }
+  ]
+}

@@ -152,7 +152,8 @@
           "date": "2026-12-07T22:27:57+00:00"
         }
       ],
-      "roadmap": []
+      "roadmap": [],
+      "why": "The FY2025 fund balances differ by $914,370. Even the audited cash figure is $402,622 above the figure in the packet. The available records do not explain why or establish that money went missing. City Finance can help locate any worksheet reconciling the figures."
     },
     {
       "id": "engine-procurement",
@@ -218,7 +219,8 @@
           "detail": "First check after the dated event. Later checks continue for a posted decision or evidence. Publication can take longer.",
           "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php"
         }
-      ]
+      ],
+      "why": "The price on a bid can be different from the final bill. The next meeting record and the credit paperwork can tell us which price residents actually paid."
     },
     {
       "id": "magness-drive",
@@ -341,7 +343,8 @@
           "detail": "First check after the dated event. Later checks continue for a posted decision or evidence. Publication can take longer.",
           "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php"
         }
-      ]
+      ],
+      "why": "An offer tells us what someone was willing to pay. We still need evidence that the land changed hands. The size of the parcel and the fees matter before anyone can say how much the city made."
     },
     {
       "id": "city-purchasing-controls",
@@ -385,7 +388,8 @@
           "date": "2026-12-07T21:02:59+00:00"
         }
       ],
-      "roadmap": []
+      "roadmap": [],
+      "why": "Residents deserve to know whether the same kind of purchase could slip through today. A sample of later approvals would help answer that."
     },
     {
       "id": "school-amendment",
@@ -435,7 +439,8 @@
           "detail": "First check after the dated event. Later checks continue for a posted decision or evidence. Publication can take longer.",
           "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205"
         }
-      ]
+      ],
+      "why": "A meeting agenda alone cannot tell a parent whether the schools agreed to pay more or got a different service."
     },
     {
       "id": "camera-procurement",
@@ -487,7 +492,8 @@
           "date": "2026-12-07T19:49:03+00:00"
         }
       ],
-      "roadmap": []
+      "roadmap": [],
+      "why": "The vote tells us the purchase was approved. A payment record would tell us how much money actually left the city’s account."
     },
     {
       "id": "county-general-fund",
@@ -538,7 +544,8 @@
           "date": "2026-12-07T20:56:31+00:00"
         }
       ],
-      "roadmap": []
+      "roadmap": [],
+      "why": "What happened to McMinnville’s savings does not tell us what happened to Warren County’s. Residents can use the county’s own spending lines to ask what services those dollars bought."
     },
     {
       "id": "county-bid-audit",
@@ -590,7 +597,8 @@
           "date": "2026-12-07T21:00:11+00:00"
         }
       ],
-      "roadmap": []
+      "roadmap": [],
+      "why": "The amounts in the old audit tell us how much the purchases cost. They do not show how much money anyone lost. The county’s later correction belongs beside the original finding."
     }
   ],
   "lead_groups": [

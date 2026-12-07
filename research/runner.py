@@ -42,6 +42,8 @@ MAX_HTML = 2 * 1024 * 1024
 MAX_TEXT = 8 * 1024 * 1024
 HOST_PATH = {
     "www.mcminnvilletn.gov": "/",
+    "www.warrencountytn.gov": "/",
+    "www.warrenschools.com": "/",
     "mcminnvilletn.gov": "/",
     "cms2.revize.com": "/revize/mcminnville/",
     "comptroller.tn.gov": "/",
@@ -75,7 +77,11 @@ def official(url):
     path = unquote(parts.path)
     if parts.hostname == "meeting.boeconnect.net":
         return bool(re.fullmatch(r"https://meeting\.boeconnect\.net/Public/(?:Organization/3213|(?:Agenda|Minutes)/3213\?meeting=[0-9]{1,9})", url))
-    if url == "https://webinq.lgccloud.com/webin/sites/42901/dashboard":
+    if url.split("#", 1)[0] in {
+        "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
+        "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",
+        "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
+    }:
         return True
     return bool(parts.scheme == "https" and prefix and port in (None, 443)
                 and not parts.username and not parts.password

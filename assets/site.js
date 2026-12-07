@@ -61,3 +61,32 @@ if (meetings) {
   const empty = document.querySelector('[data-no-meeting]');
   if (empty) empty.hidden = meetings.children.length > 0;
 }
+
+const firmSearch = document.getElementById('contractor-search');
+if (firmSearch) {
+  const input = document.getElementById('firm-name');
+  const count = document.getElementById('firm-count');
+  const groups = [...document.querySelectorAll('.firm-group')];
+  function showMatches() {
+    const words = input.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+    let found = 0;
+    for (const group of groups) {
+      let inGroup = 0;
+      for (const card of group.querySelectorAll('.firm-card')) {
+        const terms = card.textContent.toLocaleLowerCase();
+        card.hidden = !words.every(word => terms.includes(word));
+        if (!card.hidden) inGroup++;
+      }
+      group.hidden = inGroup === 0;
+      found += inGroup;
+    }
+    count.textContent = found ? found + (found === 1 ? ' record' : ' records') : 'No matching records. Try a shorter name or clear the search.';
+  }
+  firmSearch.hidden = false;
+  input.addEventListener('input', showMatches);
+  // A jurisdiction jump should open its full list, even after a name search.
+  for (const link of document.querySelectorAll('[aria-label="Browse contractor records"] a')) {
+    link.addEventListener('click', () => { input.value = ''; showMatches(); });
+  }
+  showMatches();
+}

@@ -758,6 +758,1642 @@
           "date": "2026-12-07T20:56:31+00:00"
         }
       ]
+    },
+    {
+      "id": "trace-party-16",
+      "title": "Follow Wascon, Inc.",
+      "question": "Verify accepted order, method, legal payee and receipt.",
+      "owner": "City contracts investigator",
+      "custodian": "Water & Wastewater and City Finance",
+      "evidence_standard": "Join Resolution 2026-43 and the accepted Wascon order to the Hill Street station receiving or installation record, invoice and actual dated disbursement. Compare the authorization with the final cost.",
+      "request_draft": "Please point me to existing records for Wascon, Inc.. Records sought: Join Resolution 2026-43 and the accepted Wascon order to the Hill Street station receiving or installation record, invoice and actual dated disbursement. Compare the authorization with the final cost.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Wascon",
+            "pump"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Wascon",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "October 13 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=2",
+          "locator": "PDF page 2, Resolution 2026-43",
+          "observation": "Council voted five yes and two absent for the Wascon pump at $18,135.17. The vote does not show that the pump arrived.",
+          "date": "2026-12-07T23:07:00+00:00",
+          "sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-5",
+      "title": "Follow Applied Industrial Technologies",
+      "question": "Match quotation 516098180 to invoice and dated registration. Distinguish Dixie affiliate.",
+      "owner": "City contracts investigator",
+      "custodian": "Water & Wastewater and City Finance",
+      "evidence_standard": "Document board action on Resolution 2026-46. Join quote 516098180 to the exact order and legal payee, wastewater receiving or installation report and the paid ledger entry, including the fund and amount.",
+      "request_draft": "Please point me to existing records for Applied Industrial Technologies. Records sought: Document board action on Resolution 2026-46. Join quote 516098180 to the exact order and legal payee, wastewater receiving or installation report and the paid ledger entry, including the fund and amount.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "gearbox",
+            "applied"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "gearbox",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "November 10 city packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=6",
+          "locator": "PDF page 6, proposed Resolution 2026-46",
+          "observation": "The proposed resolution identifies quotation 516098180 for the wastewater plant’s Dodge gearbox at $24,302.28. Its authorization to issue a purchase order is in the proposed text.",
+          "date": "2026-12-07T23:07:04+00:00",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "City meeting index",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "locator": "Board of Mayor and Aldermen, 11/10/26 row",
+          "observation": "On the date checked, this row linked the packet and had no minutes link.",
+          "date": "2026-12-07T23:07:09+00:00",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-18",
+      "title": "Follow Ford of Murfreesboro",
+      "question": "Match statewide award, vendor legal name, PO, delivery and payment.",
+      "owner": "City contracts investigator",
+      "custodian": "Fire Department and City Finance",
+      "evidence_standard": "Join Resolution 2026-42 and statewide contract 88762 to the fire truck order, fund ledger payment and dated receiving or fleet entry. Keep police and Water & Sewer trucks separate.",
+      "request_draft": "Please point me to existing records for Ford of Murfreesboro. Records sought: Join Resolution 2026-42 and statewide contract 88762 to the fire truck order, fund ledger payment and dated receiving or fleet entry. Keep police and Water & Sewer trucks separate.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Murfreesboro",
+            "F250"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Murfreesboro",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "September 22 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2009%2022%202026.pdf#page=1",
+          "locator": "PDF page 1, Resolution 2026-42",
+          "observation": "The board voted six yes and one absent on the $51,674.27 fire vehicle purchase.",
+          "date": "2026-12-07T23:07:01+00:00",
+          "sha256": "87e25a9f28c674c0e2143a2b0bd7bcb18482d0282f968cb5d0a1c821009ca078",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-17",
+      "title": "Follow Axon",
+      "question": "Identify entity and cooperative contract, amendment and actual payments.",
+      "owner": "City contracts investigator",
+      "custodian": "McMinnville Police and City Finance",
+      "evidence_standard": "Join each June purchase and alleged October renewal to its own signed cooperative order, dated inventory receipt and actual installment disbursements. Exclude protected footage, serial details and personal data from publication.",
+      "request_draft": "Please point me to existing records for Axon. Records sought: Join each June purchase and alleged October renewal to its own signed cooperative order, dated inventory receipt and actual installment disbursements. Exclude protected footage, serial details and personal data from publication.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Axon",
+            "camera"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Axon",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "June 9 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=1",
+          "locator": "PDF page 1, consent agenda",
+          "observation": "Resolution 2026-32 approved the cooperative Axon purchase.",
+          "date": "2026-12-07T23:07:05+00:00",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=22",
+          "locator": "PDF page 22",
+          "observation": "The non-binding estimate lists an August 2026 installment of $7,691.30 before estimated tax. It does not document a payment.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T19:49:03+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-15",
+      "title": "Follow NAPA of McMinnville",
+      "question": "Match quoted store to invoicing legal entity; track returned-core credit.",
+      "owner": "City contracts investigator",
+      "custodian": "Water & Wastewater and City Finance",
+      "evidence_standard": "Match the committee decision, order and payee on the NAPA or competing Stowers quote to the installed replacement and invoice. Reconcile the core deposit, actual return credit and net disbursement.",
+      "request_draft": "Please point me to existing records for NAPA of McMinnville. Records sought: Match the committee decision, order and payee on the NAPA or competing Stowers quote to the installed replacement and invoice. Reconcile the core deposit, actual return credit and net disbursement.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "engine",
+            "core"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "engine",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 8 Water and Sewer packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=18",
+          "locator": "PDF pages 18–19, staff memo and bidder table",
+          "observation": "The city records two bids and a possible core credit. The attachment is a recommendation.",
+          "date": "2026-12-07T23:07:03+00:00",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "Purchasing Solutions Alliance · historical NAPA roster",
+          "url": "https://psabuy.org/Portals/0/Contracts/20-201%20NAPA/Executed_DocuSign_PSA_Contract_20-201_Docusign.pdf?ver=2020-04-21-110521-233#page=252",
+          "locator": "PDF page 252",
+          "observation": "In 2020 this cooperative listed McMinnville Auto Parts Inc. at row KNO142. A 2026 city order or invoice must identify the actual vendor on this bid.",
+          "sha256": "41b4a987d5c5efad480f79fde0d68f63b95407887dba3da6cf118ab08e7f8b83",
+          "date": "2026-12-07T22:27:56+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-09T07:05:00Z"
+    },
+    {
+      "id": "trace-party-19",
+      "title": "Follow The Last Outlaws, Inc.",
+      "question": "Verify agreement, guarantees, reimbursable cap and settlement.",
+      "owner": "City contracts investigator",
+      "custodian": "Park Theater, Parks & Recreation and City Finance",
+      "evidence_standard": "Verify the December committee action and signed agreement for April 22, 2027. Match actual guarantee, event expenses, refunds and ticket settlement to the booked fund and evidence that the show occurred.",
+      "request_draft": "Please point me to existing records for The Last Outlaws, Inc.. Records sought: Verify the December committee action and signed agreement for April 22, 2027. Match actual guarantee, event expenses, refunds and ticket settlement to the booked fund and evidence that the show occurred.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Blackhawk",
+            "performance"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Blackhawk",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 8 Parks & Recreation committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=3",
+          "locator": "PDF page 3, Park Theater proposal",
+          "observation": "Staff proposed an April 22, 2027 BlackHawk performance with a $17,500 guarantee, up to $2,250 in other show costs and $30,690 potential gross ticket revenue. The motion and vote fields are blank.",
+          "date": "2026-12-07T23:07:03+00:00",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "December 8 committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=6",
+          "locator": "PDF page 6, artist rider",
+          "observation": "The rider names Last Outlaws, Inc. Signing, payment and a completed performance remain to be documented.",
+          "date": "2026-12-07T23:07:03+00:00",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-09T07:05:00Z"
+    },
+    {
+      "id": "trace-baseline-5",
+      "title": "Follow Under-threshold purchases",
+      "question": "Compare like purchases during the policy period with the bids, order and actual payments.",
+      "owner": "City purchasing and governance investigator",
+      "custodian": "City Recorder, Finance and purchasing departments",
+      "evidence_standard": "Verify the governing rule by date, class and approval stage. Reconcile the complete purchasing population to general ledger and disbursements, group like requirements by project and fiscal period, and check distinct scopes, emergencies, exemptions, credits and authorized approvals before drawing a conclusion.",
+      "request_draft": "Please point me to existing records for Under-threshold purchases. Records sought: Verify the governing rule by date, class and approval stage. Reconcile the complete purchasing population to general ledger and disbursements, group like requirements by project and fiscal period, and check distinct scopes, emergencies, exemptions, credits and authorized approvals before drawing a conclusion.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-code",
+          "title": "Dated purchasing policy and aggregation rules",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
+          "terms": [
+            "purchas",
+            "twenty thousand"
+          ]
+        },
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "purchase",
+            "20,000"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance transaction and purchasing register search",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "purchase",
+            "vendor"
+          ],
+          "link_terms": [
+            "register",
+            "purchas",
+            "disbursement",
+            "accounts payable"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "October 13 adopted city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=2",
+          "locator": "PDF page 2, Resolution 2026-43",
+          "observation": "The full board approved the $18,135.17 pump purchase. The size of a purchase does not alone show which approval path was used.",
+          "date": "2026-12-07T23:07:00+00:00",
+          "sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-1",
+      "title": "Follow Wholesalers Property Co., LLC",
+      "question": "Match offer and deed to FL M24000003590 and DE 3142446. Check TN only for the applicable activity and date.",
+      "owner": "City contracts investigator",
+      "custodian": "City Recorder, Finance and county Register of Deeds",
+      "evidence_standard": "Match the signed buyer to its dated state filing, recorded grantee and exact parcel. Test the proposed Winsupply connection only with dated corporate or transaction records. Reconcile sale price, lien/ROW adjustments, fees, net settlement and city deposit.",
+      "request_draft": "Please point me to existing records for Wholesalers Property Co., LLC. Records sought: Match the signed buyer to its dated state filing, recorded grantee and exact parcel. Test the proposed Winsupply connection only with dated corporate or transaction records. Reconcile sale price, lien/ROW adjustments, fees, net settlement and city deposit.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Wholesalers",
+            "deed"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Wholesalers",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "Florida Division of Corporations · application and certificate",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ConvertTiffToPDF?documentNumber=M24000003590&storagePath=COR%5C2024%5C0322%5C25589231.Tif#page=1",
+          "locator": "PDF page 1",
+          "observation": "The Florida application package carries document number M24000003590. It does not establish ownership, Tennessee qualification or sale completion.",
+          "sha256": "edb793ec184763545478303a87ef20d0035026108660f08452d9635a3460cb70",
+          "date": "2026-12-07T19:34:01+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-16T07:05:00Z"
+    },
+    {
+      "id": "trace-party-2",
+      "title": "Follow Foster & Foster Realty, LLC",
+      "question": "Signed brokerage agreement, firm license, closing fees and exact legal name.",
+      "owner": "City contracts investigator",
+      "custodian": "City Recorder and Finance",
+      "evidence_standard": "Match the broker on the listing agreement to the seller’s closing statement, the actual fee payee and ledger. Test the Foster & Foster Realty & Auction trade-name alternative against the firm license; distinguish the separately listed Shopping Center Group.",
+      "request_draft": "Please point me to existing records for Foster & Foster Realty, LLC. Records sought: Match the broker on the listing agreement to the seller’s closing statement, the actual fee payee and ledger. Test the Foster & Foster Realty & Auction trade-name alternative against the firm license; distinguish the separately listed Shopping Center Group.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Magness",
+            "commission"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Magness",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "Board of Mayor and Aldermen minutes, January 27",
+          "url": "https://www.mcminnvilletn.gov/Minutes%201%2027%202026.docx?t=202603061354580",
+          "locator": "Word paragraph 28",
+          "observation": "On January 27 the board approved an exclusive listing agreement with The Shopping Center Group, LLC. The vote table following Resolution 2026-07 records seven yes votes.",
+          "sha256": "69c134be2557dc9379bedc0506109e36421baad90dfab49373ff63de6701a0a0",
+          "date": "2026-12-07T20:57:05+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-16T07:05:00Z"
+    },
+    {
+      "id": "trace-party-3",
+      "title": "Follow Baker Realty Company",
+      "question": "Read signature capacity or brokerage disclosure before attributing a role.",
+      "owner": "City contracts investigator",
+      "custodian": "City Recorder and Finance",
+      "evidence_standard": "Compare the form’s printed name to a signed engagement, the license in force and the settlement disbursements. A same-name filing cannot identify this party.",
+      "request_draft": "Please point me to existing records for Baker Realty Company. Records sought: Compare the form’s printed name to a signed engagement, the license in force and the settlement disbursements. A same-name filing cannot identify this party.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Baker Realty",
+            "Magness"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Baker Realty",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "November 10 city packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=26",
+          "locator": "PDF page 26, form label",
+          "observation": "The printed form includes the name Baker Realty Company. The name alone does not identify a retained broker or a fee.",
+          "date": "2026-12-07T23:07:04+00:00",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-16T07:05:00Z"
+    },
+    {
+      "id": "trace-baseline-4",
+      "title": "Follow Magness Drive property disposition",
+      "question": "Match the offer to the authorized conveyance, recorded deed, settlement statement and deposit.",
+      "owner": "City purchasing and governance investigator",
+      "custodian": "City Recorder and Finance; county Register of Deeds",
+      "evidence_standard": "Compare the approved scope and method of sale with all dated offers, independent valuation and ROW description. Trace the executed conveyance, recorded deed, settlement expenses and deposited net proceeds.",
+      "request_draft": "Please point me to existing records for Magness Drive property disposition. Records sought: Compare the approved scope and method of sale with all dated offers, independent valuation and ROW description. Trace the executed conveyance, recorded deed, settlement expenses and deposited net proceeds.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "Magness",
+            "closing"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "Magness",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=27",
+          "locator": "PDF page 27",
+          "observation": "The offer sets December 15, 2026 as the intended closing date and allows the parties to change it in writing. Section 6.A, lines 89–90.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-16T07:05:00Z"
+    },
+    {
+      "id": "trace-baseline-9",
+      "title": "Follow Appointments and overlapping city roles",
+      "question": "Compare appointment dates, formal duties and approval authority with dated minutes and policies.",
+      "owner": "City purchasing and governance investigator",
+      "custodian": "City Recorder and Board of Mayor and Aldermen",
+      "evidence_standard": "Compare the dated appointments and duties with the signature, independent approval and reconciliation on a specific transaction. Record delegations and independent controls before evaluating any overlap.",
+      "request_draft": "Please point me to existing records for Appointments and overlapping city roles. Records sought: Compare the dated appointments and duties with the signature, independent approval and reconciliation on a specific transaction. Record delegations and independent controls before evaluating any overlap.",
+      "cadence_days": 5,
+      "sources": [
+        {
+          "id": "city-actions",
+          "title": "City board and committee decisions",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "recorder",
+            "treasurer"
+          ],
+          "posted_since": "2026-10-01",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and published ledger attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "recorder",
+            "paid"
+          ],
+          "posted_since": "2026-06-01",
+          "link_terms": [
+            "check register",
+            "vendor payments",
+            "disbursement",
+            "monthly report",
+            "26 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "City meeting index",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "locator": "Board of Mayor and Aldermen meeting records",
+          "observation": "The city lists dated board packets and minutes; verify particular officer duties and actual signatures in the relevant versions.",
+          "date": "2026-12-07T23:07:09+00:00",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-baseline-1",
+      "title": "Follow County procurement",
+      "question": "Compare the corrective action with the next audit and any new bid or award for the same category.",
+      "owner": "County oversight investigator",
+      "custodian": "County Finance and School Purchasing",
+      "evidence_standard": "Check the subsequent audit and files for school roofing and insurance. Match bid exception or rebid, broker compensation, actual award, inspection and paid invoice. Keep corrected historical findings dated.",
+      "request_draft": "Please point me to existing records for County procurement. Records sought: Check the subsequent audit and files for school roofing and insurance. Match bid exception or rebid, broker compensation, actual award, inspection and paid invoice. Keep corrected historical findings dated.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "county-bids",
+          "title": "County procurement notices and awards",
+          "url": "https://www.warrencountytn.gov/government/bid_opportunities/index.php",
+          "terms": [
+            "insurance",
+            "bid"
+          ],
+          "link_terms": [
+            "bid",
+            "insurance",
+            "award",
+            "roof"
+          ]
+        },
+        {
+          "id": "audit-catalog",
+          "title": "Comptroller Warren-specific FY2026 audit marker",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "terms": [
+            "warren",
+            "2026"
+          ],
+          "county_listing": true
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF page 195",
+          "observation": "The FY2024 audit reported a failure to solicit competitive bids for $933,953 in county and highway employee insurance and a $60,724 school roof project. Those figures describe purchases, not established losses.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T21:00:11+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-baseline-1b",
+      "title": "Follow School timekeeping",
+      "question": "Which dated record verifies the timekeeping correction, and what services does the separate contract amendment actually cover?",
+      "owner": "Schools procurement investigator",
+      "custodian": "School Finance and Board of Education",
+      "evidence_standard": "Compare the corrected FY2025 finding with the latest dated testing of payroll controls using aggregated results. Separately identify any signed amendment and exclude individual employee time records.",
+      "request_draft": "Please point me to existing records for School timekeeping. Records sought: Compare the corrected FY2025 finding with the latest dated testing of payroll controls using aggregated results. Separately identify any signed amendment and exclude individual employee time records.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "timekeeping",
+            "corrected"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "audit-catalog",
+          "title": "Tennessee Comptroller, Warren County FY2026 audit entry",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "terms": [
+            "warren",
+            "2026"
+          ],
+          "county_listing": true
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance published schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "timekeeping",
+            "corrected"
+          ],
+          "link_terms": [
+            "audit",
+            "school",
+            "bid",
+            "report",
+            "register"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 audit marks FY2024 finding 2024-004 on school employee time records corrected. The schedule identifies no vendor connection to the amendment.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-baseline-2",
+      "title": "Follow School consent and contracts",
+      "question": "Match each consent item to the signed contract, delegated authority and adopted minutes.",
+      "owner": "Schools procurement investigator",
+      "custodian": "Board of Education secretary and school Finance",
+      "evidence_standard": "For December 10 items 3.A–3.C match each motion and adopted minutes to delegation in force, signature and date on each agreement, amount and service receipt. A published agenda cannot establish a vote.",
+      "request_draft": "Please point me to existing records for School consent and contracts. Records sought: For December 10 items 3.A–3.C match each motion and adopted minutes to delegation in force, signature and date on each agreement, amount and service receipt. A published agenda cannot establish a vote.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "executive minutes",
+            "consent"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "executive minutes",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A–3.C, consent items",
+          "observation": "The agenda identifies executive minutes and contracts to be considered. It is a starting point for comparing delegated and board action.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-baseline-3",
+      "title": "Follow County Commission meeting records and committee rosters",
+      "question": "Compare each county meeting packet and certified committee appointment with its published index entry.",
+      "owner": "County oversight investigator",
+      "custodian": "County Commission and County Clerk",
+      "evidence_standard": "Compare named, dated committee appointments against the contemporaneous roster and signed minutes; check the successor archive and alternate official copies when the index lacks a link.",
+      "request_draft": "Please point me to existing records for County Commission meeting records and committee rosters. Records sought: Compare named, dated committee appointments against the contemporaneous roster and signed minutes; check the successor archive and alternate official copies when the index lacks a link.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "terms": [
+            "committee",
+            "appointment"
+          ],
+          "link_terms": [
+            "agenda",
+            "minutes",
+            "resolution"
+          ]
+        },
+        {
+          "id": "roster",
+          "title": "County Commission committees and appointment documents",
+          "url": "https://www.warrencountytn.gov/government/county_commission/committees.php",
+          "terms": [
+            "committee",
+            "appointment"
+          ],
+          "link_terms": [
+            "appointment",
+            "committee"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "trace-baseline-6",
+      "title": "Follow School transportation award and leases",
+      "question": "Compare the school transport bid tab, adopted award, signed leases and payments over the same term.",
+      "owner": "Schools procurement investigator",
+      "custodian": "School Transportation, Board secretary and County Commission",
+      "evidence_standard": "Compare all scored transport bids with the dated award, adopted recorded vote, signed bus and facility leases, actual route coverage and payments for July 2026–June 2029. Verify any abstention from primary minutes.",
+      "request_draft": "Please point me to existing records for School transportation award and leases. Records sought: Compare all scored transport bids with the dated award, adopted recorded vote, signed bus and facility leases, actual route coverage and payments for July 2026–June 2029. Verify any abstention from primary minutes.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "transportation",
+            "lease"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "commission",
+          "title": "County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "terms": [
+            "ecco",
+            "lease"
+          ],
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "lease"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "trace-baseline-7",
+      "title": "Follow Community appropriations and reports",
+      "question": "Match the county appropriation to the signed resolution, payment ledger and recipient report.",
+      "owner": "County oversight investigator",
+      "custodian": "County Commission and Finance",
+      "evidence_standard": "Match each dated community grant resolution to the recipient’s verified legal form, fund and check, any repayment, and the required recipient report. Verify the source period and recalculate totals before comparing.",
+      "request_draft": "Please point me to existing records for Community appropriations and reports. Records sought: Match each dated community grant resolution to the recipient’s verified legal form, fund and check, any repayment, and the required recipient report. Verify the source period and recalculate totals before comparing.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "terms": [
+            "appropriation",
+            "nonprofit"
+          ],
+          "link_terms": [
+            "agenda",
+            "minutes",
+            "resolution"
+          ]
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance appropriations and disbursements",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "appropriation",
+            "contribution"
+          ],
+          "link_terms": [
+            "budget",
+            "appropriation",
+            "resolution",
+            "disbursement",
+            "grant"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "trace-baseline-8",
+      "title": "Follow County property tax rate",
+      "question": "What rate does the signed levy set, and does the trustee’s rate for the same year agree?",
+      "owner": "County oversight investigator",
+      "custodian": "County Trustee, Finance and Commission",
+      "evidence_standard": "Compare the signed levy for the same fiscal year to each component fund, amendments and the trustee’s certified billing rate or rate sheet. Confirm that the rates have the same tax base.",
+      "request_draft": "Please point me to existing records for County property tax rate. Records sought: Compare the signed levy for the same fiscal year to each component fund, amendments and the trustee’s certified billing rate or rate sheet. Confirm that the rates have the same tax base.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "county-levy",
+          "title": "County levy resolution linked by its agency",
+          "url": "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",
+          "terms": [
+            "levy",
+            "tax"
+          ]
+        },
+        {
+          "id": "county-trustee",
+          "title": "County Trustee tax-rate materials",
+          "url": "https://www.warrencountytn.gov/government/new_page/index.php",
+          "terms": [
+            "tax rate"
+          ],
+          "link_terms": [
+            "rate",
+            "tax",
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "terms": [
+            "levy",
+            "tax rate"
+          ],
+          "link_terms": [
+            "agenda",
+            "minutes",
+            "resolution"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "trace-party-4",
+      "title": "Follow ECCO Ride LLC",
+      "question": "Match exact contracting entity and lease parties; distinguish ECCO Ride of Tennessee. Obtain bid tabs, executed agreements and disbursements.",
+      "owner": "Schools procurement investigator",
+      "custodian": "Schools Transportation and Finance; County Commission for leases",
+      "evidence_standard": "Match the winning bid and dated signed transportation and lease instruments to exact company identifiers, lease prices, service period, redacted route performance and actual payments. Check other bids and distinguish any predecessor.",
+      "request_draft": "Please point me to existing records for ECCO Ride LLC. Records sought: Match the winning bid and dated signed transportation and lease instruments to exact company identifiers, lease prices, service period, redacted route performance and actual payments. Check other bids and distinguish any predecessor.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "ECCO",
+            "lease"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "commission",
+          "title": "County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "terms": [
+            "ecco",
+            "lease"
+          ],
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "lease"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "8.B, Transportation Supervisor Update",
+          "observation": "The agenda lists ECCO Ride for a transportation update. The entry does not identify which company signed the leases.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-6",
+      "title": "Follow Boyce Ballard Construction, LLC",
+      "question": "Check executed AIA agreement, dated license and classification, approved change, payment/application number.",
+      "owner": "Schools procurement investigator",
+      "custodian": "School Facilities, Board and Finance",
+      "evidence_standard": "Obtain the executed West Gymnasium AIA agreement and change 001, verify dated license classification for the work, and join the numbered payment application to inspection, approval and disbursement.",
+      "request_draft": "Please point me to existing records for Boyce Ballard Construction, LLC. Records sought: Obtain the executed West Gymnasium AIA agreement and change 001, verify dated license classification for the work, and join the numbered payment application to inspection, approval and disbursement.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Boyce Ballard",
+            "change order"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Boyce Ballard",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "June 1 school agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=745753",
+          "locator": "4.C.(21), West Gymnasium Renovation",
+          "observation": "The board agenda lists an AIA contract with Boyce Ballard Construction LLC for the West Gymnasium renovation.",
+          "date": "2026-12-07T23:07:08+00:00",
+          "sha256": "060679feece6884775ce58db0f5a16bf6d99ed45fbaf0d1fb0dd44292fe89ff9",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(9), executive minutes",
+          "observation": "The agenda lists change order 001. Price and acceptance require the signed order and inspection.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-7",
+      "title": "Follow Unidentified roofing contractor",
+      "question": "Identify actual awardee from invoice; verify license as of bid only after classification and value are documented.",
+      "owner": "Schools procurement investigator",
+      "custodian": "School Facilities, Finance and the county purchasing office",
+      "evidence_standard": "Identify the actual roofer through the OMNIA task order or paid invoice for the FY2024 project. Match service date, license classification, inspection and actual payment; audit finding 2024-003 by itself omits the payee.",
+      "request_draft": "Please point me to existing records for Unidentified roofing contractor. Records sought: Identify the actual roofer through the OMNIA task order or paid invoice for the FY2024 project. Match service date, license classification, inspection and actual payment; audit finding 2024-003 by itself omits the payee.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "roof",
+            "60,724"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "audit-catalog",
+          "title": "Tennessee Comptroller, Warren County FY2026 audit entry",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "terms": [
+            "warren",
+            "2026"
+          ],
+          "county_listing": true
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance published schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "roof",
+            "60,724"
+          ],
+          "link_terms": [
+            "audit",
+            "school",
+            "bid",
+            "report",
+            "register"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF page 195",
+          "observation": "The FY2024 audit reported a failure to solicit competitive bids for $933,953 in county and highway employee insurance and a $60,724 school roof project. Those figures describe purchases, not established losses.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T21:00:11+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ]
+    },
+    {
+      "id": "trace-party-8",
+      "title": "Follow Swope Educational Consulting",
+      "question": "Match vendor and legal form on redacted procurement file and USAC award.",
+      "owner": "Schools procurement investigator",
+      "custodian": "School procurement and Finance",
+      "evidence_standard": "Obtain the executed consulting agreement, legal payee and public USAC commitment or certification identifier. Trace deliverables received and the school’s paid ledger row, protecting taxpayer and student identifiers.",
+      "request_draft": "Please point me to existing records for Swope Educational Consulting. Records sought: Obtain the executed consulting agreement, legal payee and public USAC commitment or certification identifier. Trace deliverables received and the school’s paid ledger row, protecting taxpayer and student identifiers.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Swope",
+            "USAC"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Swope",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.C.(10), Swope",
+          "observation": "The agenda lists a consulting contract and 2026 USAC certifications.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-9",
+      "title": "Follow Navigate360, LLC",
+      "question": "Verify agreement counterparty, authority, effective date and payments.",
+      "owner": "Schools procurement investigator",
+      "custodian": "Board of Education and Finance",
+      "evidence_standard": "Join signed procurement terms to the dated legal entity and service period, redacted service acceptance and the actual invoice disbursement.",
+      "request_draft": "Please point me to existing records for Navigate360, LLC. Records sought: Join signed procurement terms to the dated legal entity and service period, redacted service acceptance and the actual invoice disbursement.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Navigate",
+            "agreement"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Navigate",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(6), November 3 executive minutes",
+          "observation": "The agenda identifies the Navigate 360 agreement.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-10",
+      "title": "Follow Edupoint Educational Systems, LLC",
+      "question": "Match exact quote, executing entity and payment.",
+      "owner": "Schools procurement investigator",
+      "custodian": "School technology office and Finance",
+      "evidence_standard": "Join the SIS training quote to its signed order and legal payee, dated training completion or aggregate attendance, invoice and disbursement. Do not collect participant identities.",
+      "request_draft": "Please point me to existing records for Edupoint Educational Systems, LLC. Records sought: Join the SIS training quote to its signed order and legal payee, dated training completion or aggregate attendance, invoice and disbursement. Do not collect participant identities.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Edupoint",
+            "training"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Edupoint",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(8), November 22 executive minutes",
+          "observation": "The posted entry names an Edupoint SIS Training Quote.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-11",
+      "title": "Follow Instructure",
+      "question": "Confirm contracting subsidiary on order before consulting parent filings.",
+      "owner": "Schools procurement investigator",
+      "custodian": "School technology office and Finance",
+      "evidence_standard": "Identify the legal signing subsidiary on the school order, purchased service period and licensing units. Match service activation or acceptance to the school’s payments.",
+      "request_draft": "Please point me to existing records for Instructure. Records sought: Identify the legal signing subsidiary on the school order, purchased service period and licensing units. Match service activation or acceptance to the school’s payments.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Instructure",
+            "order"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Instructure",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(2), October 23 executive minutes",
+          "observation": "The agenda names an Instructure order form.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-12",
+      "title": "Follow Right on Cue Services, LLC",
+      "question": "Match provider on signed agreement and applicable licensing terms.",
+      "owner": "Schools procurement investigator",
+      "custodian": "Board of Education and Finance",
+      "evidence_standard": "Identify the legal counterparty and license period from the signed agreement. Match the delivered service, invoice and actual disbursement; consider a trade name or out-of-state service.",
+      "request_draft": "Please point me to existing records for Right on Cue Services, LLC. Records sought: Identify the legal counterparty and license period from the signed agreement. Match the delivered service, invoice and actual disbursement; consider a trade name or out-of-state service.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Right on Cue",
+            "service"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Right on Cue",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(10), November 13 executive minutes",
+          "observation": "The agenda lists a Right on Cue Service Agreement.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-13",
+      "title": "Follow My Benefits Channel",
+      "question": "Verify legal vendor on signed amendment and check register.",
+      "owner": "Schools procurement investigator",
+      "custodian": "Board of Education and Finance",
+      "evidence_standard": "Identify the actual payee and signed amendment 2, changes in service or cost, authority, redacted acceptance and disbursement. Keep the prior timekeeping finding separate.",
+      "request_draft": "Please point me to existing records for My Benefits Channel. Records sought: Identify the actual payee and signed amendment 2, changes in service or cost, authority, redacted acceptance and disbursement. Keep the prior timekeeping finding separate.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "My Benefits Channel",
+            "amendment"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "My Benefits Channel",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(5), November 3 executive minutes",
+          "observation": "The board agenda names My Benefits Channel Amendment #2.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "trace-party-14",
+      "title": "Follow Volunteer Behavioral Health Care System",
+      "question": "Confirm nonprofit entity and executed agreement; exclude service-recipient information.",
+      "owner": "Schools procurement investigator",
+      "custodian": "Board of Education and Finance",
+      "evidence_standard": "Match the signed agreement to its legal entity and service term, redacted aggregate performance and school payments. No student, patient or treatment-level records are necessary.",
+      "request_draft": "Please point me to existing records for Volunteer Behavioral Health Care System. Records sought: Match the signed agreement to its legal entity and service term, redacted aggregate performance and school payments. No student, patient or treatment-level records are necessary.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County school board and subsequent public records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "Volunteer Behavioral",
+            "agreement"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        },
+        {
+          "id": "school-finance",
+          "title": "County Finance school fund schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "Volunteer Behavioral",
+            "paid"
+          ],
+          "link_terms": [
+            "warrant",
+            "expenditure",
+            "school",
+            "register",
+            "vendor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "December 10 school board agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "3.A.(7), November 10 executive minutes",
+          "observation": "The agenda names the Volunteer Behavioral Health Agreement.",
+          "date": "2026-12-07T23:07:06+00:00",
+          "sha256": "b6e2a9c065f37fda299e86089af6d11c804a786f771f6799170f5de9507d6b0c",
+          "limitation": "This record covers the step described. The worker seeks the additional documents listed in the evidence standard."
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
     }
   ]
 }

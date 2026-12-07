@@ -12,3 +12,31 @@ body{font-size:1.125rem;line-height:1.58}a{text-decoration-thickness:.085em;colo
 @media(max-width:520px){.finance-record .balances{padding:.75rem 10px}.finance-record .balance-list div{padding-left:8px}.finance-record .balance-list dd:not(.balance-source){font-size:clamp(1.15rem,8vw,1.8rem)}}
 [data-resident-discussion]{max-width:70ch;margin:0 0 1.25rem}.discussion-entry{border-top:1px solid var(--rule);padding:.85rem 0;overflow-wrap:anywhere}.discussion-entry p{white-space:pre-wrap;margin:.35rem 0}.discussion-entry>.discussion-entry{border-left:2px solid #b4c3ca;padding:.6rem 0 .3rem .9rem;margin:.5rem 0 0 .3rem}.discussion-entry .discussion-entry .discussion-entry .discussion-entry{margin-left:0;padding-left:.35rem}.discussion-entry small{color:var(--muted);font-size:.92rem}
 .case-edition{font-size:1rem;color:var(--muted);margin:.5rem 0 0}.resolution li{margin:.55rem 0}
+
+.rider-mark{display:block;flex:0 0 auto;height:3rem;width:3rem;object-fit:contain;margin-right:.2rem}
+.plain-english,.contract-entry{margin:1.2rem 0 1.8rem;padding:clamp(1rem,3vw,1.75rem);border:1px solid #bac7cc;background:#fff;border-radius:6px}
+.plain-english>h2,.contract-entry h2{margin:0 0 .7rem;font-size:clamp(1.55rem,3vw,2.05rem)}
+.plain-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.plain-points h3{font:700 1.07rem/1.4 var(--sans);margin:0}
+.plain-points p,.contract-entry p{margin:.35rem 0 .65rem}
+.plain-english summary{min-height:44px;padding:.6rem 0;font-weight:650}
+.contract-entry{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-inline-start:4px solid #405966;background:#eef2f3}
+.contract-entry h2 a,.firm-card h3 a{text-decoration-thickness:1px}
+.contract-entry .button{flex:none}
+.firm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem 1.3rem}
+.firm-card{padding:clamp(1rem,2.2vw,1.45rem);border:1px solid #c6d0d2;border-radius:6px;background:#fff}
+.firm-card .eyebrow,.firm-card h3,.firm-status{margin:0 0 .35rem}
+.firm-card h3{font-size:clamp(1.45rem,2vw,1.8rem)}.firm-status,.source-locator{color:var(--muted)}
+.record-gap{background:#f9eeee;border-inline-start:3px solid #9a3c38;padding:.65rem .85rem;margin:.85rem 0 0;color:#582529}
+.firm-group h2{border-bottom:1px solid var(--rule);padding-bottom:.4rem}
+.business-body{max-width:78ch;padding:0 0 2rem}.business-body h2,.firm-group h2{font-size:clamp(1.55rem,3vw,2.15rem);margin-top:1.8rem}
+.transaction-stages,.business-sources{margin:0;padding:0}
+.transaction-stages>div,.business-sources li{border-block-start:1px solid var(--rule);padding:.7rem 0}
+.transaction-stages dt,.business-sources h3{font:700 1.05rem/1.5 var(--sans);margin:0}
+.transaction-stages dd,.business-sources p{margin:.25rem 0}
+.business-sources{list-style:none}.source-locator{display:block;font-size:.97rem;margin-top:.2rem}
+.business-body blockquote{margin:.7rem 0;padding:.9rem 1rem;border-inline-start:3px solid #47616e;background:#f0f3f4}
+@media(max-width:840px){.plain-points,.firm-grid{grid-template-columns:1fr;gap:.75rem}.contract-entry{display:block}.contract-entry .button{margin-top:.45rem}}
+
+.business-find{margin:1.4rem 0}.business-find label{display:block;font-weight:700}.business-find input{display:block;width:min(100%,31rem);min-height:46px;padding:.55rem .75rem;font:inherit;background:#fff;border:1px solid #667b82;border-radius:4px;color:var(--ink)}.business-find input:focus-visible{outline:3px solid #b05423;outline-offset:3px}.business-find p{margin:.3rem 0;color:var(--muted)}
+.firm-award,.firm-citation{margin:.5rem 0 0}.firm-citation a{display:inline-flex;align-items:center;min-height:44px}
