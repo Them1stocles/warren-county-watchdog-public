@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "fy26-final",
+      "title": "Find the year-end figure for FY2026",
+      "question": "How much did the city’s General Fund actually have at June 30, 2026?",
+      "owner": "Fiscal records investigator",
+      "custodian": "City Finance Department; route a resident request through the city’s Public Records Request Coordinator.",
+      "evidence_standard": "A dated final FY2026 General Fund closing statement or audit identifying the balance and accounting basis. Compare its beginning and ending balances with the June estimate.",
+      "request_draft": "Existing FY2026 year-end General Fund balance sheet and budget-to-actual closing schedules, marked final or preliminary, including fund identifiers and accounting basis.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and monthly attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "june 30, 2026",
+            "general fund",
+            "actual"
+          ],
+          "link_terms": [
+            "26 report",
+            "fy 25/26",
+            "june 2026",
+            "annual financial"
+          ]
+        },
+        {
+          "id": "city-budget",
+          "title": "Budget & Tools and linked FY2026 schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "terms": [
+            "june 30, 2026",
+            "general fund",
+            "actual results"
+          ],
+          "link_terms": [
+            "2026",
+            "25-26",
+            "amended budget"
+          ]
+        },
+        {
+          "id": "state-audits",
+          "title": "State audit search linked by the city",
+          "url": "https://comptroller.tn.gov/advanced-search.html#t=advanced&sort=date%20descending&numberOfResults=25&f:city=[McMinnville]",
+          "terms": [
+            "mcminnville",
+            "june 30, 2026",
+            "annual financial"
+          ],
+          "link_terms": [
+            "mcminnville",
+            "2026"
+          ],
+          "dynamic_index": true
+        }
+      ],
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "title": "Amended FY2026 budget workbook",
+          "url": "https://www.mcminnvilletn.gov/2026%20Budgeting%20Workbook%20Amendment%20Detailed%20Budget.pdf?t=202603051004580#page=3",
+          "locator": "PDF page 3 · General Fund 110 · Amended 2025/2026 column",
+          "observation": "In its amended plan the city set aside $21,283,593 in total appropriations and budgeted for $5,316,182 in cash at June 30, 2026.",
+          "limitation": "These are planned amounts. The closing statement would show how the year actually ended.",
+          "sha256": "44e4dd4640d0cd7a35b505bcffb78a7c88598ba5858cf83a256f7945572d6add"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "June 9, 2026 board packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=79",
+          "locator": "PDF page 79 · General Fund · Ending Fund Balance June 30",
+          "observation": "The budget schedule puts the FY2026 estimated ending fund balance at $5,709,510. The same schedule labels the $7,514,777 figure as FY2025 actual.",
+          "limitation": "The packet was prepared before June 30, 2026. Its FY2026 column is labeled “Estimated Actual.”",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "City-linked Financial Health Profile",
+          "url": "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
+          "locator": "Revenue and Expenditures · Fiscal Year to Date date labels",
+          "observation": "The live dashboard displayed July 1, 2025 through May 31, 2026 when checked.",
+          "limitation": "This period ends before FY2026 closed and before FY2027 began. The displayed totals do not identify a General Fund-only balance.",
+          "sha256": "727f0abf3f8d8a5198d15d2358595c8610634a78785afa180b3d60f9bda31c4f"
+        }
+      ]
+    },
+    {
+      "id": "fy27-ytd",
+      "title": "Find the latest FY2027 spending report",
+      "question": "What did each city department actually spend after July 1, 2026, compared with the budget in force?",
+      "owner": "Fiscal records investigator",
+      "custodian": "City Finance Department; route a resident request through the city’s Public Records Request Coordinator.",
+      "evidence_standard": "A General Fund report naming its FY2027 cut-off date, departmental actual spending to date and comparable adopted or amended budget. Check that a partial-year total is compared with the appropriate period.",
+      "request_draft": "Latest existing FY2027 year-to-date revenues and expenditures by General Fund department, with report date and budget columns.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and monthly attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "general fund",
+            "2026",
+            "year to date"
+          ],
+          "link_terms": [
+            "fy 26/27",
+            "2026 dashboard",
+            "2027",
+            "budget to actual"
+          ]
+        },
+        {
+          "id": "public-dashboard",
+          "title": "City-linked Financial Health Profile",
+          "url": "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
+          "terms": [
+            "jul 1, 2026",
+            "expenditures"
+          ],
+          "link_terms": [],
+          "locator": "Revenue and Expenditures · fiscal year to date"
+        },
+        {
+          "id": "board-packets",
+          "title": "Board and committee packets with financial reports",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "general fund",
+            "year to date",
+            "2026"
+          ],
+          "link_terms": [
+            "financial report",
+            "budget to actual",
+            "2026 11",
+            "12 08 2026"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "title": "City-linked Financial Health Profile",
+          "url": "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
+          "locator": "Revenue and Expenditures · Fiscal Year to Date date labels",
+          "observation": "The live dashboard displayed July 1, 2025 through May 31, 2026 when checked.",
+          "limitation": "This period ends before FY2026 closed and before FY2027 began. The displayed totals do not identify a General Fund-only balance.",
+          "sha256": "727f0abf3f8d8a5198d15d2358595c8610634a78785afa180b3d60f9bda31c4f"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "June 9, 2026 adopted board minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=2",
+          "locator": "PDF page 2 · action item 6(a) · final reading and roll-call table",
+          "observation": "The board adopted Ordinance 2026-06 for July 1, 2026 through June 30, 2027. Seven yes votes appear in the table.",
+          "limitation": "The original FY2027 budget authorizes spending. A later amendment or payment needs its own dated record.",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "City Finance reports directory",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "locator": "Department reports · dated PDF links",
+          "observation": "The latest date shown among the seven linked monthly dashboard PDFs was May 2024. Finance also links to a separate live dashboard and the state audit search.",
+          "limitation": "A dated link list cannot establish which reports Finance holds or what may be available elsewhere.",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e"
+        }
+      ]
+    },
+    {
+      "id": "budget-amendments",
+      "title": "Trace budget changes through final votes",
+      "question": "Which changes were approved for FY2026 or FY2027, and which departments or funds did they affect?",
+      "owner": "Fiscal records investigator",
+      "custodian": "City Recorder and Finance Department; route through the city’s Public Records Request Coordinator.",
+      "evidence_standard": "Match each ordinance and amended schedule to the fiscal period, affected appropriation and final vote. Keep proposed changes open until a dated adoption record is found.",
+      "request_draft": "Existing adopted budget amendment ordinances and accompanying General Fund schedules for fiscal years ending June 2026 and June 2027, with the corresponding final-reading minutes.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-budget",
+          "title": "City budget workbooks and amendment titles",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "terms": [
+            "amended",
+            "ordinance",
+            "2025-24"
+          ],
+          "link_terms": [
+            "amendment",
+            "detailed budget",
+            "amended budget"
+          ]
+        },
+        {
+          "id": "board-packets",
+          "title": "Board packets and minutes for later amendments",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "amend",
+            "annual budget",
+            "june 30, 2027"
+          ],
+          "link_terms": [
+            "minutes",
+            "2026 11",
+            "12 08 2026"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "title": "January 13, 2026 adopted board minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2001%2013%202026.docx?t=202601281545380",
+          "locator": "Consent agenda item 2(h) and following roll-call table (Word document)",
+          "observation": "The board approved the second and final reading of Ordinance 2025-24 for FY2026 in its consent vote. The item set aside in these minutes was item 2(d).",
+          "limitation": "This vote changed the FY2026 budget. It does not establish a later amendment to the FY2027 budget.",
+          "sha256": "7c95877ed907c50e3a686a18b703f5ce2522adc796d0982949b5c4caa2a74082"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Amended FY2026 budget workbook",
+          "url": "https://www.mcminnvilletn.gov/2026%20Budgeting%20Workbook%20Amendment%20Detailed%20Budget.pdf?t=202603051004580#page=1",
+          "locator": "PDF page 1 · ordinance identifiers and reading dates",
+          "observation": "The workbook identifies Ordinance 2025-10 as the original budget and Ordinance 2025-24 as its amendment. It gives January 13, 2026 as the second reading.",
+          "limitation": "Use the adopted minutes to confirm approval and the fund schedules to identify what changed.",
+          "sha256": "44e4dd4640d0cd7a35b505bcffb78a7c88598ba5858cf83a256f7945572d6add"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "June 9, 2026 adopted board minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=2",
+          "locator": "PDF page 2 · action item 6(a) · final reading and roll-call table",
+          "observation": "The board adopted Ordinance 2026-06 for July 1, 2026 through June 30, 2027. Seven yes votes appear in the table.",
+          "limitation": "The original FY2027 budget authorizes spending. A later amendment or payment needs its own dated record.",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8"
+        }
+      ]
+    },
+    {
+      "id": "purchase-to-delivery",
+      "title": "Follow one approved purchase through payment and delivery",
+      "question": "Can the $44,873 police vehicle authorization be matched to a payment and a vehicle placed in service?",
+      "owner": "Fiscal records investigator",
+      "custodian": "City Finance Department; route a resident request through the city’s Public Records Request Coordinator.",
+      "evidence_standard": "A matching purchase order, disbursement and receiving or asset-register entry. Verify the fund, accounting period, actual amount and in-service date before tying the vehicle to city reserves.",
+      "request_draft": "Existing purchase order, paid voucher or check-register entry and non-sensitive receiving or fixed-asset record for Resolution 2026-35 / SWC209, including fund code and fiscal period.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "board-packets",
+          "title": "Board and committee records after authorization",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "police interceptor",
+            "2026-35",
+            "paid"
+          ],
+          "link_terms": [
+            "packet",
+            "minutes"
+          ]
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and published payment material",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "2026-35",
+            "police interceptor",
+            "paid"
+          ],
+          "link_terms": [
+            "disbursement",
+            "payment register",
+            "asset additions",
+            "2026 report"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "title": "June 23, 2026 adopted board minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2023%202026.pdf?t=202607150747140#page=1",
+          "locator": "PDF page 1 · consent agenda item 2(f), Resolution 2026-35, and vote below",
+          "observation": "The board approved a $44,873 purchase of a police vehicle under statewide contract SWC209. That gives researchers a decision, price and contract number to trace.",
+          "limitation": "A vote cannot establish delivery, payment date, final price, fiscal year charged or whether reserves funded this purchase.",
+          "sha256": "4a2a52eae4dece34daff0902bd804fc7a05c809026ac0f9504561277500642ed"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Amended FY2026 budget workbook",
+          "url": "https://www.mcminnvilletn.gov/2026%20Budgeting%20Workbook%20Amendment%20Detailed%20Budget.pdf?t=202603051004580#page=11",
+          "locator": "PDF page 11 · Capital Outlay Budget 110-41920 · line 944",
+          "observation": "The FY2026 amended capital budget set aside $379,229 for transportation equipment.",
+          "limitation": "This is a category total. The purchase order and accounting code are needed before attributing any one vehicle to it.",
+          "sha256": "44e4dd4640d0cd7a35b505bcffb78a7c88598ba5858cf83a256f7945572d6add"
+        }
+      ]
+    },
+    {
+      "id": "fy25-reconciliation",
+      "title": "Explain the $914,370 difference between two reports",
+      "question": "What existing accounting records explain why two city reports give different balances for June 30, 2025?",
+      "owner": "Fiscal records investigator",
+      "custodian": "City Finance Department; route a resident request through the city’s Public Records Request Coordinator.",
+      "evidence_standard": "A closing worksheet or reconciliation that bridges $8,429,147 and $7,514,777 using the same period and fund scope. Record the basis of each schedule. A difference by itself has no established cause.",
+      "request_draft": "Existing FY2025 closing and reconciliation worksheets or audit adjustments that tie the General Fund balance in the revised audit to the FY2025 actual column of the June 2026 ordinance schedule.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "8,429,147",
+            "7,514,777",
+            "reconciliation"
+          ],
+          "link_terms": [
+            "reconcil",
+            "financial",
+            "audit"
+          ]
+        },
+        {
+          "id": "board-packets",
+          "title": "Board meeting packets for supporting schedules",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "8,429,147",
+            "7,514,777",
+            "reconciliation"
+          ],
+          "link_terms": [
+            "packet",
+            "reconcil",
+            "finance"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "title": "Revised FY2025 city audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=19",
+          "locator": "PDF page 19 · Balance Sheet, Governmental Funds · General column, Total fund balances",
+          "observation": "The audit reports a June 30, 2025 General Fund balance of $8,429,147. The subsequent budget schedule reports $7,514,777 for FY2025, a $914,370 difference.",
+          "limitation": "The difference is between two reported balances. A reconciliation is needed to identify any differences in accounting basis, timing or fund coverage.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "June 9, 2026 board packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=79",
+          "locator": "PDF page 79 · General Fund · Ending Fund Balance June 30",
+          "observation": "The budget schedule puts the FY2026 estimated ending fund balance at $5,709,510. The same schedule labels the $7,514,777 figure as FY2025 actual.",
+          "limitation": "The packet was prepared before June 30, 2026. Its FY2026 column is labeled “Estimated Actual.”",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        }
+      ]
+    }
+  ]
+}

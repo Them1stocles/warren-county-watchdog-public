@@ -1,0 +1,45 @@
+name: Publish public records desk
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Research checks"]
+    types: [completed]
+    branches: [main]
+
+permissions: {}
+concurrency:
+  group: public-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Assemble resident files
+        shell: bash
+        run: |
+          set -eu
+          mkdir -p _site
+          cp --parents index.html guide/index.html sample/library-repair/index.html \
+            assets/{site.css,site.js,public-desk.png,library-repair.png} \
+            research/{index.html,dossier.css,dossier.js,tasks.json,log.json} _site/
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e

@@ -1,0 +1,480 @@
+"""Run editor-defined public records checks. Run from any directory with Python 3.11+ and pdftotext.
+
+To add a task, use a new stable id in tasks.json. Define its owner, evidence
+standard, custodian, cadence_days (1–90), and registered source ids/URLs. Put
+ALL required literal text fragments in terms. For index pages, link_terms ranks
+public documents to inspect. Replacement rules start a new check and preserve
+prior attempts. Optional editor_decision = {id, action: "close"|"reopen",
+expected_sequence, reviewed_at (UTC ISO 8601), reason, evidence: {url, locator,
+sha256}}. The evidence triple must already be in this task's editorial evidence;
+the worker itself cannot author or infer a disposition. Keep each decision ID
+unique. Use a new id to correct a decision. A closed task requires an explicit
+reopen on the current sequence. Requests are never sent by this worker.
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import socket
+import subprocess
+import time
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from tempfile import NamedTemporaryFile
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+ROOT = Path(__file__).resolve().parent
+EXTRACTOR_VERSION = "2026-12-07.2"
+USER_AGENT = "WarrenCountyWatchdog/1.0 (bounded civic public records checks)"
+MAX_BYTES = 24 * 1024 * 1024
+MAX_PAGES = 120
+MAX_FETCHES = 36
+MAX_LINKS = 3
+MAX_HTML = 2 * 1024 * 1024
+MAX_TEXT = 8 * 1024 * 1024
+HOST_PATH = {
+    "www.mcminnvilletn.gov": "/",
+    "mcminnvilletn.gov": "/",
+    "cms2.revize.com": "/revize/mcminnville/",
+    "comptroller.tn.gov": "/",
+    "www.comptroller.tn.gov": "/",
+}
+KEY = re.compile(r"^[a-z0-9][a-z0-9_-]{0,89}$")
+
+
+def stamp(now):
+    return now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def normalized(text):
+    return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
+
+
+def official(url):
+    """Allow only explicit public official hosts/tenants, including on every redirect."""
+    if len(url) > 2000 or any(ord(c) < 33 for c in url):
+        return False
+    try:
+        parts = urlsplit(url)
+        prefix = HOST_PATH.get(parts.hostname)
+        port = parts.port
+    except ValueError:
+        return False
+    path = unquote(parts.path)
+    if url == "https://webinq.lgccloud.com/webin/sites/42901/dashboard":
+        return True
+    return bool(parts.scheme == "https" and prefix and port in (None, 443)
+                and not parts.username and not parts.password
+                and path.startswith(prefix) and "\\" not in path
+                and ".." not in path.split("/") and not re.search(r"%[0-9a-fA-F]{2}", path))
+
+
+class CheckFailure(Exception):
+    """Fixed public category and safe message, never echo untrusted payloads."""
+    def __init__(self, status, detail):
+        self.status = status
+        self.detail = detail
+        super().__init__(detail)
+
+
+class OfficialRedirect(HTTPRedirectHandler):
+    max_redirections = 4
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not official(newurl):
+            raise CheckFailure("restricted", "The response pointed outside the registered official sources.")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+class Fetcher:
+    def __init__(self):
+        self.opener = build_opener(OfficialRedirect())
+        self.cache = {}
+        self.last_finish = 0
+        self.pdf_cache = {}
+
+    def get(self, url):
+        if not official(url):
+            raise CheckFailure("restricted", "Source is outside the approved official URL scope.")
+        url = url.split("#", 1)[0]
+        if url not in self.cache:
+            if len(self.cache) >= MAX_FETCHES:
+                raise CheckFailure("deferred", "This run reached its bounded retrieval allowance.")
+            time.sleep(max(0, self.last_finish + 0.6 - time.monotonic()))
+            try:
+                self.cache[url] = self._download(url)
+            except CheckFailure as exc:
+                self.cache[url] = exc
+            finally:
+                self.last_finish = time.monotonic()
+        value = self.cache[url]
+        if isinstance(value, CheckFailure):
+            raise value
+        return value
+
+    def _download(self, url):
+        req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf,text/html;q=0.9"})
+        try:
+            with self.opener.open(req, timeout=15) as res:
+                if str(res.status) != "200":
+                    raise CheckFailure("http_error", "Official server returned HTTP " + str(res.status) + ".")
+                size = res.headers.get("Content-Length", "")
+                if size.isdigit() and int(size) > MAX_BYTES:
+                    raise CheckFailure("limited", "The response exceeded the 24 MiB file limit.")
+                body = res.read(MAX_BYTES + 1)
+                if len(body) > MAX_BYTES:
+                    raise CheckFailure("limited", "The response exceeded the 24 MiB file limit.")
+                if not body:
+                    raise CheckFailure("unreadable", "The official server returned empty content.")
+                return body, res.headers.get_content_type(), res.geturl(), stamp(datetime.now(timezone.utc))
+        except HTTPError as exc:
+            if exc.code in (401, 403, 429):
+                raise CheckFailure("restricted", f"Official server returned HTTP {exc.code}; access or rate was limited.") from exc
+            raise CheckFailure("http_error", f"Official server returned HTTP {exc.code}.") from exc
+        except (URLError, OSError, socket.timeout) as exc:
+            raise CheckFailure("network_error", "Connection to the official source did not complete.") from exc
+
+
+class Index(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.text = []
+        self.anchor = None
+        self.hidden = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self.hidden += 1
+        elif tag == "a" and not self.hidden:
+            self.anchor = (dict(attrs).get("href", ""), [])
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript"):
+            self.hidden = max(0, self.hidden - 1)
+        elif tag == "a" and self.anchor is not None:
+            self.links.append((self.anchor[0], " ".join(self.anchor[1])))
+            self.anchor = None
+
+    def handle_data(self, data):
+        if not self.hidden:
+            self.text.append(data)
+            if self.anchor is not None:
+                self.anchor[1].append(data)
+
+
+def linked_docs(index, origin, terms):
+    matches = {}
+    for href, label in index.links:
+        try:
+            target = urljoin(origin, href.strip()).split("#", 1)[0]
+            target = quote(target, safe=":/?&%=_-+.,;@()!~")
+        except (ValueError, UnicodeError):
+            continue
+        if not official(target):
+            continue
+        parsed = urlsplit(target)
+        if not unquote(parsed.path).lower().endswith(".pdf"):
+            continue
+        # Only stable, plainly public identifiers may be persisted or fetched.
+        if parsed.query and not re.fullmatch(r"t=\d{1,20}", parsed.query):
+            continue
+        scope = normalized(label + " " + unquote(parsed.path).rsplit("/", 1)[-1])
+        score = sum(1 for term in terms if normalized(term) in scope)
+        if score:
+            matches[target] = max(matches.get(target, 0), score)
+    return sorted(matches, key=lambda url: -matches[url])
+
+
+def pdf_pages(body):
+    with NamedTemporaryFile(suffix=".pdf") as source, NamedTemporaryFile() as extracted:
+        source.write(body)
+        source.flush()
+        try:
+            run = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-f", "1", "-l",
+                                  str(MAX_PAGES), source.name, extracted.name],
+                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=18)
+        except (FileNotFoundError, subprocess.TimeoutExpired) as exc:
+            raise CheckFailure("unreadable", "PDF text extraction was unavailable or timed out.") from exc
+        if run.returncode or os.stat(extracted.name).st_size > MAX_TEXT:
+            raise CheckFailure("unreadable", "PDF text extraction failed or exceeded the text allowance.")
+        text = extracted.read().decode("utf-8", "replace")
+    if not text.strip():
+        raise CheckFailure("unreadable", "No readable PDF text was available. An image or OCR check may be needed.")
+    pages = text.split("\f")
+    return pages[:-1] if pages[-1] == "" else pages
+
+
+def select_links(targets, sequence):
+    if len(targets) <= MAX_LINKS:
+        return targets
+    # Keep the best-ranked source hot and advance through the remainder so a
+    # fourth-ranked attachment can eventually be seen on an unchanged index.
+    remaining = targets[1:]
+    offset = ((sequence-1)*(MAX_LINKS-1)) % len(remaining)
+    return [targets[0]] + [remaining[(offset+i) % len(remaining)] for i in range(MAX_LINKS-1)]
+
+
+def check_source(fetcher, source, checked, registered, sequence):
+    rows = []
+    pending = [(source["url"], False)]
+    while pending:
+        url, linked = pending.pop(0)
+        # A discovered filename can contain a private name. Publish signed-off URLs
+        # verbatim; for other links expose only the parent URL, rank and document hash.
+        reviewed = url.split("#", 1)[0] in registered
+        row = {"source_id": source["id"], "title": source["title"],
+               "url": url if reviewed else source["url"], "checked_at": checked,
+               "status": "", "locator": "Official source", "method": "HTTPS retrieval",
+               "sha256": None, "detail": ""}
+        if linked:
+            public_link = discoverable_public_url(url)
+            if public_link:
+                row["url"] = public_link
+            elif not reviewed:
+                row["url_role"] = "parent_index"
+                row["locator"] = "Linked PDF from registered index"
+        try:
+            body, mime, final, retrieved = fetcher.get(url)
+            row["checked_at"] = retrieved
+            row["sha256"] = digest(body)
+            # A trusted redirect can still lead to an unrelated index or a login page.
+            if body.startswith(b"%PDF-") or mime == "application/pdf":
+                if not body.startswith(b"%PDF-"):
+                    raise CheckFailure("unreadable", "The advertised PDF did not contain a PDF header.")
+                if row["sha256"] not in fetcher.pdf_cache:
+                    fetcher.pdf_cache[row["sha256"]] = pdf_pages(body)
+                pages = fetcher.pdf_cache[row["sha256"]]
+                terms = [normalized(t) for t in source["terms"]]
+                normalized_pages = [normalized(page) for page in pages]
+                matched = [i for i, page in enumerate(normalized_pages, 1) if all(t in page for t in terms)]
+                scope = "PDF pages 1–" + str(len(pages)) if len(pages) != 1 else "PDF page 1"
+                row.update(method="PDF text · all search terms on one page", locator=scope,
+                           status="checked", detail="The specified terms did not occur together in the checked pages.")
+                if matched:
+                    row.update(status="candidate", locator="PDF page " + ", ".join(map(str, matched[:8])),
+                               detail="The specified terms occur together. An editor must check the period, fund and meaning.")
+                elif len(pages) >= MAX_PAGES:
+                    row.update(status="limited", detail="The first 120 PDF pages were checked. Later pages may remain.")
+            elif (mime in ("text/html","application/xhtml+xml") or body[:250].lstrip().lower().startswith((b"<!doctype html", b"<html"))):
+                if len(body) > MAX_HTML:
+                    raise CheckFailure("limited", "The HTML page exceeded the 2 MiB analysis limit.")
+                index = Index()
+                index.feed(body.decode("utf-8", "replace"))
+                targets = linked_docs(index, final, source.get("link_terms", [])) if not linked else []
+                selected = select_links(targets,sequence)
+                row.update(method="Official index · inspect registered terms and PDF links",
+                           locator=source.get("locator", "Official web page"),
+                           status="checked", detail=f"{len(targets)} eligible PDF links matched the link terms; {min(MAX_LINKS,len(targets))} selected.")
+                if len(targets) > MAX_LINKS:
+                    row["status"] = "limited"
+                if not targets and source.get("dynamic_index"):
+                    row.update(status="limited",detail="The search interface needs an interactive results check. Reading its landing page did not search the audit catalog.")
+                elif not source.get("link_terms"):
+                    text = normalized(" ".join(index.text))
+                    row.update(method="Read HTML text · check registered search terms", detail="The required terms did not occur together on the registered web page.")
+                    if all(normalized(t) in text for t in source["terms"]):
+                        row.update(status="candidate", detail="The registered terms appear on the web page. A reviewer must verify the supporting record.")
+                for target in selected:
+                    pending.append((target, True))
+            else:
+                raise CheckFailure("unreadable", "The response was not a supported HTML page or PDF.")
+        except CheckFailure as exc:
+            row.update(status=exc.status, detail=exc.detail)
+        rows.append(row)
+    return rows
+
+
+def discoverable_public_url(url):
+    """Conservative safe filenames for procedure records; editor approval releases other URLs."""
+    parts = urlsplit(url)
+    filename = unquote(parts.path.rsplit("/", 1)[-1]).lower()
+    words = re.findall(r"[a-z]+", filename)
+    public_words = {"fy","fye","year","monthly","month","end","ended","meeting","meetings","board","mayor",
+                    "and","of","the","aldermen","boma","council","city","mcminnville","tennessee",
+                    "finance","committee","budget","general","fund","report","reports","revised","audit",
+                    "financial","statement","statements","quarterly","annual","revenue","expenditures",
+                    "agenda","packet","minutes","ordinance","attachment","actual","amendment","amended",
+                    "january","february","march","april","may","june","july","august","september","october",
+                    "november","december","jan","feb","mar","apr","jun","jul","aug","sep","sept","oct","nov","dec","pdf"}
+    if not set(words).issubset(public_words) or not filename.endswith(".pdf"):
+        return None
+    # Only the public agency root, or known vendor tenant, may precede an unreviewed name.
+    if parts.path.rsplit("/", 1)[0] not in ("", "/revize/mcminnville"):
+        return None
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, "", ""))
+
+
+def validate_registry(registry):
+    if registry.get("schema_version") != 1 or not isinstance(registry.get("tasks"), list):
+        raise ValueError("Unrecognized registry")
+    ids = set()
+    for task in registry["tasks"]:
+        if not KEY.fullmatch(task.get("id", "")) or task["id"] in ids:
+            raise ValueError("Invalid or repeated task id")
+        ids.add(task["id"])
+        if not all(isinstance(task.get(k), str) and task[k].strip()
+                   for k in ("owner", "title", "question", "custodian", "evidence_standard")):
+            raise ValueError("Missing task metadata")
+        if not 1 <= task.get("cadence_days", 0) <= 90:
+            raise ValueError("Invalid task cadence")
+        sources = task.get("sources", [])
+        if not 1 <= len(sources) <= 12:
+            raise ValueError("Invalid number of sources")
+        source_ids = set()
+        for s in sources:
+            if not KEY.fullmatch(s.get("id", "")) or s["id"] in source_ids or not official(s.get("url","")):
+                raise ValueError("Invalid or repeated registered source")
+            source_ids.add(s["id"])
+            for key in ("terms","link_terms"):
+                terms=s.get(key,[])
+                if not isinstance(terms,list) or not all(isinstance(t,str) and t.strip() for t in terms):
+                    raise ValueError("Invalid search terms")
+            if not s.get("title") or not s.get("terms"):
+                raise ValueError("Missing receipt title or search criteria")
+
+
+FAILURES = {"restricted","http_error","network_error","limited","unreadable","deferred"}
+
+
+def execution_context():
+    run_id = os.environ.get("GITHUB_RUN_ID", "")
+    number = os.environ.get("GITHUB_RUN_ATTEMPT", "")
+    repo = "Them1stocles/warren-county-watchdog-public"
+    if (os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("GITHUB_REPOSITORY","").lower() == repo.lower()
+            and re.fullmatch(r"[0-9]{1,24}", run_id) and re.fullmatch(r"[0-9]{1,6}", number)):
+        return {"execution":"github_actions", "run_url":f"https://github.com/{repo}/actions/runs/{run_id}/attempts/{number}"}
+    return {"execution":"local", "run_url":None}
+
+
+def editorial_event(task, before, history, revision, now):
+    decision = task.get("editor_decision")
+    if decision is None:
+        return None
+    if not isinstance(decision, dict) or not KEY.fullmatch(decision.get("id","")):
+        raise ValueError("An editorial decision needs a stable id")
+    fingerprint = digest(json.dumps(decision, sort_keys=True).encode())
+    for event in history:
+        if event["task_id"] == task["id"] and event.get("editor_decision_id") == decision["id"]:
+            if event["decision_digest"] != fingerprint:
+                raise ValueError("Existing editorial decisions are immutable; issue a new decision")
+            return None
+    sequence = before["sequence"] if before else 0
+    closed = bool(before and before["status"] == "editor_closed")
+    expected = "reopen" if closed else "close"
+    if decision.get("action") != expected or decision.get("expected_sequence") != sequence:
+        raise ValueError("Stale or invalid editorial transition")
+    reference = decision.get("evidence")
+    if not isinstance(reference,dict):
+        raise ValueError("Evidence required for an editorial disposition")
+    citation = next((e for e in task.get("evidence",[])
+                     if all(reference.get(k) and e.get(k) == reference[k] for k in ("url","locator","sha256"))), None)
+    if (not citation or not official(citation["url"]) or not re.fullmatch(r"[a-f0-9]{64}",citation["sha256"])
+            or not citation.get("observation") or not citation.get("title")):
+        raise ValueError("Disposition must cite verified evidence belonging to this task")
+    reason = decision.get("reason")
+    if not isinstance(reason,str) or not 8 <= len(reason.strip()) <= 1200:
+        raise ValueError("Editor must give a public reason")
+    reviewed = datetime.fromisoformat(decision["reviewed_at"].replace("Z","+00:00"))
+    if reviewed.tzinfo is None or reviewed > now:
+        raise ValueError("Invalid editorial review timestamp")
+    entry = {"id": f"{task['id']}-{sequence+1:04d}", "sequence":sequence+1, "task_id":task["id"],
+             "checked_at":stamp(now), "reviewed_at":stamp(reviewed), "owner":"Watchdog editor",
+             "registry_digest":revision, "editor_decision_id":decision["id"],"decision_digest":fingerprint,
+             "summary":reason.strip(), "status":"editor_reopened" if closed else "editor_closed",
+             "request_status":"not_sent","next_due":stamp(now) if closed else None,
+             "sources":[{"source_id":"editor-evidence","title":citation["title"],"url":citation["url"],
+                         "locator":citation["locator"],"checked_at":citation.get("date",stamp(reviewed)),
+                         "status":"editor_citation","method":"Editor-verified record cited in the disposition",
+                         "sha256":citation["sha256"],"detail":citation["observation"]}]}
+    return entry
+
+
+def run(registry, previous, now, fetcher):
+    validate_registry(registry)
+    if previous.get("schema_version") != 1 or not isinstance(previous.get("attempts"), list):
+        raise ValueError("Unrecognized ledger; prior attempts must be preserved")
+    latest = {a["task_id"]:a for a in previous["attempts"]}
+    registered = {s["url"].split("#",1)[0] for t in registry["tasks"] for s in t["sources"]}
+    ledger = dict(previous, attempts=list(previous["attempts"]))
+    for task in registry["tasks"]:
+        before = latest.get(task["id"])
+        policy = {k:v for k,v in task.items() if k != "editor_decision"}
+        revision = digest(json.dumps([EXTRACTOR_VERSION,policy], sort_keys=True, separators=(",",":")).encode())
+        decision = editorial_event(task,before,ledger["attempts"],revision,now)
+        if decision:
+            decision.update(execution_context())
+            ledger["attempts"].append(decision)
+            before = decision
+        if before and before["status"] == "editor_closed":
+            continue
+        if before and before["registry_digest"] == revision and before["next_due"] > stamp(now):
+            continue
+        sequence = (before["sequence"] + 1) if before else 1
+        rows = []
+        for source in task["sources"]:
+            rows.extend(check_source(fetcher, source, stamp(now), registered, sequence))
+        candidates = sum(r["status"] == "candidate" for r in rows)
+        errors = sum(r["status"] in FAILURES for r in rows)
+        prior_failures = before.get("consecutive_failures", 0) if before and before["registry_digest"] == revision else 0
+        failures = prior_failures + 1 if errors else 0
+        if candidates:
+            state = "candidate_for_review"
+            summary = "Source text matched the task’s search criteria. The evidence standard still requires editorial verification."
+        elif errors == len(rows):
+            state = "source_unavailable"
+            summary = "The registered checks could not establish an answer. The coverage problem and another check are recorded."
+        elif errors:
+            state = "partial_coverage"
+            summary = "Some material was checked. The retrieval or reading limits below leave part of the question open."
+        else:
+            state = "waiting_for_record"
+            summary = "The scoped checks did not locate a passage satisfying the search criteria. The task stays open for recheck."
+        if candidates and errors:
+            summary += " Some sources could not be fully checked."
+        delay = timedelta(days=task["cadence_days"])
+        if errors:
+            delay = min(delay,timedelta(hours=min(72, 6 * 2**min(failures-1,4))))
+        count_unresolved = 1 if not before or before["registry_digest"] != revision else before.get("unresolved_checks",0) + 1
+        ledger["attempts"].append({
+            "id": f"{task['id']}-{sequence:04d}", "sequence": sequence, "task_id": task["id"],
+            "checked_at":stamp(now),"owner":task["owner"],"status":state,"summary":summary,
+            "registry_digest": revision,"consecutive_failures":failures,"unresolved_checks":count_unresolved,
+            "request_status":"private_draft_suggested" if count_unresolved >= 2 and not candidates else "not_sent",
+            "next_due":stamp(now+delay),"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context()
+        })
+    if len(ledger["attempts"]) != len(previous["attempts"]):
+        ledger["as_of"] = stamp(now)
+    return ledger
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--directory", type=Path, default=ROOT, help="Directory containing tasks.json and log.json")
+    args = parser.parse_args()
+    directory = args.directory
+    target = directory / "log.json"
+    registry = json.loads((directory / "tasks.json").read_text())
+    previous = json.loads(target.read_text()) if target.exists() else {"schema_version":1,"attempts":[]}
+    result = run(registry, previous, datetime.now(timezone.utc), Fetcher())
+    if result != previous:
+        with NamedTemporaryFile("w", encoding="utf-8", dir=directory, delete=False) as out:
+            json.dump(result, out, indent=2, ensure_ascii=False)
+            out.write("\n")
+            temp = out.name
+        os.chmod(temp, 0o644)
+        os.replace(temp, target)
+    print(f"Recorded {len(result['attempts'])-len(previous['attempts'])} due attempts; {len(result['attempts'])} retained.")
+
+
+if __name__ == "__main__":
+    main()

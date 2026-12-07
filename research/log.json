@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "attempts": [
+    {
+      "id": "fy26-final-0001",
+      "sequence": 1,
+      "task_id": "fy26-final",
+      "checked_at": "2026-12-07T21:53:00Z",
+      "owner": "Fiscal records investigator",
+      "status": "waiting_for_record",
+      "summary": "The scoped checks did not locate a passage satisfying the search criteria. The task stays open for recheck.",
+      "registry_digest": "4c6d7e1ce439242c78014066d2331907f036a946dbe2e0ca3ec1c1c9e8493c5b",
+      "consecutive_failures": 0,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-14T21:53:00Z",
+      "sources": [
+        {
+          "source_id": "finance-reports",
+          "title": "City Finance reports and monthly attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-07T21:53:01Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "0 eligible PDF links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "city-budget",
+          "title": "Budget & Tools and linked FY2026 schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "checked_at": "2026-12-07T21:53:01Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "da29b8b5857f2be038d44afd3cbf422367649c72a5e6dd94611c07ffcf543f0c",
+          "detail": "2 eligible PDF links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-budget",
+          "title": "Budget & Tools and linked FY2026 schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "checked_at": "2026-12-07T21:53:03Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "5b7bfcb3f2100e7870df35c4a2b7c8b258ac88c7b0cda67688109d0921f5f555",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-budget",
+          "title": "Budget & Tools and linked FY2026 schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "checked_at": "2026-12-07T21:53:04Z",
+          "status": "checked",
+          "locator": "PDF pages 1–47",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "44e4dd4640d0cd7a35b505bcffb78a7c88598ba5858cf83a256f7945572d6add",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "state-audits",
+          "title": "State audit search linked by the city",
+          "url": "https://comptroller.tn.gov/advanced-search.html#t=advanced&sort=date%20descending&numberOfResults=25&f:city=[McMinnville]",
+          "checked_at": "2026-12-07T21:53:04Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "33f60f8f467a89e80d5d1e2b549e182406b37a8f6c7747dff302823d21450371",
+          "detail": "0 eligible PDF links matched the link terms; 0 selected."
+        }
+      ]
+    },
+    {
+      "id": "fy27-ytd-0001",
+      "sequence": 1,
+      "task_id": "fy27-ytd",
+      "checked_at": "2026-12-07T21:53:00Z",
+      "owner": "Fiscal records investigator",
+      "status": "waiting_for_record",
+      "summary": "The scoped checks did not locate a passage satisfying the search criteria. The task stays open for recheck.",
+      "registry_digest": "5a1e9c2da23e5b427ebcd16077a9ade4f9ef3d709a930675d362d6f15025d208",
+      "consecutive_failures": 0,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-14T21:53:00Z",
+      "sources": [
+        {
+          "source_id": "finance-reports",
+          "title": "City Finance reports and monthly attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-07T21:53:01Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "0 eligible PDF links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "public-dashboard",
+          "title": "City-linked Financial Health Profile",
+          "url": "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
+          "checked_at": "2026-12-07T21:53:09Z",
+          "status": "checked",
+          "locator": "Revenue and Expenditures · fiscal year to date",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "727f0abf3f8d8a5198d15d2358595c8610634a78785afa180b3d60f9bda31c4f",
+          "detail": "0 eligible PDF links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee packets with financial reports",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:10Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible PDF links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee packets with financial reports",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%202026%2011%2010.pdf",
+          "checked_at": "2026-12-07T21:53:12Z",
+          "status": "checked",
+          "locator": "PDF pages 1–63",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee packets with financial reports",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:13Z",
+          "status": "checked",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        }
+      ]
+    },
+    {
+      "id": "budget-amendments-0001",
+      "sequence": 1,
+      "task_id": "budget-amendments",
+      "checked_at": "2026-12-07T21:53:00Z",
+      "owner": "Fiscal records investigator",
+      "status": "candidate_for_review",
+      "summary": "Source text matched the task’s search criteria. The evidence standard still requires editorial verification. Some sources could not be fully checked.",
+      "registry_digest": "d76c9bb453eff024c7ab8f7f13087e4e2c3eac8dd70016a9143e5fbf7a2e0aba",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T03:53:00Z",
+      "sources": [
+        {
+          "source_id": "city-budget",
+          "title": "City budget workbooks and amendment titles",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "checked_at": "2026-12-07T21:53:01Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "da29b8b5857f2be038d44afd3cbf422367649c72a5e6dd94611c07ffcf543f0c",
+          "detail": "2 eligible PDF links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-budget",
+          "title": "City budget workbooks and amendment titles",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "checked_at": "2026-12-07T21:53:04Z",
+          "status": "candidate",
+          "locator": "PDF page 1",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "44e4dd4640d0cd7a35b505bcffb78a7c88598ba5858cf83a256f7945572d6add",
+          "detail": "The specified terms occur together. An editor must check the period, fund and meaning.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-budget",
+          "title": "City budget workbooks and amendment titles",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/budget.php",
+          "checked_at": "2026-12-07T21:53:03Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "5b7bfcb3f2100e7870df35c4a2b7c8b258ac88c7b0cda67688109d0921f5f555",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board packets and minutes for later amendments",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:10Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "205 eligible PDF links matched the link terms; 3 selected."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board packets and minutes for later amendments",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%202026%2011%2010.pdf",
+          "checked_at": "2026-12-07T21:53:12Z",
+          "status": "checked",
+          "locator": "PDF pages 1–63",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board packets and minutes for later amendments",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-07T21:53:14Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board packets and minutes for later amendments",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf",
+          "checked_at": "2026-12-07T21:53:15Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3",
+          "detail": "The specified terms did not occur together in the checked pages."
+        }
+      ]
+    },
+    {
+      "id": "purchase-to-delivery-0001",
+      "sequence": 1,
+      "task_id": "purchase-to-delivery",
+      "checked_at": "2026-12-07T21:53:00Z",
+      "owner": "Fiscal records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "3e67cba4d1fcb73f7d85d871a1963ebcbec7b0a8be6841efca1a47a7de86b0f0",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T03:53:00Z",
+      "sources": [
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee records after authorization",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:10Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "406 eligible PDF links matched the link terms; 3 selected."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee records after authorization",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%202026%2011%2010.pdf",
+          "checked_at": "2026-12-07T21:53:12Z",
+          "status": "checked",
+          "locator": "PDF pages 1–63",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee records after authorization",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%2010%2027%202026.pdf",
+          "checked_at": "2026-12-07T21:53:16Z",
+          "status": "checked",
+          "locator": "PDF pages 1–27",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "4c47db58dc4c83212b48540bacdb327ca99b7ed8c42aaf1d5492483e847d38c8",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board and committee records after authorization",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-07T21:53:14Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "finance-reports",
+          "title": "City Finance reports and published payment material",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-07T21:53:01Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "0 eligible PDF links matched the link terms; 0 selected."
+        }
+      ]
+    },
+    {
+      "id": "fy25-reconciliation-0001",
+      "sequence": 1,
+      "task_id": "fy25-reconciliation",
+      "checked_at": "2026-12-07T21:53:00Z",
+      "owner": "Fiscal records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "fd6b5932d446c8f0133038b39a214ce7f3e8b203718b250f45436526ddb7d4cf",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T03:53:00Z",
+      "sources": [
+        {
+          "source_id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-07T21:53:01Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "0 eligible PDF links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board meeting packets for supporting schedules",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:10Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered terms and PDF links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "212 eligible PDF links matched the link terms; 3 selected."
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board meeting packets for supporting schedules",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:18Z",
+          "status": "checked",
+          "locator": "PDF pages 1–35",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "05662cc7a07e4ff44da8087ada946afee5826a8986977a8d64162e1c36c19c13",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board meeting packets for supporting schedules",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:00Z",
+          "status": "limited",
+          "locator": "Linked PDF from registered index",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response exceeded the 24 MiB file limit.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "board-packets",
+          "title": "Board meeting packets for supporting schedules",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-07T21:53:20Z",
+          "status": "checked",
+          "locator": "PDF pages 1–56",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "298873633337a05e3273562feb74ac357349638e651f22a4a7d05cace9618c01",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        }
+      ]
+    }
+  ],
+  "as_of": "2026-12-07T21:53:00Z"
+}
