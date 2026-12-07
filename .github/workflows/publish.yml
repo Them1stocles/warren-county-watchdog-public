@@ -25,7 +25,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
+      url: https://them1stocles.github.io/warren-county-watchdog-public/
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -40,20 +40,28 @@ jobs:
             [[ "$file" =~ ^[a-z0-9/-]+\.(html|js|css|json|png)$ && -f "$file" && ! -L "$file" ]]
             cp --parents -- "$file" _site/
           done < site-files.txt
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+      - id: upload
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: _site
-      - name: Wait for GitHub to index this upload
+      - name: Deploy the uploaded artifact by its exact ID
         env:
           GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
         run: |
-          set -eu
-          for attempt in $(seq 1 12); do
-            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length')
-            if [ "$count" -gt 0 ]; then exit 0; fi
+          set -eu -o pipefail
+          # Request the same deployment credential as the official Pages action.
+          # Keep it in a pipe. Only the non-secret deployment ID reaches stdout.
+          deployment=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" |
+            jq --arg artifact "$ARTIFACT_ID" --arg revision "$(git rev-parse HEAD)" '{artifact_id: ($artifact|tonumber), pages_build_version: $revision, oidc_token: .value}' |
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments" --input - --jq .id)
+          for attempt in $(seq 1 48); do
+            state=$(gh api "repos/$GITHUB_REPOSITORY/pages/deployments/$deployment" --jq .status)
+            case "$state" in
+              succeed) exit 0 ;;
+              deployment_cancelled|deployment_lost|deployment_content_failed|deployment_in_progress_error) echo "$state"; exit 1 ;;
+            esac
             sleep 5
           done
-          echo 'GitHub did not index the uploaded site within one minute.'
+          echo 'The deployment did not reach a completed state within four minutes.'
           exit 1
-      - id: pages
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
