@@ -40,3 +40,12 @@ body{font-size:1.125rem;line-height:1.58}a{text-decoration-thickness:.085em;colo
 
 .business-find{margin:1.4rem 0}.business-find label{display:block;font-weight:700}.business-find input{display:block;width:min(100%,31rem);min-height:46px;padding:.55rem .75rem;font:inherit;background:#fff;border:1px solid #667b82;border-radius:4px;color:var(--ink)}.business-find input:focus-visible{outline:3px solid #b05423;outline-offset:3px}.business-find p{margin:.3rem 0;color:var(--muted)}
 .firm-award,.firm-citation{margin:.5rem 0 0}.firm-citation a{display:inline-flex;align-items:center;min-height:44px}
+.case-record-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;padding:1rem 0;border-block:1px solid var(--rule);margin:1.15rem 0;font-size:1rem}
+.case-record-summary h3{font:700 1.03rem/1.4 var(--sans);margin:0}.case-record-summary p{margin:.35rem 0}
+.case-record-summary summary{cursor:pointer;min-height:44px;display:list-item;padding:.55rem 0}
+.participation-note{flex:1 0 100%;font-size:1rem;color:var(--muted)}
+@media(max-width:840px){.case-record-summary{grid-template-columns:1fr;gap:1rem}}
+.history-note{font:650 .98rem/1.5 var(--sans);color:#405664;margin:.45rem 0 0}
+.original-schedule{padding:1rem 0;border-block:1px solid var(--rule)}.original-schedule summary{font-weight:700;min-height:44px;cursor:pointer}
+.original-schedule table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.original-schedule caption{text-align:left;font-weight:700;margin:.6rem 0}.original-schedule :is(td,th){text-align:left;vertical-align:top;padding:.55rem .35rem;border-top:1px solid var(--rule)}.original-schedule .money{text-align:right}
+@media(max-width:630px){.original-schedule table{font-size:.95rem}.original-schedule :is(td,th){padding:.5rem .14rem}.original-schedule td.money{overflow-wrap:anywhere}}

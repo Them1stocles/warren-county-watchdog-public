@@ -8,7 +8,10 @@ assets/issues/city-general-fund.png
 assets/issues/city-purchasing-controls.png
 assets/issues/contractor-checks.png
 assets/issues/county-bid-audit.png
+assets/issues/county-community-funding.png
 assets/issues/county-general-fund.png
+assets/issues/county-insurance-bids.png
+assets/issues/county-meeting-packets.png
 assets/issues/ecco-ride.png
 assets/issues/edupoint.png
 assets/issues/engine-procurement.png
@@ -24,7 +27,9 @@ assets/issues/navigate360.png
 assets/issues/purchasing-threshold.png
 assets/issues/right-on-cue.png
 assets/issues/school-amendment.png
+assets/issues/school-contract-approvals.png
 assets/issues/school-roof.png
+assets/issues/school-time-records.png
 assets/issues/swope-consulting.png
 assets/issues/volunteer-behavioral-health.png
 assets/issues/wascon-pump.png
@@ -61,10 +66,15 @@ issues/camera-procurement/index.html
 issues/city-general-fund/index.html
 issues/city-purchasing-controls/index.html
 issues/county-bid-audit/index.html
+issues/county-community-funding/index.html
 issues/county-general-fund/index.html
+issues/county-insurance-bids/index.html
+issues/county-meeting-packets/index.html
 issues/engine-procurement/index.html
 issues/magness-drive/index.html
 issues/school-amendment/index.html
+issues/school-contract-approvals/index.html
+issues/school-time-records/index.html
 participate/index.html
 purchasing/index.html
 research/assignments/index.html

@@ -729,10 +729,10 @@
     {
       "id": "county-bid-followup",
       "title": "Check the next county audit for bidding controls",
-      "question": "Does a later audit confirm a new procurement finding or retain the earlier correction?",
+      "question": "Which purchases did the state flag for missing competition?",
       "owner": "County audit investigator",
       "custodian": "County Purchasing and Tennessee Comptroller",
-      "evidence_standard": "Published subsequent annual audit identifying the finding number, period and tested transaction. Keep the 2025 correction current until contrary evidence is verified.",
+      "evidence_standard": "The underlying roof order, competitively procured or cooperative contract, vendor invoice and inspection, the dated corrective procedure, and later purchases in the same categories.",
       "request_draft": "Existing subsequent audit or follow-up on county finding 2024-003 and a later sample bid file.",
       "cadence_days": 14,
       "sources": [
@@ -1495,10 +1495,10 @@
     {
       "id": "trace-baseline-1",
       "title": "Follow County procurement",
-      "question": "Compare the corrective action with the next audit and any new bid or award for the same category.",
+      "question": "How did Warren County choose its $933,953 employee insurance plan?",
       "owner": "County oversight investigator",
       "custodian": "County Finance and School Purchasing",
-      "evidence_standard": "Check the subsequent audit and files for school roofing and insurance. Match bid exception or rebid, broker compensation, actual award, inspection and paid invoice. Keep corrected historical findings dated.",
+      "evidence_standard": "The original offer comparison, broker compensation and FY2025 rebid file would show who competed, which benefits were included and how the award was selected.",
       "request_draft": "Please point me to existing records for County procurement. Records sought: Check the subsequent audit and files for school roofing and insurance. Match bid exception or rebid, broker compensation, actual award, inspection and paid invoice. Keep corrected historical findings dated.",
       "cadence_days": 14,
       "sources": [
@@ -1552,10 +1552,10 @@
     {
       "id": "trace-baseline-1b",
       "title": "Follow School timekeeping",
-      "question": "Which dated record verifies the timekeeping correction, and what services does the separate contract amendment actually cover?",
-      "owner": "Schools procurement investigator",
+      "question": "What did the audit find about school payroll approvals and the $9,910 payment?",
+      "owner": "School payroll records investigator",
       "custodian": "School Finance and Board of Education",
-      "evidence_standard": "Compare the corrected FY2025 finding with the latest dated testing of payroll controls using aggregated results. Separately identify any signed amendment and exclude individual employee time records.",
+      "evidence_standard": "The redacted reconciliation or disposition of that payment, plus a later sample showing the approval check working. The FY2025 correction status addresses the finding as a whole.",
       "request_draft": "Please point me to existing records for School timekeeping. Records sought: Compare the corrected FY2025 finding with the latest dated testing of payroll controls using aggregated results. Separately identify any signed amendment and exclude individual employee time records.",
       "cadence_days": 7,
       "sources": [
@@ -1615,10 +1615,10 @@
     {
       "id": "trace-baseline-2",
       "title": "Follow School consent and contracts",
-      "question": "Match each consent item to the signed contract, delegated authority and adopted minutes.",
+      "question": "When did the school board approve these contracts, and what did they cost?",
       "owner": "Schools procurement investigator",
       "custodian": "Board of Education secretary and school Finance",
-      "evidence_standard": "For December 10 items 3.A–3.C match each motion and adopted minutes to delegation in force, signature and date on each agreement, amount and service receipt. A published agenda cannot establish a vote.",
+      "evidence_standard": "Obtain the signed agreements and price schedules, any delegated purchasing authority, and the adopted minutes or vote for each item. Then match invoices and payments to those agreements.",
       "request_draft": "Please point me to existing records for School consent and contracts. Records sought: For December 10 items 3.A–3.C match each motion and adopted minutes to delegation in force, signature and date on each agreement, amount and service receipt. A published agenda cannot establish a vote.",
       "cadence_days": 7,
       "sources": [
@@ -1669,10 +1669,10 @@
     {
       "id": "trace-baseline-3",
       "title": "Follow County Commission meeting records and committee rosters",
-      "question": "Compare each county meeting packet and certified committee appointment with its published index entry.",
+      "question": "Which County Commission meeting packets can residents actually read?",
       "owner": "County oversight investigator",
       "custodian": "County Commission and County Clerk",
-      "evidence_standard": "Compare named, dated committee appointments against the contemporaneous roster and signed minutes; check the successor archive and alternate official copies when the index lacks a link.",
+      "evidence_standard": "Compare each meeting with a dated notice, the actual packet and exhibits, and adopted minutes. Ask the Clerk for the packet supplied to commissioners where a link cannot be located.",
       "request_draft": "Please point me to existing records for County Commission meeting records and committee rosters. Records sought: Compare named, dated committee appointments against the contemporaneous roster and signed minutes; check the successor archive and alternate official copies when the index lacks a link.",
       "cadence_days": 14,
       "sources": [
@@ -1701,6 +1701,19 @@
           "link_terms": [
             "appointment",
             "committee"
+          ]
+        },
+        {
+          "id": "court-index",
+          "title": "County-linked Granicus meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "terms": [
+            "county commission",
+            "agenda"
+          ],
+          "link_terms": [
+            "packet",
+            "agenda"
           ]
         }
       ],
@@ -1750,10 +1763,10 @@
     {
       "id": "trace-baseline-7",
       "title": "Follow Community appropriations and reports",
-      "question": "Match the county appropriation to the signed resolution, payment ledger and recipient report.",
+      "question": "Who received Warren County’s community funding, and where are the reports?",
       "owner": "County oversight investigator",
       "custodian": "County Commission and Finance",
-      "evidence_standard": "Match each dated community grant resolution to the recipient’s verified legal form, fund and check, any repayment, and the required recipient report. Verify the source period and recalculate totals before comparing.",
+      "evidence_standard": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
       "request_draft": "Please point me to existing records for Community appropriations and reports. Records sought: Match each dated community grant resolution to the recipient’s verified legal form, fund and check, any repayment, and the required recipient report. Verify the source period and recalculate totals before comparing.",
       "cadence_days": 14,
       "sources": [

@@ -205,6 +205,8 @@ class Markup(HTMLParser):
         self.line = []
         self.skip = 0
         self.anchor = None
+        self.link_rows = []
+        self.active_row = None
 
     def endline(self):
         s = clean(" ".join(self.line))
@@ -218,6 +220,13 @@ class Markup(HTMLParser):
             self.skip += 1
         if self.skip:
             return
+        if t == "tr":
+            self.active_row = []
+        if t in ("iframe", "video", "audio", "track") and d.get("src"):
+            pair = (d["src"], d.get("kind") or t)
+            self.links.append(pair)
+            if self.active_row is not None:
+                self.active_row.append(pair)
         if t == "a":
             self.anchor = [d.get("href") or "", []]
         if d.get("data-tooltip") and DRIVE_ID.fullmatch(d.get("data-id", "")):
@@ -230,8 +239,14 @@ class Markup(HTMLParser):
             self.skip = max(0, self.skip - 1)
             return
         if t == "a" and self.anchor:
-            self.links.append((self.anchor[0], clean(" ".join(self.anchor[1]))))
+            pair = (self.anchor[0], clean(" ".join(self.anchor[1])))
+            self.links.append(pair)
+            if self.active_row is not None:
+                self.active_row.append(pair)
             self.anchor = None
+        if t == "tr" and self.active_row is not None:
+            self.link_rows.append(self.active_row)
+            self.active_row = None
         if t in ("tr", "li", "p", "div"):
             self.endline()
 
@@ -277,6 +292,112 @@ def linktime(u, year):
     return ""
 
 
+def media_reference(url, label, allowed):
+    try:
+        p = urlsplit(url)
+    except ValueError:
+        return None
+    if p.scheme != "https" or p.username or p.password:
+        return None
+    host = p.hostname
+    path = p.path
+    if host in (
+        "www.youtube.com",
+        "youtube.com",
+        "www.youtube-nocookie.com",
+        "youtu.be",
+    ):
+        video = (
+            (parse_qs(p.query).get("v") or [""])[0]
+            if path == "/watch"
+            else path.split("/")[-1]
+        )
+        if re.fullmatch(r"[\w-]{11}", video):
+            return ("recording", "https://www.youtube.com/watch?v=" + video)
+    if not allowed(url):
+        return None
+    if (
+        path.lower().endswith((".vtt", ".srt"))
+        or re.search(r"transcript|caption", label, re.I)
+        and path.lower().endswith((".txt", ".pdf"))
+    ):
+        return ("transcript", url)
+    if path.lower().endswith((".mp4", ".webm", ".mp3", ".m4a")):
+        return ("recording", url)
+    return None
+
+
+def collect_media(parsed, base, allowed):
+    out = []
+    known = set()
+    rows = parsed.link_rows + [(raw,) for raw in parsed.links]
+    for row in rows:
+        public = []
+        media = []
+        for raw, label in row:
+            target = urljoin(base, raw.strip().replace(" ", "%20")).split("#")[0]
+            ref = media_reference(target, label, allowed)
+            if ref:
+                media.append(ref)
+            elif allowed(target) and (
+                urlsplit(target).path.lower().endswith((".pdf", ".docx"))
+                or "/Public/Agenda/" in target
+                or "/Public/Minutes/" in target
+            ):
+                public.append(digest(urlkey(target)))
+        for kind, target in media:
+            if target in known:
+                continue
+            known.add(target)
+            out.append(
+                {
+                    "kind": kind,
+                    "url": target,
+                    "posted_at": base,
+                    "same_row_documents": public[:8],
+                }
+            )
+            if len(out) >= 48:
+                return out
+    return out
+
+
+CUE = re.compile(
+    r"((?:\d{1,3}:)?\d{2}:\d{2}[.,]\d{3})\s*-->\s*((?:\d{1,3}:)?\d{2}:\d{2}[.,]\d{3})"
+)
+
+
+def transcript_units(body, url, parser):
+    if body.startswith(b"%PDF-"):
+        return [
+            ("Transcript PDF page " + str(i), p)
+            for i, p in enumerate(parser.pdf_pages(body), 1)
+        ]
+    if len(body) > 2 * 1024 * 1024:
+        raise Failure("transcript_size")
+    text = body.decode("utf-8-sig", "strict")
+    if "<html" in text[:512].lower():
+        raise Failure("unexpected_transcript")
+    rows = []
+    for block in re.split(r"\r?\n\s*\n", text):
+        cue = CUE.search(block)
+        if cue:
+            speech = re.sub(
+                r"<v(?:\.[^ >]+)?\s+([^>]{1,80})>", r"\1: ", block[cue.end() :]
+            )
+            speech = clean(re.sub(r"<[^>]{1,100}>", " ", speech))
+            rows.append(("Recording " + cue[1] + "–" + cue[2], speech))
+    if rows:
+        return rows[:4000]
+    if urlsplit(url).path.lower().endswith(".txt"):
+        return [
+            ("Transcript line " + str(i), clean(line))
+            for i, line in enumerate(text.splitlines()[:4000], 1)
+            if line.strip()
+        ]
+    raise Failure("no_timestamped_captions")
+
+
 def discover(source, net, now):
     if source["role"] == "county_years":
         root = source["url"].rsplit("/", 1)[1]
@@ -310,6 +431,7 @@ def discover(source, net, now):
                         )
         return sorted(matches, reverse=True)
     p = html(net.get(source["url"]))
+    source["official_media"] = collect_media(p, source["url"], net.allow)
     result = {}
     for raw, label in p.links:
         if not raw:
@@ -386,7 +508,10 @@ HOUSEKEEPING = re.compile(
 def segments(text, meeting=False):
     lines = [clean(x) for x in text.splitlines() if clean(x)]
     for i, line in enumerate(lines):
-        if not BUSINESS.search(line):
+        if PO.search(line):
+            yield line[:480]
+            continue
+        if not BUSINESS.search(line) and not COMMIT.search(line):
             if not (
                 meeting
                 and ITEM.match(line)
@@ -434,6 +559,23 @@ def case_identity(doc_id, locator, line, src):
             re.I,
         ):
             return "", []
+    commitment = promise(line)
+    if (
+        src["role"] in ("meeting", "county_years")
+        and commitment
+        and commitment["speaker"] != "unknown"
+        and len(words(commitment["action"])) >= 2
+    ):
+        return (
+            doc_id
+            + "|"
+            + locator
+            + "|commitment|"
+            + commitment["speaker"].lower()
+            + "|"
+            + " ".join(sorted(words(commitment["action"]))[:5]),
+            [],
+        )
     heading = ITEM.match(line)
     if heading and len(words(line)) >= 2:
         return doc_id + "|" + locator + "|" + heading[0].strip().lower(), []
@@ -448,9 +590,15 @@ def case_identity(doc_id, locator, line, src):
     return "", []
 
 
-def put_evidence(st, doc_id, h, raw, locator, line, source, now):
+def put_evidence(
+    st, doc_id, h, raw, locator, line, source, now, single_order_row=False, section=None
+):
     fingerprint = " ".join(re.findall(r"[\w$.,-]+", line.casefold()))
-    ev = digest("|".join((doc_id, h, locator, fingerprint)))
+    ev = digest(
+        "|".join((doc_id, h, locator, fingerprint))
+        + ("|order-row-v1" if single_order_row else "")
+        + ("|section:" + section if section else "")
+    )
     if ev not in raw:
         raw.add(ev)
         st["evidence"].append(
@@ -460,6 +608,8 @@ def put_evidence(st, doc_id, h, raw, locator, line, source, now):
                 "digest": h,
                 "locator": locator,
                 "excerpt": line,
+                **({"section": section} if section else {}),
+                **({"single_order_row": True} if single_order_row else {}),
                 "possible_stages": stage_mentions(line),
                 "amounts_mentioned": AMOUNT.findall(line)[:6],
             }
@@ -563,6 +713,289 @@ PO = re.compile(
 PROJECT = re.compile(r"\bproject\s*(?:ID|no\.?|#|code)\s*[:#]?\s*([A-Z0-9_-]+)\b", re.I)
 FUND = re.compile(r"\bfund\s*(?:ID|no\.?|#|code)?\s*[:#]?\s*(\d+[A-Z-]*)\b", re.I)
 VENDOR = re.compile(r"\bvendor\s*(?:ID|no\.?|#|code)\s*[:#]?\s*([A-Z0-9_-]+)\b", re.I)
+
+
+# National, or explicitly citywide, namespaces reduce accidental matches between
+# vendor catalog numbers. Broad class/family codes cannot identify like goods.
+COMMODITY = re.compile(
+    r"\b(UNSPSC|NIGP|(?:city(?:wide)?|municipal)\s+(?:commodity|service|item)\s+code)"
+    r"\s*(?:code\s*)?[:#]?\s*([A-Z0-9][A-Z0-9._-]{1,31})\b",
+    re.I,
+)
+REVIEW_AMOUNT = re.compile(
+    r"\b(?:void(?:ed)?|cancel(?:ed|led)|credit(?:ed)?|refund(?:ed)?|revers(?:al|ed)|returned|discount|net of)\b|"
+    r"(?:[-−(]\s*\$|\$\s*[-−(])",
+    re.I,
+)
+PROVISIONAL = re.compile(
+    r"\b(?:quote|estimate|proposed|draft|amended amount pending)\b", re.I
+)
+ORDER_AMOUNT = re.compile(r"\$\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{2})?)(?![\d,\.])")
+
+
+def commodity_key(line):
+    matches = COMMODITY.findall(line)
+    if len(matches) != 1:
+        return None
+    namespace, value = matches[0]
+    namespace = namespace.upper()
+    value = value.upper()
+    if namespace == "UNSPSC":
+        return (
+            "UNSPSC:" + value
+            if re.fullmatch(r"\d{8}", value) and not value.endswith("00")
+            else None
+        )
+    if namespace == "NIGP":
+        normalized = value.replace("-", "")
+        return (
+            "NIGP:" + normalized
+            if re.fullmatch(r"\d{3}-?\d{2}", value) and not normalized.endswith("00")
+            else None
+        )
+    if value in {
+        "NONE",
+        "OTHER",
+        "VARIOUS",
+        "MISC",
+        "MISCELLANEOUS",
+        "UNKNOWN",
+        "TBD",
+        "NA",
+        "GENERAL",
+        "SERVICES",
+        "SUPPLIES",
+        "N/A",
+    }:
+        return None
+    if not re.fullmatch(r"[A-Z0-9]+(?:[-_.][A-Z0-9]+)*", value):
+        return None
+    # An item number and a service code need not share a municipal namespace.
+    return "CITY:" + namespace.split()[-2] + ":" + value
+
+
+def opening_boundary(end):
+    """The trailing window is (the prior year's same calendar date, end]."""
+    try:
+        return end.replace(year=end.year - 1)
+    except ValueError:
+        return end.replace(year=end.year - 1, day=28)
+
+
+def screen_case(st, checked, key, rule, text, observations, details):
+    # For repeated overlapping windows, retain one docket and record revisions.
+    signature = digest(
+        json.dumps(details, sort_keys=True) + "|" + ",".join(sorted(observations))
+    )
+    case = st["cases"].get(key)
+    if case and case.get("screen_digest") == signature:
+        return
+    if case is None:
+        case = {
+            "jurisdiction": "city",
+            "identifiers": [],
+            "origin": observations[next(iter(observations))],
+            "opened_at": checked,
+            "checks": 0,
+            "observations": [],
+            "rule": rule,
+        }
+        st["cases"][key] = case
+    previous = set(case.get("current_screen_receipts", []))
+    current = set(observations)
+    case["current_screen_receipts"] = sorted(current)
+    case.update(
+        headline=text,
+        status="needs_evidence",
+        due=checked,
+        screen_digest=signature,
+        screen_details=details,
+    )
+    case["observations"] = list(
+        dict.fromkeys(case["observations"] + list(observations))
+    )
+    added = sorted(current - previous)
+    removed = sorted(previous - current)
+    for offset in range(0, max(1, len(added), len(removed)), 128):
+        event(
+            st,
+            checked,
+            "private_screen",
+            case=key,
+            rule=rule,
+            screen_digest=signature,
+            details=details,
+            added_receipts=added[offset : offset + 128],
+            removed_receipts=removed[offset : offset + 128],
+        )
+
+
+def screen_recurring(st, checked):
+    """Aggregate attributable source rows in O(n log n); never infer why orders were placed."""
+    from decimal import Decimal
+
+    orders = {}
+    departments = re.compile(
+        r"\bdepartment\s+(?:ID|code|number)\s*[:#]?\s*([A-Z0-9_-]+)\b", re.I
+    )
+    for ev in st["evidence"]:
+        if (
+            not ev.get("single_order_row")
+            or st["documents"][ev["document"]]["jurisdiction"] != "city"
+        ):
+            continue
+        text = ev["excerpt"]
+        ids = PO.findall(text)
+        if not ids or PROVISIONAL.search(text):
+            continue
+        if len(ids) > 1 and not (COMMODITY.search(text) or REVIEW_AMOUNT.search(text)):
+            continue
+        for number in {token.upper() for token in ids}:
+            order = orders.setdefault(
+                number,
+                {
+                    "identities": set(),
+                    "receipts": {},
+                    "concerns": set(),
+                    "departments": set(),
+                    "funds": set(),
+                },
+            )
+            if len(ids) > 1:
+                order["concerns"].add(
+                    "the row refers to multiple orders; allocate the amount before counting"
+                )
+                order["receipts"][ev["id"]] = ev["document"]
+        if len(ids) > 1:
+            continue
+        if REVIEW_AMOUNT.search(text):
+            order["concerns"].add(
+                "credit, reversal, correction or negative amount requires ledger reconciliation"
+            )
+        else:
+            code = commodity_key(text)
+            if not code:
+                if len(COMMODITY.findall(text)) > 1:
+                    order["concerns"].add(
+                        "multiple commodity identifiers require line-level allocation"
+                    )
+                    order["receipts"][ev["id"]] = ev["document"]
+                continue
+            order["departments"].update(departments.findall(text.upper()))
+            order["funds"].update(FUND.findall(text.upper()))
+            dates = TXDATE.findall(text)
+            amounts = ORDER_AMOUNT.findall(text)
+            vendors = VENDOR.findall(text)
+            if (
+                len(dates) != 1
+                or len(amounts) != 1
+                or text.count("$") != 1
+                or len(vendors) != 1
+                or vendors[0].upper()
+                in {"NA", "N", "UNKNOWN", "TBD", "NONE", "VARIOUS"}
+            ):
+                order["concerns"].add(
+                    "order identity, date, vendor or amount is ambiguous"
+                )
+            else:
+                try:
+                    day = datetime.strptime(dates[0], "%Y-%m-%d").date()
+                except ValueError:
+                    day = None
+                if day is None:
+                    order["concerns"].add("order date is ambiguous")
+                else:
+                    cents = int(Decimal(amounts[0].replace(",", "")) * 100)
+                    if cents > 0:
+                        order["identities"].add((code, day, cents, vendors[0].upper()))
+                    else:
+                        order["concerns"].add(
+                            "a zero order amount requires reconciliation"
+                        )
+        order["receipts"][ev["id"]] = ev["document"]
+
+    groups = {}
+    exclusions = {}
+    for number, o in orders.items():
+        if len(o["identities"]) > 1:
+            o["concerns"].add("the same order number has conflicting line details")
+        if len(o["departments"]) > 1 or len(o["funds"]) > 1:
+            o["concerns"].add(
+                "the order appears in multiple funds or departments; reconcile allocations"
+            )
+        if o["concerns"]:
+            for identity in o["identities"]:
+                exclusions.setdefault(identity[0], set()).add(
+                    digest("city-order-identity|" + number)
+                )
+            screen_case(
+                st,
+                checked,
+                digest("city-order-identity|" + number),
+                "order_identity_review",
+                "Reconcile a purchase order before including it in recurring spending.",
+                o["receipts"],
+                {"order": number, "reasons": sorted(o["concerns"])},
+            )
+        elif len(o["identities"]) == 1:
+            code, day, cents, _ = next(iter(o["identities"]))
+            groups.setdefault(code, []).append((day, number, cents, o["receipts"]))
+    # Reassess existing screens when a newly seen credit excludes a previous order.
+    for case in list(st["cases"].values()):
+        if case.get("rule") == "like_purchases_trailing_12_months":
+            groups.setdefault(case["screen_details"]["code"], [])
+    for code, rows in groups.items():
+        rows.sort(key=lambda r: (r[0], r[1]))
+        first = 0
+        running = 0
+        highest = 0
+        peak_end = None
+        covered = [0] * (len(rows) + 1)
+        for i, (day, _, cents, _) in enumerate(rows):
+            running += cents
+            cutoff = opening_boundary(day)
+            while rows[first][0] <= cutoff:
+                running -= rows[first][2]
+                first += 1
+            if i - first >= 1 and running > 2000000:
+                covered[first] += 1
+                covered[i + 1] -= 1
+                if running > highest:
+                    highest = running
+                    peak_end = day
+        key = digest("city-recurring|" + code)
+        if not highest and key not in st["cases"]:
+            continue
+        receipts = {}
+        active = 0
+        ids = []
+        for i, (_, number, _, citations) in enumerate(rows):
+            active += covered[i]
+            if active:
+                receipts.update(citations)
+                ids.append(number)
+        details = {
+            "code": code,
+            "qualifying_orders": len(ids),
+            "peak_window_order_total_cents": highest,
+            "peak_window_end": peak_end.isoformat() if peak_end else None,
+            "excluded_review_count": len(exclusions.get(code, ())),
+            "sample_excluded_reviews": sorted(exclusions.get(code, ()))[:8],
+            "meaning": "Identified order amounts. Verify commodity scope, effective rule, exemptions, amendments and board authorization; obtain payment and acceptance separately.",
+        }
+        screen_case(
+            st,
+            checked,
+            key,
+            "like_purchases_trailing_12_months",
+            (
+                "Check board authorization for recurring purchases of like items or services."
+                if highest
+                else "Earlier recurring-order total needs reconciliation after further records."
+            ),
+            receipts,
+            details,
+        )
 
 
 def screen_register(st, checked):
@@ -857,6 +1290,14 @@ def check_document(st, src, did, net, now, parser, archive, raw, ocr_budget):
     checked = stamp(now)
     try:
         b = net.get(url)
+        if (
+            urlsplit(url).hostname == "meeting.boeconnect.net"
+            and len(b) <= 3 * 1024 * 1024
+            and not b.startswith(b"%PDF-")
+        ):
+            media = collect_media(html(b), url, net.allow)
+            if media:
+                obj["media"] = media[:6]
         h = sha(b)
         versions = obj["versions"]
         if not versions or h != versions[-1]["sha256"]:
@@ -877,6 +1318,12 @@ def check_document(st, src, did, net, now, parser, archive, raw, ocr_budget):
         ver = versions[-1]
         if archive is not None and ver["archive"] != "preserved" and not initial:
             ver["archive"] = archive_original(archive, b, h)
+        if not ver.get("decision_sources_v1"):
+            ver.update(
+                complete=False, cursor=0, ocr_next_page=1, decision_sources_v1=True
+            )
+        if not ver.get("physical_rows_v1"):
+            ver.update(complete=False, cursor=0, ocr_next_page=1, physical_rows_v1=True)
         if ver.get("complete"):
             obj.update(
                 status="unchanged",
@@ -911,16 +1358,22 @@ def check_document(st, src, did, net, now, parser, archive, raw, ocr_budget):
         seen_text = set()
         batch = []
         for loc, t in units:
+            section = record_section(t, obj)
+            exact_rows = {clean(row) for row in t.splitlines() if PO.search(row)}
             for line in segments(t, src["role"] in ("meeting", "county_years")):
                 norm = clean(line.casefold())
                 if norm in seen_text:
                     continue
                 seen_text.add(norm)
-                batch.append((loc, line))
+                batch.append(
+                    (loc, line, line in exact_rows and "OCR" not in loc, section)
+                )
         start = ver["cursor"]
         # A large packet is paged across runs without discarding unexamined items.
-        for loc, line in batch[start : start + 20]:
-            candidate = put_evidence(st, did, h, raw, loc, line, src, checked)
+        for loc, line, exact_row, section in batch[start : start + 20]:
+            candidate = put_evidence(
+                st, did, h, raw, loc, line, src, checked, exact_row, section
+            )
             if candidate:
                 observed.add(candidate)
         ver["cursor"] = min(len(batch), start + 20)
@@ -989,7 +1442,9 @@ def review(
     for src in registry:
         record = st["indexes"].setdefault(src["id"], {"seen": {}, "url": src["url"]})
         try:
-            rows = discover(src, net, now)
+            scan = dict(src)
+            rows = discover(scan, net, now)
+            record["official_media"] = scan.get("official_media", [])
             first = "last_ok" not in record
             if not rows:
                 raise Failure("no_documents_listed")
@@ -1030,6 +1485,13 @@ def review(
                         },
                     )
                     obj.update(url=url, due=checked)
+                same_meeting = [
+                    m
+                    for m in record["official_media"]
+                    if did in m["same_row_documents"]
+                ]
+                if did in doc and same_meeting:
+                    doc[did]["media"] = same_meeting[:6]
                 if did in doc and doc[did]["due"] <= checked:
                     due.append((i, src, did))
             old = set(seen) - known
@@ -1102,7 +1564,9 @@ def review(
         )
     relate_published(st, public_cases, public_tasks, checked)
     screen_register(st, checked)
+    screen_recurring(st, checked)
     follow(st, now)
+    decision_review(st, now, net, parser, archive)
     st["revision"] += 1
     st["as_of"] = checked
     return st
@@ -1256,6 +1720,431 @@ def save_private_state(path, st, archive=None):
     tmp.write_bytes(data)
     os.replace(tmp, path)
     return pressure
+
+
+TRACE_PATTERNS = {
+    "solicitation": r"\b(?:request for (?:bids|proposals|quotes)|invitation to bid|solicitation)\b",
+    "bids": r"\b(?:bid tabulation|bidder|bids? (?:received|submitted|opened)|submitted a bid)\b",
+    "decision": r"\b(?:motion|voted|approved|adopted|tabled|withdrawn|rescinded|rejected|ordinance|resolution)\b",
+    "winner": r"\b(?:awarded? to|awarded? the contract to|successful bidder|selected vendor|lowest responsive bidder)\b",
+    "purchase_order": r"\b(?:purchase order|PO\s*(?:#|number|no\.)?\s*[A-Z-]*\d)",
+    "contract": r"\b(?:contract|executed agreement|signed agreement)\b",
+    "change_order": r"\b(?:change order|contract amendment|amendment\s*(?:no|number|#))",
+    "invoice": r"\b(?:invoice|billed)\b",
+    "payment": r"\b(?:paid|disbursed|payment (?:issued|made)|warrant number|ACH payment|check payable)\b",
+    "credits": r"\b(?:refunded|refund|credit memo|credit issued|core return)\b",
+    "acceptance": r"\b(?:acceptance certificate|acceptance report|receiving report|signed receiving|delivery receipt|inspected and accepted|delivered|work accepted)\b",
+}
+TRACE_PATTERNS = {k: re.compile(p, re.I) for k, p in TRACE_PATTERNS.items()}
+WITHDRAWN = re.compile(
+    r"\b(?:rescinded|withdrawn|tabled|deferred|rejected|terminated|repealed|cancelled|canceled)\b",
+    re.I,
+)
+NEGATIVE = re.compile(
+    r"\b(?:not (?:paid|executed|signed|accepted|delivered|approved|awarded)|no (?:payment|award|delivery)|unpaid|denied|outstanding)\b",
+    re.I,
+)
+FUTURE = re.compile(
+    r"\b(?:proposed|recommend\w*|consider(?:ation)?|anticipated|will|intend\w*|promis\w*|subject to|if approved|shall|estimated|draft)\b",
+    re.I,
+)
+COMMIT = re.compile(
+    r"\b(?:agreed to|committed to|promised to|pledged to|will)\s+([^.!?;\n]{4,180})",
+    re.I,
+)
+OFFICE_ROLE = r"(?:(?:city|county|school|finance|public works|water|procurement|purchasing|project|operations|school board|water and wastewater)\s+){0,3}(?:director|manager|recorder|clerk|mayor|chair|superintendent|engineer|administrator|board|committee)"
+ACTOR = re.compile(
+    r"\b("
+    + OFFICE_ROLE
+    + r"(?-i:(?:\s+[A-Z][a-z-]+\s+[A-Z][a-z-]+)?))\s*(?:(?:said|stated|reported|confirmed|explained)\s+(?:that\s+)?(?:she\s+|he\s+|they\s+|the city\s+|the department\s+|we\s+)?|:\s*(?:I|we)\s+)?$",
+    re.I,
+)
+DEADLINE = re.compile(
+    r"\b(?:by|before|no later than|due on)\s+((?:20\d\d-\d\d-\d\d)|(?:\d{1,2}/\d{1,2}/(?:20)?\d\d)|(?:(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,?\s+20\d\d)?)|(?:(?:the\s+)?next\s+(?:(?:board|council|committee)\s+)?meeting))",
+    re.I,
+)
+PROCUREMENT = re.compile(
+    r"\b(?:purchase|contract|bid|award|order|invoice|paid|refund|pump|engine|truck|procurement)\b",
+    re.I,
+)
+
+
+def record_section(text, doc):
+    # A packet may reproduce minutes, an agenda, a quote and an invoice on
+    # separate pages. Classify each exhibit from its own heading first.
+    lines = [clean(v).lower() for v in text.splitlines()[:6] if clean(v)]
+    for value in lines:
+        if len(value) > 100:
+            continue
+        for name, pattern in (
+            ("draft_minutes", r"^(?:draft|unapproved)\s+(?:meeting\s+)?minutes\b"),
+            ("adopted_minutes", r"^(?:adopted|approved)\s+(?:meeting\s+)?minutes\b"),
+            ("minutes", r"^(?:meeting\s+)?minutes(?:\s+of\b|$)"),
+            (
+                "invoice",
+                r"^(?:vendor\s+)?invoice(?:\s+(?:no\.?|number|#))?(?:\s+\w+){0,2}$",
+            ),
+            (
+                "receiving",
+                r"^(?:acceptance certificate|signed receiving report|delivery receipt|receiving report)\b",
+            ),
+            (
+                "financial_register",
+                r"^(?:check register|disbursement register|purchase order register|payment register|general ledger)\b",
+            ),
+            ("executed_contract", r"^(?:executed contract|signed agreement)\b"),
+            ("agenda", r"^(?:meeting\s+)?agenda(?:$|\s+for\b)"),
+            (
+                "solicitation",
+                r"^(?:request for (?:bids|proposals|quotations)|invitation to bid)\b",
+            ),
+            ("purchase_order", r"^purchase order(?:$|\s+(?:number|no\.|#))"),
+            ("quote", r"^(?:bid tabulation|vendor quote|quotation)\b"),
+        ):
+            if re.search(pattern, value):
+                return name
+    name = doc.get("title", "").lower()
+    if "minutes" in name and "packet" not in name:
+        return "minutes"
+    if "agenda" in name and "packet" not in name:
+        return "agenda"
+    return "packet_or_exhibit" if "packet" in name else "official_record"
+
+
+def signal_status(line, section):
+    if WITHDRAWN.search(line):
+        return "withdrawn_or_deferred"
+    if NEGATIVE.search(line):
+        return "explicit_negative"
+    if section in ("agenda", "draft_minutes", "quote") or FUTURE.search(line):
+        return "proposed_or_future"
+    if section == "transcript":
+        return "spoken_report"
+    return "document_reports"
+
+
+def promise(line, section=None):
+    m = COMMIT.search(line)
+    if not m:
+        return None
+    # A deadline in a different sentence cannot be assigned to the speaker.
+    prefix = re.split(r"[.!?;]", line[: m.start()])[-1]
+    actor = ACTOR.search(prefix[-140:].strip())
+    who = clean(actor[1]) if actor else "unknown"
+    if section == "transcript" and who == "unknown":
+        speaker = re.match(r"^([A-Z][A-Za-z .-]{2,55}):\s*(?:I|we)\s*$", prefix.strip())
+        if speaker:
+            who = clean(speaker[1])
+    deadline = DEADLINE.search(m[0])
+    return {
+        "speaker": who,
+        "action": clean(m[1]),
+        "deadline_as_stated": deadline[1] if deadline else "unknown",
+        "fulfillment": "unverified",
+    }
+
+
+def custodian(jurisdiction, stage):
+    if jurisdiction == "schools":
+        return (
+            "School board records office"
+            if stage == "decision"
+            else (
+                "School finance office"
+                if stage in ("invoice", "payment", "credits")
+                else "School purchasing or receiving office"
+            )
+        )
+    agency = "City" if jurisdiction == "city" else "County"
+    if stage == "decision":
+        return agency + " legislative records office"
+    if stage in ("invoice", "payment", "credits"):
+        return agency + " finance office"
+    if stage == "acceptance":
+        return "Requesting department or project inspector"
+    return agency + " purchasing office and requesting department"
+
+
+def decision_review(st, now, net, parser, archive):
+    by_id = {e["id"]: e for e in st["evidence"]}
+    runtime = stamp(now)
+    related = {}
+    for ev in st["events"]:
+        if ev["kind"] == "research_check":
+            related[ev["case"]] = ev.get("candidate_evidence", [])
+    work = []
+    for k, c in st["cases"].items():
+        ids = list(dict.fromkeys(c["observations"] + related.get(k, [])))
+        media = []
+        seen_urls = set()
+        docs = dict.fromkeys(
+            [c["origin"]] + [by_id[x]["document"] for x in ids if x in by_id]
+        )
+        for did in docs:
+            for ref in st["documents"][did].get("media", []):
+                if ref["url"] not in seen_urls and len(media) < 6:
+                    media.append(ref)
+                    seen_urls.add(ref["url"])
+        signature = digest("|".join(ids) + "|" + ",".join(m["url"] for m in media))
+        before = c.get("decision_review", {})
+        if (
+            signature == before.get("signature")
+            and before.get("complete")
+            and before.get("retry_at", "9999") > runtime
+        ):
+            continue
+        priority = (
+            0
+            if PROCUREMENT.search(c["headline"]) or AMOUNT.search(c["headline"])
+            else 1
+        )
+        work.append((before.get("checked_at", ""), priority, k, ids, media, signature))
+    transcript_budget = 1
+    transcript_cache = {}
+    for _, _, key, ids, media, signature in sorted(work)[:18]:
+        case = st["cases"][key]
+        trace = case.setdefault("decision_review", {})
+        origin = st["documents"][case["origin"]]
+        cursor = (
+            trace.get("cursor", 0)
+            if trace.get("signature") == signature and not trace.get("complete")
+            else 0
+        )
+        if cursor == 0:
+            trace.update(
+                stages={},
+                promises=[],
+                citations={},
+                conflicts=[],
+                status_signals={},
+                qualified_stages=[],
+                linked_count=0,
+            )
+        trace.update(
+            signature=signature, checked_at=runtime, cursor=min(cursor + 40, len(ids))
+        )
+
+        def note(receipt, loc, text, section, url, record_hash, cross_record):
+            status = signal_status(text, section)
+            commitment = promise(text, section)
+            stages = [
+                stage for stage, pat in TRACE_PATTERNS.items() if pat.search(text)
+            ]
+            if not (stages or commitment):
+                return
+            refs = trace["citations"]
+            if receipt not in refs and len(refs) >= 36:
+                trace["citation_display_limited"] = True
+                return
+            refs[receipt] = {
+                "url": url,
+                "sha256": record_hash,
+                "locator": loc,
+                "section": section,
+                "relationship": cross_record,
+            }
+            for stage in stages:
+                primary = {
+                    "winner": ("adopted_minutes", "executed_contract"),
+                    "decision": ("adopted_minutes",),
+                    "contract": ("executed_contract",),
+                    "invoice": ("invoice",),
+                    "acceptance": ("receiving",),
+                    "payment": ("financial_register",),
+                    "credits": ("financial_register",),
+                    "bids": ("quote",),
+                    "solicitation": ("solicitation",),
+                    "change_order": ("executed_contract",),
+                    "purchase_order": ("purchase_order", "financial_register"),
+                }
+                if (
+                    status == "document_reports"
+                    and section in primary[stage]
+                    and cross_record == "case record"
+                    and stage not in trace["qualified_stages"]
+                ):
+                    trace["qualified_stages"].append(stage)
+                reported = trace["stages"].setdefault(stage, [])
+                signal = {"evidence": receipt, "status": status}
+                if signal not in reported and len(reported) < 12:
+                    reported.append(signal)
+                attitudes = trace["status_signals"].setdefault(stage, [])
+                if status not in attitudes:
+                    attitudes.append(status)
+            if commitment and len(trace["promises"]) < 12:
+                item = {**commitment, "evidence": receipt, "context": status}
+                if item not in trace["promises"]:
+                    trace["promises"].append(item)
+
+        for rid in ids[cursor : cursor + 40]:
+            ev = by_id.get(rid)
+            if not ev:
+                continue
+            document = st["documents"][ev["document"]]
+            note(
+                rid,
+                ev["locator"],
+                ev["excerpt"],
+                ev.get("section", "official_record"),
+                document["url"],
+                ev["digest"],
+                (
+                    "case record"
+                    if rid in case["observations"]
+                    else "possible match; confirm identity"
+                ),
+            )
+        captions = [m for m in media if m["kind"] == "transcript"]
+        trace["media"] = [
+            {"kind": m["kind"], "url": m["url"], "linked_by": m["posted_at"]}
+            for m in media[:6]
+        ]
+        trace["transcript_status"] = (
+            "recording_linked_no_usable_transcript"
+            if media
+            else "no_meeting_specific_recording_or_transcript_link"
+        )
+        trace["complete"] = trace["cursor"] == len(ids)
+        trace["retry_at"] = stamp(now + timedelta(days=7))
+        if captions:
+            target = captions[0]["url"]
+            cache = st.setdefault("transcripts", {})
+            state = cache.get(target, {})
+            previous_hash = state.get("sha256")
+            can_fetch = (
+                transcript_budget
+                and net.count < FETCH_LIMIT
+                and state.get("due", "") <= runtime
+            )
+            if can_fetch:
+                transcript_budget -= 1
+                try:
+                    b = net.get(target)
+                    h = sha(b)
+                    a = archive_original(archive, b, h)
+                    units = transcript_units(b, target, parser)
+                    if not units:
+                        raise Failure("empty_transcript")
+                    state = {
+                        "sha256": h,
+                        "url": target,
+                        "archive": a,
+                        "status": "read",
+                        "due": stamp(now + timedelta(days=7)),
+                        "locators": len(units),
+                        "checked_at": runtime,
+                    }
+                except (Failure, parser.CheckFailure, UnicodeError) as exc:
+                    state = {
+                        "status": (
+                            exc.status
+                            if isinstance(exc, parser.CheckFailure)
+                            else (
+                                str(exc)
+                                if isinstance(exc, Failure)
+                                else "text_unreadable"
+                            )
+                        ),
+                        "due": stamp(now + timedelta(days=1)),
+                        "checked_at": runtime,
+                    }
+                    units = []
+                cache[target] = state
+                event(
+                    st,
+                    runtime,
+                    "transcript_check",
+                    url=target,
+                    previous_sha256=previous_hash,
+                    sha256=state.get("sha256"),
+                    status=state["status"],
+                    archive=state.get("archive"),
+                    locator_count=state.get("locators", 0),
+                )
+            elif target in transcript_cache:
+                units = transcript_cache[target]
+            elif (
+                state.get("status") == "read"
+                and archive
+                and (archive / state["sha256"]).is_file()
+            ):
+                try:
+                    units = transcript_units(
+                        (archive / state["sha256"]).read_bytes(), target, parser
+                    )
+                except (Failure, parser.CheckFailure, UnicodeError):
+                    units = []
+            else:
+                units = []
+            if units:
+                transcript_cache[target] = units
+            trace["transcript_status"] = state.get(
+                "status", "queued_for_bounded_transcript_check"
+            )
+            if not units:
+                trace["retry_at"] = state.get("due", stamp(now + timedelta(hours=6)))
+                if state.get("status") == "read":
+                    trace["transcript_status"] = (
+                        "previous_check_recorded_current_text_unavailable"
+                    )
+            for loc, text in units:
+                distinct = words(case["headline"]) & words(text)
+                if not (
+                    any(ref in text.lower() for ref in case["identifiers"])
+                    or len(distinct) >= 3
+                ):
+                    continue
+                note(
+                    digest(target + "|" + state["sha256"] + "|" + loc + "|" + text),
+                    loc,
+                    text,
+                    "transcript",
+                    target,
+                    state["sha256"],
+                    "possible spoken match; verify speaker and subject",
+                )
+        for stage, statuses in trace["status_signals"].items():
+            if {"explicit_negative", "withdrawn_or_deferred"}.intersection(
+                statuses
+            ) and {
+                "document_reports",
+                "proposed_or_future",
+                "spoken_report",
+            }.intersection(
+                statuses
+            ):
+                if stage not in trace["conflicts"]:
+                    trace["conflicts"].append(stage)
+        stages = (
+            list(TRACE_PATTERNS)
+            if PROCUREMENT.search(case["headline"])
+            or set(trace["stages"]) - {"decision"}
+            else ["decision"]
+        )
+        trace["next_records"] = [
+            {
+                "stage": stage,
+                "likely_custodian": custodian(case["jurisdiction"], stage),
+                "next_due": case["due"],
+                "reason": (
+                    "verify the underlying record and resolve conflicting descriptions"
+                    if stage in trace["conflicts"]
+                    else "obtain independently attributable stage record"
+                ),
+            }
+            for stage in stages
+            if stage in trace["conflicts"] or stage not in trace["qualified_stages"]
+        ]
+        event(
+            st,
+            runtime,
+            "decision_review",
+            case=key,
+            stage_count=len(trace["stages"]),
+            has_conflicting_signals=bool(trace["conflicts"]),
+            transcript_status=trace["transcript_status"],
+            complete=trace["complete"],
+        )
 
 
 def main():

@@ -10,8 +10,8 @@
         "Budget"
       ],
       "priority": "High",
-      "brief": "Two city records give different balances for the same year. The $914,370 difference still needs an explanation.",
-      "expected": "A reader should be able to follow the same fund from the audited year-end statement into the next budget. Any change of method or correction should be traceable.",
+      "brief": "Two city records show balances for the same day that differ by $914,370. That doesn’t show money went missing. We’re looking for the city worksheet that explains the difference.",
+      "expected": "Residents should be able to follow the same fund from the audited year-end statement into the next budget. We do not know whether a worksheet exists. If the city used another record to make the adjustments, that could explain the difference.",
       "observed": "For June 30, 2025 the audit shows $8,429,147 in General Fund balance. The later budget shows $7,514,777 in its FY2025 Actual column. The audit separately reports $7,917,399 in ending cash. The city estimated $5,709,510 for FY2026. These figures alone establish neither a loss nor two years of spending over budget.",
       "resolution": "City Finance could identify the records that bridge the two figures and label each amount by date and accounting method. If presented to the board, link the dated worksheet, final FY2026 statement and adopted minutes so residents can check the explanation.",
       "task_ids": [
@@ -549,56 +549,562 @@
     },
     {
       "id": "county-bid-audit",
-      "title": "What happened to the county’s FY2024 competitive-bidding finding?",
+      "title": "Which purchases did the state flag for missing competition?",
       "subjects": [
         "County",
         "Schools",
         "Contracts"
       ],
-      "priority": "Mild",
-      "brief": "State auditors marked the earlier county bidding finding corrected. The next check is whether later audits report a recurrence.",
-      "expected": "County purchases should follow the bidding rules applicable at the time and retain the records supporting the chosen method.",
-      "observed": "The FY2024 audit covered $933,953 of employee insurance and a $60,724 school roof project. Those were purchase amounts. The FY2025 follow-up marked the finding corrected.",
-      "resolution": "Retain both audits and link a later independent control test or a new, comparable procurement. A recurrence would need its own dated evidence.",
+      "priority": "Moderate",
+      "brief": "The state documented two purchases under one finding: $933,953 in employee insurance and a $60,724 school roof project. Its FY2025 follow-up marks the finding corrected.",
+      "expected": "Apply the county procurement rules in force at the time, including the restrictions on cooperative purchasing the auditors identified, and retain the competition, award and receiving files.",
+      "observed": "State auditors classified both items as noncompliance under Government Auditing Standards. County personnel provided records that the roof contractor was selected through OMNIA, a national purchasing cooperative. The auditors found that the cooperative route did not meet the applicable requirement for those construction materials. The insurance item is the same transaction covered by the insurance investigation.",
+      "why": "This is one documented historical controls failure with two examples. The amounts establish which purchases the auditors reviewed. The report does not calculate taxpayer losses or establish fraud.",
+      "resolution": "The underlying roof order, competitively procured or cooperative contract, vendor invoice and inspection, the dated corrective procedure, and later purchases in the same categories.",
       "task_ids": [
         "county-bid-followup"
       ],
       "contact": {
-        "name": "Cynthia Burch",
-        "role": "Warren County Purchasing Agent",
-        "phone": "931-473-2381 ext. 1003",
-        "url": "https://www.warrencountytn.gov/departments/finance_department/finance_staff.php",
-        "why": "County Purchasing maintains solicitations and bid records. The Comptroller publishes the independent audit.",
-        "script": "Where can I read the updated procurement procedure and a later example of competitive bids following the correction to 2024-003?"
+        "name": "Justin Cotten",
+        "role": "Warren County Finance Director",
+        "phone": "931-473-2381",
+        "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+        "why": "County Finance administers county, school and highway funds. It can identify purchasing files and accounting entries.",
+        "script": "Could Purchasing identify the dated corrective procedure and the bid, order, invoice and acceptance for the school roof project in state audit finding 2024-003? A redacted record is sufficient."
       },
       "evidence": [
         {
-          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=194",
+          "title": "Tennessee Comptroller · Warren County FY2024 audit",
+          "locator": "PDF page 194, Finding 2024-003",
+          "observation": "The auditors describe Warren County’s purchasing rules for the year they examined and report that competitive bids were missing for some applicable purchases.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "title": "Tennessee Comptroller · Warren County FY2024 audit",
+          "locator": "PDF page 195, Finding 2024-003 B and response",
+          "observation": "Auditors also found that the school department used a national purchasing cooperative for a $60,724 roof project that required competitive bids. Finance said it would stop using cooperative purchasing agreements for construction materials.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "title": "Tennessee Comptroller · Warren County FY2024 audit",
+          "locator": "PDF page 195, Finding 2024-003 A and response",
+          "observation": "Auditors found that competitive bids were not solicited for $933,953 of new commercial health insurance for county and highway employees. County Finance concurred and said the broker approached providers privately, omitted public notice, and put fiscal 2025 insurance out for bids.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
           "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
-          "locator": "PDF page 199",
-          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "title": "Tennessee Comptroller · Warren County FY2025 audit",
+          "locator": "PDF page 199, prior-year finding 2024-003",
+          "observation": "The independent follow-up schedule marks the purchasing finding corrected and lists no current-year finding number.",
           "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
-          "date": "2026-12-07T20:56:31+00:00"
+          "date": "2026-12-07T23:26:57+00:00"
         },
         {
-          "title": "Tennessee Comptroller · FY2024 county audit",
-          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
-          "locator": "PDF page 195",
-          "observation": "The FY2024 audit reported a failure to solicit competitive bids for $933,953 in county and highway employee insurance and a $60,724 school roof project. Those figures describe purchases, not established losses.",
-          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
-          "date": "2026-12-07T21:00:11+00:00"
-        },
-        {
-          "title": "Tennessee Comptroller · FY2024 county audit",
-          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
-          "locator": "PDF page 195",
-          "observation": "The finance director concurred. Management reported that its broker had solicited insurers privately and that construction-material purchases through cooperative agreements would stop.",
-          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
-          "date": "2026-12-07T21:00:11+00:00"
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=6",
+          "title": "Tennessee Comptroller · Warren County FY2025 audit",
+          "locator": "PDF page 6, audit highlights",
+          "observation": "The audit for the year ended June 30, 2025 reports no findings. This does not measure the price of the prior purchase or certify every later transaction.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T23:26:57+00:00"
         }
       ],
       "roadmap": [],
-      "why": "The amounts in the old audit tell us how much the purchases cost. They do not show how much money anyone lost. The county’s later correction belongs beside the original finding."
+      "reading": {
+        "known": "State auditors classified both items as noncompliance under Government Auditing Standards. County personnel provided records that the roof contractor was selected through OMNIA, a national purchasing cooperative. The auditors found that the cooperative route did not meet the applicable requirement for those construction materials. The insurance item is the same transaction covered by the insurance investigation.",
+        "missing": "The underlying roof order, competitively procured or cooperative contract, vendor invoice and inspection, the dated corrective procedure, and later purchases in the same categories.",
+        "next": "Verify the roof contractor and actual payment against a redacted order and acceptance record, retrieve the insurance rebid and compare later county and school procurements against the rules applicable then.",
+        "task_id": "county-bid-followup",
+        "citations": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "related_issues": [
+        {
+          "id": "county-insurance-bids",
+          "title": "What did the county do about $933,953 in insurance?"
+        }
+      ]
+    },
+    {
+      "id": "school-time-records",
+      "title": "What did the audit find about school payroll approvals and the $9,910 payment?",
+      "subjects": [
+        "Schools",
+        "Budget"
+      ],
+      "priority": "Moderate",
+      "brief": "Only 547 of 30,264 school time entries reviewed for February 2024 appeared to have supervisor approval. The audit also questioned support for a $9,910 payment. The FY2025 audit marks the finding corrected.",
+      "expected": "A supervisor should check the time worked before payroll releases funds. A later reviewer should be able to match extra hours to the approval and the payment.",
+      "observed": "State auditors found approval recorded on 1.8% of the February 2024 daily entries they reviewed. They also found inadequate support for $9,910 paid to the school department’s compliance manager for compensatory time and summer camp hours.",
+      "why": "The audit identified errors in time records and an overlap in recorded hours. The dollars questioned measure the payment reviewed. Any overpayment, recovery or subsequent adjustment needs its own evidence.",
+      "resolution": "The redacted reconciliation or disposition of that payment, plus a later sample showing the approval check working. The FY2025 correction status addresses the finding as a whole.",
+      "task_ids": [
+        "trace-baseline-1b"
+      ],
+      "contact": {
+        "name": "Justin Cotten",
+        "role": "Warren County Finance Director",
+        "phone": "931-473-2381 ext. 1001",
+        "url": "https://www.warrencountytn.gov/departments/finance_department/finance_staff.php",
+        "why": "County Finance gave the management response to finding 2024-004. Its payroll office can identify procedures, redacted evidence of approvals and the disposition of the questioned payment.",
+        "script": "Could you point me to the procedure adopted after finding 2024-004, a redacted test of supervisor approvals, and any existing record resolving the $9,910 item? Please omit personal payroll and student information."
+      },
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF pages 195–196 · Finding 2024-004",
+          "observation": "Auditors examined February 2024 time records and described the unsupported payment and the apparent overlap in recorded hours. Finance agreed to check approvals before release.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T23:25:25+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199 · Summary Schedule of Prior-year Findings",
+          "observation": "The later audit marks finding 2024-004 corrected. The summary gives no itemized disposition of the $9,910.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T23:25:25+00:00"
+        }
+      ],
+      "roadmap": [],
+      "reading": {
+        "known": "State auditors found approval recorded on 1.8% of the February 2024 daily entries they reviewed. They also found inadequate support for $9,910 paid to the school department’s compliance manager for compensatory time and summer camp hours.",
+        "missing": "The redacted reconciliation or disposition of that payment, plus a later sample showing the approval check working. The FY2025 correction status addresses the finding as a whole.",
+        "next": "Check school Finance and the next county audit for follow-up records",
+        "task_id": "trace-baseline-1b",
+        "citations": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "school-contract-approvals",
+      "title": "When did the school board approve these contracts, and what did they cost?",
+      "subjects": [
+        "Schools",
+        "Contracts"
+      ],
+      "priority": "High",
+      "brief": "The December 10 agenda asks the board to approve executive minutes from October and November. Several entries name agreements or orders without showing a price. The signature dates and the board’s final action still need records.",
+      "expected": "A resident should be able to place the executive action, signature and full-board decision in date order and see the price. An earlier signature would also need to be checked against the authority in effect that day.",
+      "observed": "The December 10, 2026 consent agenda lists earlier executive minutes for an Instructure order, My Benefits Channel amendment, Navigate 360 agreement and a change order, among other items. Their line titles give earlier dates without dollar amounts.",
+      "why": "Approving minutes, signing a contract and committing public money can happen on different dates. These agenda titles alone do not establish that contracts were signed before authorization.",
+      "resolution": "Obtain the signed agreements and price schedules, any delegated purchasing authority, and the adopted minutes or vote for each item. Then match invoices and payments to those agreements.",
+      "task_ids": [
+        "trace-baseline-2"
+      ],
+      "contact": {
+        "name": "Grant Swallows",
+        "role": "Warren County Director of Schools",
+        "phone": "931-668-4022 ext. 11103",
+        "url": "https://www.warrenschools.com/district-departmentsandservices/director-of-schools-office",
+        "why": "The Director’s office can route residents to the office holding signed agreements and the board’s official minutes.",
+        "script": "Could you point me to the signed instruments, prices and effective dates behind the December 10 consent items, the delegation in force on the signature dates, and the minutes showing the board’s decision?"
+      },
+      "evidence": [
+        {
+          "title": "Warren County Board of Education · December 10, 2026 agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "Items 3.A.(2)–(10) · Board Meeting & Executive Minutes for Approval",
+          "observation": "The consent list includes dated executive minutes for multiple named contracts, agreements and orders. The list does not show the signature pages or their prices.",
+          "sha256": "f64cd13be27dcb195c1de66579a9047be0116652e436d7ad130e5d720160a186",
+          "date": "2026-12-07T23:25:25+00:00"
+        }
+      ],
+      "roadmap": [
+        {
+          "date": "2026-12-10",
+          "label": "Scheduled school board meeting",
+          "detail": "The agenda is posted for 5 p.m. Central. Check subsequent minutes for the recorded action and any separate votes.",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205"
+        }
+      ],
+      "reading": {
+        "known": "The December 10, 2026 consent agenda lists earlier executive minutes for an Instructure order, My Benefits Channel amendment, Navigate 360 agreement and a change order, among other items. Their line titles give earlier dates without dollar amounts.",
+        "missing": "Obtain the signed agreements and price schedules, any delegated purchasing authority, and the adopted minutes or vote for each item. Then match invoices and payments to those agreements.",
+        "next": "Check the December 10 action and request the underlying signed records if still unavailable",
+        "task_id": "trace-baseline-2",
+        "citations": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "county-meeting-packets",
+      "title": "Which County Commission meeting packets can residents actually read?",
+      "subjects": [
+        "County"
+      ],
+      "priority": "Moderate",
+      "brief": "We found a 113-page county meeting file dated June 23, 2025, with financial exhibits inside. That answers one meeting. Which other meetings have a complete packet that residents can reach?",
+      "expected": "Residents looking up a meeting should be able to open its agenda and supporting exhibits and, later, find the adopted minutes. A meeting notice on its own tells readers little about the proposed action.",
+      "observed": "The County Commission links to a June 2025 file labeled “Agenda.” Page 2 lists exhibits. Page 40 contains a Health Department fund report. A separate commission link opens the folder for minutes.",
+      "why": "A resident needs the same supporting papers the commissioners used. One verified packet disproves the claim that none appeared online after July 2024. It does not establish coverage for the intervening or later meetings, or when a file was first posted.",
+      "resolution": "Compare each meeting with a dated notice, the actual packet and exhibits, and adopted minutes. Ask the Clerk for the packet supplied to commissioners where a link cannot be located.",
+      "task_ids": [
+        "trace-baseline-3"
+      ],
+      "contact": {
+        "name": "Lesa Scott",
+        "role": "Warren County Clerk",
+        "phone": "931-473-2623",
+        "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+        "why": "The Clerk’s official page lists County Court minutes among its services. The commission separately publishes links for agendas and minutes.",
+        "script": "Where can I find the complete packet and attachments provided to commissioners for each full-court meeting since July 2024? If the archive moved, could you point me to the replacement index and the packets still held offline?"
+      },
+      "evidence": [
+        {
+          "title": "Warren County · June 23, 2025 full-court meeting",
+          "url": "https://www.warrencountytn.gov/June%2023%2C%202025%20-%20Agenda.pdf?t=202507021727550#page=2",
+          "locator": "PDF page 2 · department reports and attachments",
+          "observation": "Page 2 lists attached records for the June meeting. The published PDF contains 113 pages.",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "date": "2026-12-07T23:25:25+00:00"
+        },
+        {
+          "title": "Warren County · financial exhibit inside the meeting file",
+          "url": "https://www.warrencountytn.gov/June%2023%2C%202025%20-%20Agenda.pdf?t=202507021727550#page=40",
+          "locator": "PDF page 40 · 186 Health Department ARP Fund",
+          "observation": "Page 40 contains an actual fiscal-year comparison by account, showing that the file includes supporting documents.",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "date": "2026-12-07T23:25:25+00:00"
+        },
+        {
+          "title": "Warren County Commission · official index",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "locator": "Full Court Agenda and Court Docket/Minutes links",
+          "observation": "The official commission page links to the 2025 full-court file, the prior meeting archive and a separate minutes folder.",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "date": "2026-12-07T23:25:25+00:00"
+        }
+      ],
+      "roadmap": [],
+      "reading": {
+        "known": "The County Commission links to a June 2025 file labeled “Agenda.” Page 2 lists exhibits. Page 40 contains a Health Department fund report. A separate commission link opens the folder for minutes.",
+        "missing": "Compare each meeting with a dated notice, the actual packet and exhibits, and adopted minutes. Ask the Clerk for the packet supplied to commissioners where a link cannot be located.",
+        "next": "Recheck the commission and clerk archives by meeting date",
+        "task_id": "trace-baseline-3",
+        "citations": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "county-insurance-bids",
+      "title": "How did Warren County choose its $933,953 employee insurance plan?",
+      "subjects": [
+        "County",
+        "Contracts",
+        "Budget"
+      ],
+      "priority": "High",
+      "brief": "State auditors found that $933,953 in county employee insurance was purchased without the required competitive bids. The next audit marks the finding corrected.",
+      "expected": "The county should retain the notice required for that purchase, each responsive offer, the selection record and dated terms that let residents compare coverage.",
+      "observed": "The purchase covered county and highway employees. The Finance Director agreed with the auditors and said the broker had privately sought offers without a public notice. He reported that the county bid the FY2025 insurance. The Comptroller later marked finding 2024-003 corrected.",
+      "why": "A competitive process lets the public compare price and coverage. The audit gives a purchase amount and a process finding. It does not calculate an overpayment.",
+      "resolution": "The original offer comparison, broker compensation and FY2025 rebid file would show who competed, which benefits were included and how the award was selected.",
+      "task_ids": [
+        "trace-baseline-1"
+      ],
+      "contact": {
+        "name": "Justin Cotten",
+        "role": "Warren County Finance Director",
+        "phone": "931-473-2381",
+        "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+        "why": "County Finance administers county, school and highway funds. It can identify purchasing files and accounting entries.",
+        "script": "Could County Finance point me to the FY2025 public bid notice, specifications, offers and award for county employee insurance, and any public summary of the broker’s compensation? Please omit employee and claims information."
+      },
+      "evidence": [
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "title": "Tennessee Comptroller · Warren County FY2024 audit",
+          "locator": "PDF page 195, Finding 2024-003 A and response",
+          "observation": "Auditors found that competitive bids were not solicited for $933,953 of new commercial health insurance for county and highway employees. County Finance concurred and said the broker approached providers privately, omitted public notice, and put fiscal 2025 insurance out for bids.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=194",
+          "title": "Tennessee Comptroller · Warren County FY2024 audit",
+          "locator": "PDF page 194, Finding 2024-003",
+          "observation": "The auditors describe Warren County’s purchasing rules for the year they examined and report that competitive bids were missing for some applicable purchases.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "title": "Tennessee Comptroller · Warren County FY2025 audit",
+          "locator": "PDF page 199, prior-year finding 2024-003",
+          "observation": "The independent follow-up schedule marks the purchasing finding corrected and lists no current-year finding number.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=6",
+          "title": "Tennessee Comptroller · Warren County FY2025 audit",
+          "locator": "PDF page 6, audit highlights",
+          "observation": "The audit for the year ended June 30, 2025 reports no findings. This does not measure the price of the prior purchase or certify every later transaction.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T23:26:57+00:00"
+        }
+      ],
+      "roadmap": [],
+      "reading": {
+        "known": "The purchase covered county and highway employees. The Finance Director agreed with the auditors and said the broker had privately sought offers without a public notice. He reported that the county bid the FY2025 insurance. The Comptroller later marked finding 2024-003 corrected.",
+        "missing": "The original offer comparison, broker compensation and FY2025 rebid file would show who competed, which benefits were included and how the award was selected.",
+        "next": "Check the county’s public notices and purchasing records for the dated specifications, offers, award, effective policy and renewal options. Align employee counts and benefits before comparing premiums.",
+        "task_id": "trace-baseline-1",
+        "citations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "related_issues": [
+        {
+          "id": "county-bid-audit",
+          "title": "What did auditors find about the school roof and insurance purchases?"
+        }
+      ]
+    },
+    {
+      "id": "county-community-funding",
+      "title": "Who received Warren County’s community funding, and where are the reports?",
+      "subjects": [
+        "County",
+        "Budget"
+      ],
+      "priority": "Moderate",
+      "brief": "Warren County approved a schedule with $784,066.65 across 22 lines. One recipient appears twice, and the minutes record a $5,000 change. The checks and annual filings are still to be matched.",
+      "expected": "Resolution 5-2026 directs funded nonprofit charitable organizations to file a certified annual report with the County Clerk and the disbursing official and describes conditions for use of the funds. Match those conditions to each recipient’s legal status.",
+      "observed": "The 22 printed appropriations name 21 different recipients. The Chamber of Commerce appears in two sections, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The minutes also record a vote reallocating $5,000 to the Warren County Emergency Food Bank, which is absent from the signed schedule as printed. The later county budget’s supplemental table lists $766,066.65 awarded. Two separately budgeted lines total the $18,000 difference, but the $5,500 line names no payee.",
+      "why": "A budget line authorizes spending. A disbursement records money actually sent. A filed annual report can explain how a recipient proposed to use the funds. Residents need the three records together.",
+      "resolution": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
+      "task_ids": [
+        "trace-baseline-7"
+      ],
+      "contact": {
+        "name": "Lesa Scott",
+        "role": "Warren County Clerk",
+        "phone": "931-473-2623",
+        "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+        "why": "The resolution directs covered organizations to file reports with the County Clerk and the disbursing official. County Finance can identify the related disbursements.",
+        "script": "Could the Clerk point me to the final amended schedule for Resolution 5-2026 and the filing register or reports received under it? Could Finance identify the corresponding FY2027 payments and the $5,000 Food Bank reallocation?"
+      },
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=6",
+          "title": "Warren County Commission · June 22, 2026 minutes and signed Resolution 5-2026",
+          "locator": "PDF pages 6–8, sections 1–22",
+          "observation": "The 22 line amounts total $784,066.65. Sections 12 and 13 both name the Chamber. The 21 distinct printed names are not a verified count of eventual payees.",
+          "sha256": "075c92eb7e840153b90ac19ea4e09f5f70f03b36faa412fd7ee3d26085bd239f",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=3",
+          "title": "Warren County Commission · June 22, 2026 minutes and signed Resolution 5-2026",
+          "locator": "PDF page 3, carryover text before item 6",
+          "observation": "The page begins mid-sentence and records a $5,000 reallocation to the Warren County Emergency Food Bank, with 19 ayes and one pass. The original motion then received 20 ayes. The visible text does not identify the source line.",
+          "sha256": "075c92eb7e840153b90ac19ea4e09f5f70f03b36faa412fd7ee3d26085bd239f",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=8",
+          "title": "Warren County Commission · June 22, 2026 minutes and signed Resolution 5-2026",
+          "locator": "PDF page 8, conditions 1–4 and signatures",
+          "observation": "The resolution records passage June 22. It requires covered charitable organizations to file a certified annual report with the Clerk and disbursing official. The resolution alone supplies no filing receipt or proof of payment.",
+          "sha256": "075c92eb7e840153b90ac19ea4e09f5f70f03b36faa412fd7ee3d26085bd239f",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=30",
+          "title": "Warren County FY2026–27 certified budget",
+          "locator": "PDF page 30, C-1, Awarded 2026–2027 column and Total Nonprofits",
+          "observation": "The certified budget’s supplemental schedule totals $766,066.65. It includes $7,000 for the Chamber, $230,000 for Emergency Communications and $120,000 for the library. These are awarded amounts.",
+          "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=28",
+          "title": "Warren County FY2026–27 certified budget",
+          "locator": "PDF page 28, General Fund account 57500-316, Soil Conservation",
+          "observation": "The budget separately provides $12,500 for Soil Conservation contributions.",
+          "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=29",
+          "title": "Warren County FY2026–27 certified budget",
+          "locator": "PDF page 29, General Fund account 58500-316, Contributions to Other Agencies",
+          "observation": "A separate $5,500 contributions line names no payee. Together with the $12,500 soil amount, this exactly bridges the $18,000 subtotal difference. The ledger and funding resolution are needed to identify the payee.",
+          "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "date": "2026-12-07T23:26:57+00:00"
+        }
+      ],
+      "roadmap": [],
+      "reading": {
+        "known": "The 22 printed appropriations name 21 different recipients. The Chamber of Commerce appears in two sections, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The minutes also record a vote reallocating $5,000 to the Warren County Emergency Food Bank, which is absent from the signed schedule as printed. The later county budget’s supplemental table lists $766,066.65 awarded. Two separately budgeted lines total the $18,000 difference, but the $5,500 line names no payee.",
+        "missing": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
+        "next": "Reconcile the funding lines and reallocation to the certified budget and ledger. Check the filing date and applicable condition for each covered organization, and look for both custodians’ copies before labeling anything overdue.",
+        "task_id": "trace-baseline-7",
+        "citations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "appropriation_lines": [
+        {
+          "section": 1,
+          "recipient": "Warren County Soil and Conservation District",
+          "authorized_cents": 1250000,
+          "pdf_page": 6
+        },
+        {
+          "section": 2,
+          "recipient": "Main Street McMinnville",
+          "authorized_cents": 640000,
+          "pdf_page": 6
+        },
+        {
+          "section": 3,
+          "recipient": "Warren County Memorial Airport Pilots and Tech Corporation – EAA Chapter 1700",
+          "authorized_cents": 500000,
+          "pdf_page": 6
+        },
+        {
+          "section": 4,
+          "recipient": "Young Men United",
+          "authorized_cents": 300000,
+          "pdf_page": 6
+        },
+        {
+          "section": 5,
+          "recipient": "Families in Crisis",
+          "authorized_cents": 1000000,
+          "pdf_page": 6
+        },
+        {
+          "section": 6,
+          "recipient": "McMinnville Special Games",
+          "authorized_cents": 1250000,
+          "pdf_page": 6
+        },
+        {
+          "section": 7,
+          "recipient": "Pregnancy Care Center of McMinnville",
+          "authorized_cents": 500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 8,
+          "recipient": "McMinnville-Warren County Senior Citizens Center/Warren County C.A.R.E.S.",
+          "authorized_cents": 4500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 9,
+          "recipient": "Warren County Home Delivery Meals",
+          "authorized_cents": 2500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 10,
+          "recipient": "Magness Memorial Library",
+          "authorized_cents": 12000000,
+          "pdf_page": 7
+        },
+        {
+          "section": 11,
+          "recipient": "Warren County A & L Fair",
+          "authorized_cents": 1716665,
+          "pdf_page": 7
+        },
+        {
+          "section": 12,
+          "recipient": "McMinnville-Warren County Chamber of Commerce",
+          "authorized_cents": 550000,
+          "pdf_page": 7
+        },
+        {
+          "section": 13,
+          "recipient": "McMinnville-Warren County Chamber of Commerce",
+          "authorized_cents": 700000,
+          "pdf_page": 7
+        },
+        {
+          "section": 14,
+          "recipient": "Warren County Emergency Communications District",
+          "authorized_cents": 23000000,
+          "pdf_page": 7
+        },
+        {
+          "section": 15,
+          "recipient": "Centertown Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 16,
+          "recipient": "Collins River Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 17,
+          "recipient": "Harrison Ferry Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 18,
+          "recipient": "Morrison Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 19,
+          "recipient": "North Warren Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 7
+        },
+        {
+          "section": 20,
+          "recipient": "Rock Island/Campaign Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 8
+        },
+        {
+          "section": 21,
+          "recipient": "Viola Volunteer Fire Department",
+          "authorized_cents": 3500000,
+          "pdf_page": 8
+        },
+        {
+          "section": 22,
+          "recipient": "Warren County Rescue Squad",
+          "authorized_cents": 3500000,
+          "pdf_page": 8
+        }
+      ]
     }
   ],
   "lead_groups": [
@@ -609,7 +1115,7 @@
       "scope": "Research report · Finding 2024-003 and response",
       "status": "Corrected in FY2025 audit",
       "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
-      "case_id": "county-bid-audit"
+      "case_id": "county-insurance-bids"
     },
     {
       "id": "baseline-1b",
@@ -618,7 +1124,7 @@
       "scope": "Research report · Finding 2024-004",
       "status": "Earlier finding corrected",
       "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=196",
-      "case_id": "school-amendment"
+      "case_id": "school-time-records"
     },
     {
       "id": "baseline-2",
@@ -627,16 +1133,16 @@
       "scope": "Research report · Agenda items 3.A to 3.C",
       "status": "Related case available",
       "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
-      "case_id": "school-amendment"
+      "case_id": "school-contract-approvals"
     },
     {
       "id": "baseline-3",
       "title": "County Commission meeting records and committee rosters",
       "question": "Compare each county meeting packet and certified committee appointment with its published index entry.",
       "scope": "Research report · Docket, agenda and minutes links",
-      "status": "Unverified lead",
+      "status": "2025 packet verified; other meetings under review",
       "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
-      "case_id": null
+      "case_id": "county-meeting-packets"
     },
     {
       "id": "baseline-4",
@@ -670,9 +1176,9 @@
       "title": "Community appropriations and reports",
       "question": "Match the county appropriation to the signed resolution, payment ledger and recipient report.",
       "scope": "Research report · Official source to check",
-      "status": "Unverified lead",
+      "status": "Signed schedule checked; transfers and filings open",
       "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
-      "case_id": null
+      "case_id": "county-community-funding"
     },
     {
       "id": "baseline-8",

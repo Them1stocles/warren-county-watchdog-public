@@ -22,6 +22,36 @@ def reference(url):
     return '<a href="' + escape(url, quote=True) + '">Official record</a>'
 
 
+def trace_lines(case):
+    trace=case.get('decision_review')
+    if not trace:return ['Decision and promise review queued.', '']
+    entries=['**Decision and promise review** · '+value(trace['checked_at']), '']
+    def citation(ident):
+        r=trace['citations'][ident]
+        return reference(r['url'])+' · '+value(r['locator'])+' · '+value(r['section'].replace('_',' '))
+    for stage,signals in trace['stages'].items():
+        # Show examples of differing accounts before extra copies of either version.
+        unique={s['status']:s for s in signals}
+        for status,row in list(unique.items())[:4]:
+            entries.append('- '+value(stage.replace('_',' '))+' · '+value(status.replace('_',' '))+' · '+citation(row['evidence']))
+    if trace['conflicts']:
+        entries+=['','Reconcile conflicting records for '+', '.join(value(k.replace('_',' ')) for k in trace['conflicts'])+'.']
+    if trace['promises']:
+        entries+=['','**Statements to verify**']
+        for promise in trace['promises']:
+            entries.append('- '+value(promise['speaker'])+' · '+value(promise['action'])+' · Deadline '+value(promise['deadline_as_stated'])+' · Fulfillment '+value(promise['fulfillment'])+' · '+citation(promise['evidence']))
+    else:entries+=['','No attributable commitment has been established in the passages reviewed.']
+    entries+=['','**Outstanding records**']
+    for step in trace['next_records']:
+        entries.append('- '+value(step['stage'].replace('_',' '))+' · '+value(step['likely_custodian'])+' · Check '+value(step['next_due']))
+    entries+=['','Recording and transcript coverage · '+value(trace['transcript_status'].replace('_',' '))]
+    for media in trace['media']:
+        entries.append('- '+value(media['kind'])+' · '+reference(media['url'])+' · Listed by '+reference(media['linked_by']))
+    if not trace['complete'] or trace.get('citation_display_limited'):
+        entries.append('Further receipts remain in the private record.')
+    return entries+['']
+
+
 def render(state):
     docs = state['documents']
     cases = state['cases']
@@ -33,7 +63,18 @@ def render(state):
     for name, channel in sorted(state['indexes'].items()):
         lines.append('- ' + value(name) + ' · ' + value(channel['status']))
     lines.extend(['', 'Document status counts ' + ', '.join(f'{value(k)} {n}' for k, n in sorted(coverage.items())) + '.', '',
-                  '## Cases due for review', ''])
+                  '## Possible updates to existing investigations', '',
+                  'Check the original passage against the existing assignment. A later mention can refer to another project or a different accounting period.', ''])
+    citations = {row['id']: row for row in state.get('evidence', [])}
+    matches = sorted(state.get('public_case_matches', {}).values(), key=lambda match: match['observed_at'], reverse=True)
+    if not matches:
+        lines.append('No recent matches in this pass.')
+    for match in matches[:40]:
+        receipt = citations.get(match['evidence_id'])
+        location = (reference(docs[receipt['document']]['url']) + ' · ' + value(receipt['locator'])
+                    if receipt else 'Earlier receipt ' + value(match['evidence_id']))
+        lines.append('- ' + value(match['task_id']) + ' · ' + location + ' · ' + value(match['observed_at']))
+    lines.extend(['', '## Cases due for review', ''])
     for key, case in sorted(cases.items(), key=lambda row: (row[1]['due'], row[0])):
         doc = docs[case['origin']]
         lines.extend([f"### {value(case['headline'])}", '',
@@ -41,6 +82,7 @@ def render(state):
                       reference(doc['url']) + ' · Case ' + value(key), '',
                       value(case.get('review_question') or case.get('next_record') or
                             'Match the decision to an order, disbursement and signed acceptance, or identify what would disprove the lead.'), ''])
+        lines.extend(trace_lines(case))
     return '\n'.join(lines)
 
 

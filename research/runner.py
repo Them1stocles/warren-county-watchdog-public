@@ -43,6 +43,7 @@ MAX_TEXT = 8 * 1024 * 1024
 HOST_PATH = {
     "www.mcminnvilletn.gov": "/",
     "www.warrencountytn.gov": "/",
+    "d3n9y02raazwpg.cloudfront.net": "/warrencountytn/",
     "www.warrenschools.com": "/",
     "mcminnvilletn.gov": "/",
     "cms2.revize.com": "/revize/mcminnville/",
@@ -80,6 +81,7 @@ def official(url):
     if url.split("#", 1)[0] in {
         "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
         "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",
+        "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
         "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
     }:
         return True
