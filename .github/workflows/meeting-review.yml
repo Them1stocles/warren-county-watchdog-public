@@ -19,11 +19,17 @@ jobs:
           ref: main
           persist-credentials: false
       - name: Verify privacy of the research destination
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          # An anonymous request must not be able to read the private repository.
-          test "$(curl -sS -o /dev/null --max-time 15 -w '%{http_code}' https://api.github.com/repos/Them1stocles/warren-county-watchdog-operations)" = 404
-          command -v pdftotext >/dev/null
+          # The public project token must not be able to read the private repository.
+          visibility=$(curl -sS -o /dev/null --max-time 15 -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/Them1stocles/warren-county-watchdog-operations)
+          if test "$visibility" != 404; then echo "Private-store isolation check returned HTTP $visibility"; exit 1; fi
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: Them1stocles/warren-county-watchdog-operations

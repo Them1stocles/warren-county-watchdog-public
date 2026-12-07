@@ -206,10 +206,13 @@ def evidence_units(b,url,parser):
 def words(s):
     return {x for x in re.findall(r'[a-z]{4,}',s.lower()) if x not in STOP}
 
-def segments(text):
+HOUSEKEEPING=re.compile(r'(?:^|[) .])(adjourn(?:ment)?|roll call|pledge of allegiance|call to order|moment of silence|establish a quorum|approval of (?:the )?agenda)\b',re.I)
+
+def segments(text,meeting=False):
     lines=[clean(x) for x in text.splitlines() if clean(x)]
     for i,line in enumerate(lines):
-        if not BUSINESS.search(line):continue
+        if not BUSINESS.search(line):
+            if not (meeting and ITEM.match(line) and len(words(line))>=2 and not HOUSEKEEPING.search(line)):continue
         end=i+1
         while end<len(lines) and end<i+3 and not ITEM.match(lines[end]) and not FORMAL.search(lines[end]) and len(line)<260:
             line+=' '+lines[end];end+=1
@@ -323,9 +326,108 @@ def screen_register(st,checked):
                 event(st,checked,'private_screen',case=key,rule='related_orders_review')
 
 
-def review(st,now,net,parser,archive=None,registry=None):
+def select_followup_documents(st,available,checked,used):
+    """Fetch at most two further officially linked documents for due open questions."""
+    chosen=[];reserved=set(used)
+    for case_id,case in sorted(st['cases'].items(),key=lambda item:(item[1]['checks'],item[1]['opened_at'],item[0])):
+        if case['due']>checked:continue
+        origin=st['documents'][case['origin']];terms=words(case['headline'])
+        ranked=[]
+        for src,did,posted,url,label in available:
+            if src['jurisdiction']!=case['jurisdiction'] or did==case['origin'] or did in reserved:continue
+            if did in st['documents'] and st['documents'][did]['due']>checked:continue
+            terms_hit=len(terms & words(label+' '+unquote(urlsplit(url).path)))
+            role=src['role']; desired=role in ('finance','procurement') and src['id']!=origin['source']
+            if not (desired or terms_hit>=2 or (src['role']=='meeting' and 'minute' in label.lower())):continue
+            if posted and len(posted)==8 and posted[:4].isdigit() and int(posted[:4])<int(checked[:4])-1:continue
+            ranked.append((terms_hit*4+(3 if desired else 1),posted,src['id'],did,src,url,label))
+        if ranked:
+            _,_,_,did,src,url,label=max(ranked,key=lambda r:r[:4]);reserved.add(did)
+            chosen.append((case_id,src,did,url,label))
+        if len(chosen)>=2:break
+    return chosen
+
+# Specific aliases supplement the editor's search terms. In particular a
+# generic reference to an engine or a closing never identifies a public case.
+IDENTITY={
+    'engine-award':(('3126e','engine'),('dump truck','engine'),('dump-truck','engine'),('engine','stowers','core')),
+    'magness-closing':(('magness','property'),('magness','real estate'),('magness','closing'),('magness','proceeds')),
+    'school-amendment-outcome':(('my benefits channel','amendment'),),
+    'camera-payment':(('axon','body camera'),('2026-32','axon')),
+    'fire-truck-delivery':(('2026-42','f250'),('2026-42','ford'),('88762','ford')),
+}
+def relate_published(st,public_cases,public_tasks,checked):
+    if not public_cases:return
+    tasks={t['id']:t for t in public_tasks}
+    seen=set(st.setdefault('public_case_matches',{}))
+    events=st['public_case_matches']
+    for case in public_cases:
+        cid=case['id']; jurisdiction='schools' if cid.startswith('school-') else ('county' if cid.startswith('county-') else 'city')
+        for tid in case['task_ids']:
+            if tid not in tasks:continue
+            termsets=IDENTITY.get(tid)
+            if termsets is None:
+                # Match all registered terms in a single passage. At least one must
+                # identify a specific fiscal year, vendor, instrument or amount.
+                termsets=[src.get('terms',[]) for src in tasks[tid].get('sources',[])]
+                termsets=[ts for ts in termsets if len(ts)>=2 and any(re.search(r'20\d\d|\d[,-]\d',term) for term in ts)]
+            for r in st['evidence']:
+                obj=st['documents'][r['document']]
+                if obj['jurisdiction']!=jurisdiction:continue
+                phrase=r['excerpt'].casefold()
+                if not any(all(t.casefold() in phrase for t in group) for group in termsets):continue
+                key=digest(cid+'|'+tid+'|'+r['id'])
+                if key in seen:continue
+                seen.add(key);events[key]={'case_id':cid,'task_id':tid,'evidence_id':r['id'],'observed_at':checked,
+                    'status':'private_comparison','question':'Verify item, period, legal actor and stage against the current case; check for deferred, withdrawn or superseding action.'}
+                event(st,checked,'possible_public_case_update',case_id=cid,task=tid,evidence=r['id'])
+
+
+def check_document(st,src,did,net,now,parser,archive,raw):
+    doc=st['documents'];obj=doc[did];url=obj['url'];h='';initial=False;checked=stamp(now)
+    try:
+        b=net.get(url);h=sha(b);versions=obj['versions']
+        if not versions or h!=versions[-1]['sha256']:
+            arch=archive_original(archive,b,h)
+            if versions and h in [v['sha256'] for v in versions]:
+                event(st,checked,'earlier_bytes_reappeared',document=did,digest=h)
+            versions.append({'sha256':h,'fetched_at':checked,'bytes':len(b),'archive':arch,'locator_count':0,'cursor':0})
+            initial=True
+        ver=versions[-1]
+        if ver.get('complete'):
+            obj.update(status='unchanged',due=stamp(now+timedelta(days=2)),last_checked=checked,failures=0)
+            event(st,checked,'document_check',document=did,status='unchanged',digest=h)
+            return
+        units=evidence_units(b,url,parser);ver['locator_count']=len(units)
+        observed=set();seen_text=set();batch=[]
+        for loc,t in units:
+            for line in segments(t,src['role'] in ('meeting','county_years')):
+                norm=clean(line.casefold())
+                if norm in seen_text:continue
+                seen_text.add(norm);batch.append((loc,line))
+        start=ver['cursor']
+        # A large packet is paged across runs without discarding unexamined items.
+        for loc,line in batch[start:start+20]:
+            candidate=put_evidence(st,did,h,raw,loc,line,src,checked)
+            if candidate:observed.add(candidate)
+        ver['cursor']=min(len(batch),start+20);ver['complete']=ver['cursor']==len(batch)
+        meaningful=digest('\n'.join(sorted(seen_text)))
+        ver['meaningful_digest']=meaningful
+        same=initial and len(versions)>1 and meaningful==versions[-2].get('meaningful_digest')
+        # A layout or metadata revision preserves the evidence but should not open
+        # a lead for an unchanged procurement clause.
+        obj.update(status='layout_or_metadata' if same else ('checked' if ver['complete'] else 'more_items'),
+                   due=stamp(now+timedelta(hours=48 if ver['complete'] else 4)),last_checked=checked,failures=0)
+        event(st,checked,'document_check',document=did,digest=h,status=obj['status'],candidate_count=len(observed),archive=ver['archive'])
+    except (Failure,parser.CheckFailure) as exc:
+        reason=exc.status if isinstance(exc,parser.CheckFailure) else str(exc)
+        obj.update(status=reason,last_checked=checked,failures=obj['failures']+1)
+        obj['due']=stamp(now+timedelta(hours=min(7*24,6*2**min(5,obj['failures']-1))))
+        event(st,checked,'document_check',document=did,status=reason,digest=h or None,next_due=obj['due'])
+
+def review(st,now,net,parser,archive=None,registry=None,public_cases=(),public_tasks=()):
     checked=stamp(now); registry=registry or json.loads((ROOT/'sources.json').read_text())['sources']
-    doc=st['documents']; raw={r['id'] for r in st['evidence']}; due=[]
+    doc=st['documents']; raw={r['id'] for r in st['evidence']}; due=[]; available=[]
     for src in registry:
         record=st['indexes'].setdefault(src['id'],{'seen':{},'url':src['url']})
         try:
@@ -337,6 +439,7 @@ def review(st,now,net,parser,archive=None,registry=None):
             seen=record['seen']; known={digest(urlkey(u)) for _,u,_ in rows}
             for i,(posted,url,label) in enumerate(rows):
                 did=digest(urlkey(url));prior=seen.get(did)
+                if i<25:available.append((src,did,posted,url,label))
                 if prior is None:
                     if not first or i<3:
                         doc.setdefault(did,{'url':url,'title':label,'source':src['id'],'jurisdiction':src['jurisdiction'],'due':checked,'failures':0,'versions':[]})
@@ -368,45 +471,15 @@ def review(st,now,net,parser,archive=None,registry=None):
         if len(used)>=MAX_DOCS or net.count>=FETCH_LIMIT:break
         if did in used:continue
         used.add(did);obj=doc[did];url=obj['url'];h='';initial=False
-        try:
-            b=net.get(url);h=sha(b);versions=obj['versions']
-            if not versions or h!=versions[-1]['sha256']:
-                arch=archive_original(archive,b,h)
-                if versions and h in [v['sha256'] for v in versions]:
-                    event(st,checked,'earlier_bytes_reappeared',document=did,digest=h)
-                versions.append({'sha256':h,'fetched_at':checked,'bytes':len(b),'archive':arch,'locator_count':0,'cursor':0})
-                initial=True
-            ver=versions[-1]
-            if ver.get('complete'):
-                obj.update(status='unchanged',due=stamp(now+timedelta(days=2)),last_checked=checked,failures=0)
-                event(st,checked,'document_check',document=did,status='unchanged',digest=h)
-                continue
-            units=evidence_units(b,url,parser);ver['locator_count']=len(units)
-            observed=set();seen_text=set();batch=[]
-            for loc,t in units:
-                for line in segments(t):
-                    norm=clean(line.casefold())
-                    if norm in seen_text:continue
-                    seen_text.add(norm);batch.append((loc,line))
-            start=ver['cursor']
-            # A large packet is paged across runs without discarding unexamined items.
-            for loc,line in batch[start:start+20]:
-                candidate=put_evidence(st,did,h,raw,loc,line,src,checked)
-                if candidate:observed.add(candidate)
-            ver['cursor']=min(len(batch),start+20);ver['complete']=ver['cursor']==len(batch)
-            meaningful=digest('\n'.join(sorted(seen_text)))
-            ver['meaningful_digest']=meaningful
-            same=initial and len(versions)>1 and meaningful==versions[-2].get('meaningful_digest')
-            # A layout or metadata revision preserves the evidence but should not open
-            # a lead for an unchanged procurement clause.
-            obj.update(status='layout_or_metadata' if same else ('checked' if ver['complete'] else 'more_items'),
-                       due=stamp(now+timedelta(hours=48 if ver['complete'] else 4)),last_checked=checked,failures=0)
-            event(st,checked,'document_check',document=did,digest=h,status=obj['status'],candidate_count=len(observed),archive=ver['archive'])
-        except (Failure,parser.CheckFailure) as exc:
-            reason=exc.status if isinstance(exc,parser.CheckFailure) else str(exc)
-            obj.update(status=reason,last_checked=checked,failures=obj['failures']+1)
-            obj['due']=stamp(now+timedelta(hours=min(7*24,6*2**min(5,obj['failures']-1))))
-            event(st,checked,'document_check',document=did,status=reason,digest=h or None,next_due=obj['due'])
+        check_document(st,src,did,net,now,parser,archive,raw)
+    for case_id,src,did,url,label in select_followup_documents(st,available,checked,used):
+        if net.count>=FETCH_LIMIT:break
+        used.add(did)
+        doc.setdefault(did,{'url':url,'title':label,'source':src['id'],'jurisdiction':src['jurisdiction'],
+                            'due':checked,'failures':0,'versions':[]})
+        check_document(st,src,did,net,now,parser,archive,raw)
+        event(st,checked,'followup_retrieval',case=case_id,document=did,status=doc[did]['status'])
+    relate_published(st,public_cases,public_tasks,checked)
     screen_register(st,checked);follow(st,now);st['revision']+=1;st['as_of']=checked
     return st
 
@@ -421,7 +494,10 @@ def main():
     if st.get('schema_version')!=1:raise Failure('schema')
     loader=importlib.util.spec_from_file_location('bounded_records_reader',args.reader)
     parser=importlib.util.module_from_spec(loader);loader.loader.exec_module(parser)
-    review(st,datetime.now(timezone.utc),Fetch(),parser,args.archive)
+    records_root=args.reader.parent
+    public_cases=json.loads((records_root/'cases.json').read_text())['cases']
+    public_tasks=json.loads((records_root/'tasks.json').read_text())['tasks']
+    review(st,datetime.now(timezone.utc),Fetch(),parser,args.archive,public_cases=public_cases,public_tasks=public_tasks)
     data=json.dumps(st,separators=(',',':'),ensure_ascii=False).encode()
     if len(data)>STATE_LIMIT:raise Failure('state_capacity')
     args.state.parent.mkdir(parents=True,exist_ok=True)
