@@ -85,7 +85,7 @@ function renderEvidence(evidence) {
   return details;
 }
 
-function renderHistory(attempts) {
+function renderHistory(attempts, evidence) {
   const details = disclosure('View the agent’s search history (' + attempts.length + ')');
   const list = element('ol', undefined, 'attempts');
   for (const attempt of attempts) {
@@ -99,6 +99,15 @@ function renderHistory(attempts) {
       const check = element('li');
       const title = item.title || item.source_id;
       check.append(link(item.url_role === 'parent_index' ? title + ' · find via official index' : title, item.url));
+      const cited = item.sha256 && evidence.find(record => record.sha256 === item.sha256);
+      if (item.url_role === 'parent_index' && cited) {
+        const record = new URL(cited.url);
+        const page = /^PDF page (\d+)$/.exec(item.locator || '');
+        record.hash = page ? 'page=' + page[1] : '';
+        const matched = element('p');
+        matched.append(link('Open the matching cited file · ' + cited.title, record.href));
+        check.append(matched);
+      }
       if (item.locator) check.append(element('span',item.locator,'check-method'));
       if (item.detail) check.append(element('p',item.detail));
       const summary = disclosure('Check receipt');
@@ -135,7 +144,7 @@ function renderTask(task, attempts, logAvailable) {
     if(task.evidence[0].limitation) block.append(element('p',task.evidence[0].limitation,'muted'));
     block.append(renderEvidence(task.evidence));
   }
-  if (attempts.length) block.append(renderHistory(attempts));
+  if (attempts.length) block.append(renderHistory(attempts, task.evidence || []));
   const plan = disclosure('What would settle this question?');
   plan.append(element('p', task.evidence_standard), element('h4', 'Sources assigned'));
   const scope = element('ul', undefined, 'scope-list');
@@ -234,7 +243,7 @@ async function display() {
   const calendar = document.getElementById('calendar');
   const due = [];
   for (const task of tasks) {
-    const history = attempts.filter(a => a.task_id === task.id).sort((a,b) => Date.parse(b.checked_at) - Date.parse(a.checked_at));
+    const history = attempts.filter(a => a.task_id === task.id).sort((a,b) => b.sequence - a.sequence);
     taskList.append(renderTask(task, history, logAvailable));
     if (history[0]?.next_due) due.push({task, date:history[0].next_due});
   }
