@@ -41,6 +41,9 @@ jobs:
           retention-days: 1
           if-no-files-found: error
   preserve:
+    concurrency:
+      group: public-receipt-append
+      cancel-in-progress: false
     needs: research
     if: needs.research.outputs.changed == 'true'
     permissions:

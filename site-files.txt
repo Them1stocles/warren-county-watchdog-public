@@ -1,4 +1,6 @@
-assets/discussion.js
+activity/index.html
+assets/activity.css
+assets/activity.js
 assets/issues/applied-industrial.png
 assets/issues/axon-cameras.png
 assets/issues/baker-realty.png
@@ -85,6 +87,7 @@ research/dossier.js
 research/index.html
 research/lead-assignments.json
 research/log.json
+research/meeting-log.json
 research/purchasing-rules.json
 research/tasks.json
 sample/library-repair/index.html

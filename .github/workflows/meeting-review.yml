@@ -13,6 +13,8 @@ jobs:
     if: github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 14
+    outputs:
+      receipt: ${{ steps.coverage.outputs.receipt }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -41,6 +43,11 @@ jobs:
         run: |
           set -eu
           umask 077
+          if test -f private-store/state.json; then
+            cp private-store/state.json "$RUNNER_TEMP/previous-meeting-state.json"
+          else
+            printf '{}\n' > "$RUNNER_TEMP/previous-meeting-state.json"
+          fi
           python3 meeting/worker.py --state private-store/state.json --archive private-store/originals --reader research/runner.py >"$RUNNER_TEMP/meeting-check.txt" 2>&1 || { echo "Meeting check needs operator review."; exit 1; }
           if grep -q '^::warning::Private source storage' "$RUNNER_TEMP/meeting-check.txt"; then
             echo '::warning::Private source storage is approaching its configured limit.'
@@ -69,3 +76,45 @@ jobs:
           export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/ledger-key -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/ledger-host"
           # A competing write is rejected. The next pass starts from remote main.
           git push -q origin HEAD:main
+      - name: Project public index checks from the preserved run
+        id: coverage
+        run: |
+          set -eu
+          receipt=$(python3 meeting/public_receipts.py project private-store "$RUNNER_TEMP/previous-meeting-state.json")
+          printf 'receipt=%s\n' "$receipt" >> "$GITHUB_OUTPUT"
+
+  publish-coverage:
+    concurrency:
+      group: public-receipt-append
+      cancel-in-progress: false
+    if: always() && github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main' && needs.meeting-review.result != 'skipped'
+    needs: meeting-review
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - name: Append public source status
+        env:
+          MEETING_RESULT: ${{ needs.meeting-review.result }}
+          MEETING_RECEIPT: ${{ needs.meeting-review.outputs.receipt }}
+        run: |
+          set -eu
+          git config user.name 'Warren County Watchdog'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Re-read the latest ledger on each fast-forward attempt. Concurrent research
+          # checks only update their own file. Never replace another worker's receipts.
+          for attempt in 1 2 3 4; do
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            python3 meeting/public_receipts.py append research/meeting-log.json
+            git add -- research/meeting-log.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit --quiet -m 'Record public meeting index checks'
+            if git push --quiet origin HEAD:main; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1

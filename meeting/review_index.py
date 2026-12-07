@@ -104,7 +104,7 @@ def record_run(directory, state, env):
     data = json.dumps(receipt, indent=2) + '\n'
     (runs / f'{run}-{attempt}.json').write_text(data)
     first = runs / 'first-scheduled.json'
-    if event == 'schedule' and not first.exists():
+    if event == 'schedule' and attempt == '1' and not first.exists():
         first.write_text(data)
 
 
