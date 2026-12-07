@@ -48,3 +48,5 @@
 @media(max-width:780px){.city-contact{grid-template-columns:1fr}}
 
 .request-controls{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}.request-controls button{min-height:44px;font:650 .92rem var(--sans);color:var(--green);background:#fffefa;border:1px solid #9bac9e;border-radius:4px;padding:.45rem .8rem;cursor:pointer}.request-controls span{font-size:.85rem}
+
+.balances h3{font:650 1rem/1.4 var(--sans);margin:0 0 .85rem}.balances dl+h3{border-top:1px solid #bccbbd;padding-top:1rem;margin-top:1.2rem}
