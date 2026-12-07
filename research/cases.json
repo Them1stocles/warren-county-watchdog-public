@@ -890,9 +890,9 @@
         "Budget"
       ],
       "priority": "Moderate",
-      "brief": "Warren County approved a schedule with $784,066.65 across 22 lines. One recipient appears twice, and the minutes record a $5,000 change. The checks and annual filings are still to be matched.",
+      "brief": "A county resolution lists $784,066.65 across 22 funding lines. Commissioners voted to move $5,000 from an aviation group to the Emergency Food Bank, but the certified budget still shows the aviation group. The payment record would tell us who received it.",
       "expected": "Resolution 5-2026 directs funded nonprofit charitable organizations to file a certified annual report with the County Clerk and the disbursing official and describes conditions for use of the funds. Match those conditions to each recipient’s legal status.",
-      "observed": "The 22 printed appropriations name 21 different recipients. The Chamber of Commerce appears in two sections, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The minutes also record a vote reallocating $5,000 to the Warren County Emergency Food Bank, which is absent from the signed schedule as printed. The later county budget’s supplemental table lists $766,066.65 awarded. Two separately budgeted lines total the $18,000 difference, but the $5,500 line names no payee.",
+      "observed": "The signed schedule has 22 lines and 21 distinct printed names. The Chamber appears twice, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The June 22 meeting recording identifies the $5,000 transfer from the Experimental Aircraft Association to the Warren County Emergency Food Bank. The minutes record 19 ayes and one pass. The certified budget still lists $5,000 for EAA Chapter 1700. Its $766,066.65 supplemental subtotal is $18,000 below the resolution. Two separately budgeted lines total $18,000, and the $5,500 line names no payee.",
       "why": "A budget line authorizes spending. A disbursement records money actually sent. A filed annual report can explain how a recipient proposed to use the funds. Residents need the three records together.",
       "resolution": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
       "task_ids": [
@@ -924,6 +924,14 @@
           "date": "2026-12-07T23:26:57+00:00"
         },
         {
+          "url": "https://www.youtube.com/watch?v=ZR7vruXPSAc&t=1844s",
+          "title": "Warren County Schools Television · June 2026 County Commission meeting",
+          "locator": "Recording 30:44–31:16 (motion), 32:20–32:30 (amendment passed), 33:23 (resolution passed). Hash covers the exported timestamped captions.",
+          "observation": "The amendment removes $5,000 from the EAA and moves it to the Warren County Emergency Food Bank. The announced amendment vote matches the written minutes. The payment to either party remains unverified.",
+          "sha256": "77d28dedc1bda0d45a1e0fc6399325a427dbb46ec0a92aadaa2c771d6e809cd6",
+          "date": "2026-12-07T23:31:33+00:00"
+        },
+        {
           "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=8",
           "title": "Warren County Commission · June 22, 2026 minutes and signed Resolution 5-2026",
           "locator": "PDF page 8, conditions 1–4 and signatures",
@@ -935,7 +943,7 @@
           "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=30",
           "title": "Warren County FY2026–27 certified budget",
           "locator": "PDF page 30, C-1, Awarded 2026–2027 column and Total Nonprofits",
-          "observation": "The certified budget’s supplemental schedule totals $766,066.65. It includes $7,000 for the Chamber, $230,000 for Emergency Communications and $120,000 for the library. These are awarded amounts.",
+          "observation": "The certified budget still shows $5,000 for EAA Chapter 1700. Its supplemental schedule totals $766,066.65, including $7,000 for the Chamber, $230,000 for Emergency Communications and $120,000 for the library. These are award figures.",
           "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
           "date": "2026-12-07T23:26:57+00:00"
         },
@@ -958,9 +966,9 @@
       ],
       "roadmap": [],
       "reading": {
-        "known": "The 22 printed appropriations name 21 different recipients. The Chamber of Commerce appears in two sections, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The minutes also record a vote reallocating $5,000 to the Warren County Emergency Food Bank, which is absent from the signed schedule as printed. The later county budget’s supplemental table lists $766,066.65 awarded. Two separately budgeted lines total the $18,000 difference, but the $5,500 line names no payee.",
+        "known": "The signed schedule has 22 lines and 21 distinct printed names. The Chamber appears twice, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The June 22 meeting recording identifies the $5,000 transfer from the Experimental Aircraft Association to the Warren County Emergency Food Bank. The minutes record 19 ayes and one pass. The certified budget still lists $5,000 for EAA Chapter 1700. Its $766,066.65 supplemental subtotal is $18,000 below the resolution. Two separately budgeted lines total $18,000, and the $5,500 line names no payee.",
         "missing": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
-        "next": "Reconcile the funding lines and reallocation to the certified budget and ledger. Check the filing date and applicable condition for each covered organization, and look for both custodians’ copies before labeling anything overdue.",
+        "next": "Look for subsequent amendments and trace the $5,000 EAA-to-Food-Bank vote to the actual payee, date and amount in the ledger. Then match each contribution to receipts and check the applicable filing conditions and both custodians’ records.",
         "task_id": "trace-baseline-7",
         "citations": [
           0,
@@ -968,7 +976,8 @@
           2,
           3,
           4,
-          5
+          5,
+          6
         ]
       },
       "appropriation_lines": [

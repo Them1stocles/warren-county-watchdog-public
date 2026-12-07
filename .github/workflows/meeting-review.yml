@@ -57,7 +57,7 @@ jobs:
             git@github.com:Them1stocles/warren-county-watchdog-operations|git@github.com:Them1stocles/warren-county-watchdog-operations.git) ;;
             *) exit 1 ;;
           esac
-          git add -- state.json REVIEW.md
+          git add -- state.json REVIEW.md runs
           if test -d history; then git add -- history; fi
           if test -d originals; then git add -- originals; fi
           if git diff --cached --quiet; then exit 0; fi

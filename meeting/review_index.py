@@ -2,6 +2,8 @@
 from collections import Counter
 from html import escape
 import json
+import os
+import re
 from pathlib import Path
 import sys
 from urllib.parse import urlsplit
@@ -86,7 +88,28 @@ def render(state):
     return '\n'.join(lines)
 
 
+def record_run(directory, state, env):
+    event = env.get('GITHUB_EVENT_NAME')
+    run = env.get('GITHUB_RUN_ID', '')
+    attempt = env.get('GITHUB_RUN_ATTEMPT', '')
+    repo = 'Them1stocles/warren-county-watchdog-public'
+    if env.get('GITHUB_ACTIONS') != 'true' or env.get('GITHUB_REPOSITORY', '').lower() != repo.lower():
+        return
+    if event not in {'schedule', 'workflow_dispatch'} or not all(re.fullmatch(r'[0-9]{1,24}', v) for v in (run, attempt)):
+        raise ValueError('Unexpected meeting run metadata')
+    receipt = {'event': event, 'checked_at': state['as_of'], 'revision': state['revision'],
+               'url': f'https://github.com/{repo}/actions/runs/{run}/attempts/{attempt}'}
+    runs = directory / 'runs'
+    runs.mkdir(exist_ok=True)
+    data = json.dumps(receipt, indent=2) + '\n'
+    (runs / f'{run}-{attempt}.json').write_text(data)
+    first = runs / 'first-scheduled.json'
+    if event == 'schedule' and not first.exists():
+        first.write_text(data)
+
+
 if __name__ == '__main__':
     directory = Path(sys.argv[1])
     state = json.loads((directory / 'state.json').read_text())
     (directory / 'REVIEW.md').write_text(render(state) + '\n')
+    record_run(directory, state, os.environ)
