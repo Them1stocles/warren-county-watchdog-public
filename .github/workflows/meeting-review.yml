@@ -26,9 +26,9 @@ jobs:
           # The public project token must not be able to read the private repository.
           visibility=$(curl -sS -o /dev/null --max-time 15 -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/Them1stocles/warren-county-watchdog-operations)
           if test "$visibility" != 404; then echo "Private-store isolation check returned HTTP $visibility"; exit 1; fi
-          if ! command -v pdftotext >/dev/null; then
+          if ! command -v pdftotext >/dev/null || ! command -v tesseract >/dev/null; then
             sudo apt-get update -qq
-            sudo apt-get install -y --no-install-recommends poppler-utils
+            sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr
           fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -42,6 +42,7 @@ jobs:
           set -eu
           umask 077
           python3 meeting/worker.py --state private-store/state.json --archive private-store/originals --reader research/runner.py >"$RUNNER_TEMP/meeting-check.txt" 2>&1 || { echo "Meeting check needs operator review."; exit 1; }
+          python3 meeting/review_index.py private-store
       - name: Preserve private research receipts
         env:
           LEDGER_KEY: ${{ secrets.WATCHDOG_MEETING_LEDGER_KEY }}
@@ -53,7 +54,8 @@ jobs:
             git@github.com:Them1stocles/warren-county-watchdog-operations|git@github.com:Them1stocles/warren-county-watchdog-operations.git) ;;
             *) exit 1 ;;
           esac
-          git add -- state.json
+          git add -- state.json REVIEW.md
+          if test -d history; then git add -- history; fi
           if test -d originals; then git add -- originals; fi
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='Watchdog research worker' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Preserve scheduled meeting research'
