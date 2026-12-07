@@ -42,6 +42,9 @@ jobs:
           set -eu
           umask 077
           python3 meeting/worker.py --state private-store/state.json --archive private-store/originals --reader research/runner.py >"$RUNNER_TEMP/meeting-check.txt" 2>&1 || { echo "Meeting check needs operator review."; exit 1; }
+          if grep -q '^::warning::Private source storage' "$RUNNER_TEMP/meeting-check.txt"; then
+            echo '::warning::Private source storage is approaching its configured limit.'
+          fi
           python3 meeting/review_index.py private-store
       - name: Preserve private research receipts
         env:
