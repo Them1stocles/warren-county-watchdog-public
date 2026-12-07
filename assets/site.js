@@ -14,3 +14,50 @@ for(const button of document.querySelectorAll('[data-copy]')){
     } catch { status.textContent='Copy the page address from your browser.'; }
   });
 }
+
+const filters = document.getElementById('topics');
+if (filters) {
+  const budgetAnchors = new Set(['tasks','next','request','fy26-final','fy27-ytd','budget-amendments','purchase-to-delivery','fy25-reconciliation','opening-title']);
+  if (budgetAnchors.has(location.hash.slice(1))) {
+    const anchor = location.hash === '#next' ? '#roadmap' : location.hash === '#opening-title' ? '#balances-heading' : location.hash;
+    location.replace('../issues/city-general-fund/' + anchor);
+  }
+  filters.hidden = false;
+  const buttons = [...filters.querySelectorAll('button[data-filter]')];
+  const items = [...document.querySelectorAll('#issues [data-subjects]')];
+  function selectTopic(topic) {
+    const selection = buttons.some(button => button.dataset.filter === topic) ? topic : 'all topics';
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === selection));
+    let count = 0;
+    for (const item of items) {
+      item.hidden = selection !== 'all topics' && !item.dataset.subjects.split(' ').includes(selection);
+      if (!item.hidden) count++;
+    }
+    document.getElementById('filter-status').textContent = count + (count === 1 ? ' issue' : ' issues') + ' in priority order';
+  }
+  const fromUrl = () => selectTopic(new URL(location.href).searchParams.get('subject'));
+  fromUrl();
+  window.addEventListener('popstate',fromUrl);
+  for (const button of buttons) button.addEventListener('click', () => {
+    const url = new URL(location.href);
+    if (button.dataset.filter === 'all topics') url.searchParams.delete('subject');
+    else url.searchParams.set('subject',button.dataset.filter);
+    history.pushState(null, '', url);
+    fromUrl();
+  });
+}
+
+const meetings = document.querySelector('.meetings');
+if (meetings) {
+  const dateParts = new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const dateValue = type => dateParts.find(part => part.type === type).value;
+  const today = [dateValue('year'),dateValue('month'),dateValue('day')].join('-');
+  const past = [...meetings.children].filter(row=>row.dataset.eventDate < today);
+  if (past.length) {
+    const details = document.createElement('details'), summary = document.createElement('summary'), list = document.createElement('ul');
+    list.className='meetings'; summary.textContent='Earlier meetings';
+    list.append(...past); details.append(summary,list); meetings.parentElement.append(details);
+  }
+  const empty = document.querySelector('[data-no-meeting]');
+  if (empty) empty.hidden = meetings.children.length > 0;
+}

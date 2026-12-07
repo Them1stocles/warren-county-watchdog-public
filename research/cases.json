@@ -1,0 +1,859 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "cases": [
+    {
+      "id": "city-general-fund",
+      "title": "What explains the decline in McMinnville’s General Fund balance?",
+      "subjects": [
+        "City",
+        "Budget"
+      ],
+      "priority": "High",
+      "brief": "Two city records give different balances for the same year. The $914,370 difference still needs an explanation.",
+      "expected": "A reader should be able to follow the same fund from the audited year-end statement into the next budget. Any change of method or correction should be traceable.",
+      "observed": "For June 30, 2025 the audit shows $8,429,147 in General Fund balance. The later budget shows $7,514,777 in its FY2025 Actual column. The audit separately reports $7,917,399 in ending cash. The city estimated $5,709,510 for FY2026. These figures alone establish neither a loss nor two years of spending over budget.",
+      "resolution": "City Finance could identify the records that bridge the two figures and label each amount by date and accounting method. If presented to the board, link the dated worksheet, final FY2026 statement and adopted minutes so residents can check the explanation.",
+      "task_ids": [
+        "fy26-final",
+        "fy27-ytd",
+        "budget-amendments",
+        "purchase-to-delivery",
+        "fy25-reconciliation",
+        "fire-truck-delivery"
+      ],
+      "contact": {
+        "name": "Samantha Moore",
+        "role": "McMinnville Finance Director",
+        "phone": "931-473-1200",
+        "url": "https://www.mcminnvilletn.gov/departments/administration/finance/index.php",
+        "why": "City Finance keeps the accounting records. The Board of Mayor and Aldermen voted on the budget.",
+        "script": "Could you point me to any existing worksheet that reconciles the June 30, 2025 General Fund balance in the audit with the FY2025 Actual figure in the June 9, 2026 budget packet, and to the final FY2026 statement, if available?"
+      },
+      "evidence": [
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=19",
+          "locator": "PDF page 19",
+          "observation": "The independent FY2025 audit reports a June 30 General Fund balance of $8,429,147, including $8,405,612 unassigned. The June 2026 ordinance schedule reports a different FY2025 ending balance.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=79",
+          "locator": "PDF page 79",
+          "observation": "In the FY2025 actual column of the June budget schedule, the city reports a General Fund balance decline of $1,421,615, from $8,936,392 to $7,514,777.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T20:56:28+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=79",
+          "locator": "PDF page 79",
+          "observation": "The FY2026 estimated-actual column projects another $1,805,267 drawdown, from $7,514,777 to $5,709,510. An audited year-end figure remains to be matched.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T20:56:28+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=79",
+          "locator": "PDF page 79",
+          "observation": "The FY2027 budget column shows $19,710,610 each in revenues plus other financing sources and in appropriations. The plan holds the estimated $5,709,510 General Fund balance level.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T20:56:28+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=79",
+          "locator": "PDF page 79",
+          "observation": "The FY2027 General Fund budget includes $755,178 from sales of capital assets. This row gives neither actual receipts nor an individual property.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T20:56:28+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=85",
+          "locator": "PDF page 85",
+          "observation": "Sections 5–6 of the FY2027 budget ordinance require an amendment to exceed a listed appropriation and set the mayor’s within-fund appropriation-transfer limit at $0. This text applies to FY2027.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T20:56:28+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=2",
+          "locator": "PDF page 2",
+          "observation": "The June 9 minutes record final reading of FY2027 budget ordinance 2026-06. Sally Brock moved approval and Steve Harvey seconded. The vote table records seven yes votes.",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8",
+          "date": "2026-12-07T20:56:25+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=21",
+          "locator": "PDF page 21",
+          "observation": "The audited General Fund statement shows a $1,353,960 decrease during FY2025, from $9,783,107 to $8,429,147. It reports $16,481,151 in revenues, $18,494,584 in expenditures and $659,473 in other financing sources.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=30",
+          "locator": "PDF page 30",
+          "observation": "The audit’s FY2025 cash-basis schedule shows $18,215,786 in actual General Fund charges against $20,361,582 in final appropriations, a $2,145,796 underrun.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=30",
+          "locator": "PDF page 30",
+          "observation": "On that cash basis, FY2025 ending cash was $7,917,399 against a final budget of $6,431,229. Cash declined $1,056,662 from its actual opening balance.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=29",
+          "locator": "PDF page 29",
+          "observation": "The largest departmental underruns against the final FY2025 cash budget were general government ($882,172), fire ($495,583) and police ($304,014).",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=30",
+          "locator": "PDF page 30",
+          "observation": "Urban forestry and land management had $293,780 in actual cash charges against $289,655 final budget, a $4,125 overage at that row. The applicable appropriation and amendments are needed to assess authority.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=45",
+          "locator": "PDF page 45",
+          "observation": "Across governmental activities, Note G reports FY2025 gross capital-asset increases of $1,316,021 for machinery and equipment, $419,370 for vehicles and $15,645 for construction in progress. The table identifies asset classes. Individual projects, delivery dates and funding sources require supporting records.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=29",
+          "locator": "PDF page 29",
+          "observation": "The FY2025 General Fund cash-basis comparison shows Public Works capital outlay of $160,174 actual against a $221,500 final budget. The departmental line gives no project or receiving record and does not trace a draw on reserves.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "September 22 adopted minutes · Resolution 2026-42",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2009%2022%202026.pdf#page=1",
+          "locator": "PDF page 1",
+          "observation": "The board voted 6–0 with one absent to authorize $51,674.27 for a 2027 Ford F250 for the fire department through SWC209. This identifies an authorization. Its payment, delivery and funding source remain open.",
+          "sha256": "87e25a9f28c674c0e2143a2b0bd7bcb18482d0282f968cb5d0a1c821009ca078",
+          "date": "2026-12-07T22:27:57+00:00"
+        }
+      ],
+      "roadmap": []
+    },
+    {
+      "id": "engine-procurement",
+      "title": "What will the replacement dump-truck engine cost?",
+      "subjects": [
+        "City",
+        "Contracts"
+      ],
+      "priority": "High",
+      "brief": "Two companies bid on the dump-truck engine. The December 8 committee meeting is the next chance to see which bid the city chooses.",
+      "expected": "A resident should be able to follow the bids to an approved order, then see what the city paid, when it received the engine and whether it received a credit for returning the old engine.",
+      "observed": "Staff recommended the $15,368.38 NAPA base bid. Stowers CAT bid $25,647.35. The proposed $2,500 core charge and possible $1,250 refund are separate from the base price. A bid opening records the offers.",
+      "resolution": "Water & Wastewater could point to the committee decision and dated receiving record. City Finance could match the purchase order to the paid invoice, core return and any credit. Together these establish the final cost.",
+      "task_ids": [
+        "engine-award"
+      ],
+      "contact": {
+        "name": "Ricky Morton",
+        "role": "McMinnville Director of Water & Wastewater",
+        "phone": "931-473-2593",
+        "url": "https://cms2.revize.com/revize/mcminnville/2024%20Consumer%20Confidence%20Report.pdf#page=2",
+        "why": "This department requested the engine. Its director wrote the December 8 staff memo. City Finance holds payment and credit records.",
+        "script": "Could you direct me to the committee decision for the CAT engine, the purchase order and the receiving record? If the old engine was returned, which public record shows the credit?"
+      },
+      "evidence": [
+        {
+          "title": "McMinnville · December 8 committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=19",
+          "locator": "PDF page 19",
+          "observation": "The November 24 bid-opening sheet lists two base bids before core charges. Stowers CAT quoted $25,647.35 and NAPA Auto quoted $15,368.38. Two signatures certify the tabulation.",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "date": "2026-12-07T20:56:24+00:00"
+        },
+        {
+          "title": "McMinnville · December 8 committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=18",
+          "locator": "PDF page 18",
+          "observation": "Staff proposed a $15,368.38 remanufactured engine, a $2,500 core charge and a possible $1,250 return.",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "date": "2026-12-07T20:56:24+00:00"
+        },
+        {
+          "title": "Request for bids, Caterpillar 3126E long block engine",
+          "url": "https://www.mcminnvilletn.gov/CAT%20engine%20invitation%20to%20bid.pdf?t=202611121057500#page=1",
+          "locator": "PDF page 1",
+          "observation": "The city issued a November 12 invitation for sealed engine bids, with a public opening scheduled for November 24.",
+          "sha256": "1034f51321ab97f54cfb2d0b9b65e27869d30f50c627e59dc1109cc475d2523d",
+          "date": "2026-12-07T20:58:58+00:00"
+        },
+        {
+          "title": "Purchasing Solutions Alliance · historical NAPA roster",
+          "url": "https://psabuy.org/Portals/0/Contracts/20-201%20NAPA/Executed_DocuSign_PSA_Contract_20-201_Docusign.pdf?ver=2020-04-21-110521-233#page=252",
+          "locator": "PDF page 252",
+          "observation": "In 2020 this cooperative listed McMinnville Auto Parts Inc. at row KNO142. A 2026 city order or invoice must identify the actual vendor on this bid.",
+          "sha256": "41b4a987d5c5efad480f79fde0d68f63b95407887dba3da6cf118ab08e7f8b83",
+          "date": "2026-12-07T22:27:56+00:00"
+        }
+      ],
+      "roadmap": [
+        {
+          "date": "2026-12-09",
+          "label": "Look for the committee decision",
+          "detail": "First check after the dated event. Later checks continue for a posted decision or evidence. Publication can take longer.",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php"
+        }
+      ]
+    },
+    {
+      "id": "magness-drive",
+      "title": "What happened to the proposed Magness Drive sale?",
+      "subjects": [
+        "City",
+        "Property",
+        "Budget"
+      ],
+      "priority": "High",
+      "brief": "The city received a signed $875,000 offer. The records here do not establish that the sale closed or how much the city received.",
+      "expected": "A completed land sale should be traceable from the authority to sell through a signed agreement, a recorded deed identifying the parcel, the closing fees and a deposit.",
+      "observed": "The March 2025 memo says the city paid $375,000 in 2021 for the entire property. The November 2026 offer carries the buyer’s signature and leaves the city signature blank. Its target closing date is December 15 and can change in writing.",
+      "resolution": "Match the city’s adopted decision, parcel description and right-of-way terms to the recorded deed. Identify the basis for the price, any competing offers, the commissions on the closing statement and the deposit in the city ledger.",
+      "task_ids": [
+        "magness-closing"
+      ],
+      "contact": {
+        "name": "Wes Williams",
+        "role": "Warren County Register of Deeds",
+        "phone": "931-473-2926",
+        "url": "https://www.warrencountytn.gov/government/register_of_deeds/index.php",
+        "why": "The Register maintains recorded deeds and instrument numbers. City Finance can identify a deposit if the sale closed.",
+        "script": "Could you direct me to a deed recorded for the city’s Magness Drive parcel, if one exists, with its recording date and instrument number?"
+      },
+      "evidence": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        },
+        {
+          "title": "March 25 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet%203%2025%202025.pdf?t=202503201551500#page=94",
+          "locator": "PDF page 94",
+          "observation": "The March 2025 city memo reports $375,000 paid in 2021 for the entire property.",
+          "sha256": "eb766a51f89b11f3520e462f5552ac8e07cfa0e25926ff6a891ee52dab1dd428",
+          "date": "2026-12-07T19:33:56+00:00"
+        },
+        {
+          "title": "McMinnville · March 25 minutes in April 8 packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Agenda%20Packet%2004%2008%202025.pdf?t=202504041331170#page=4",
+          "locator": "PDF page 4",
+          "observation": "The March 25 minutes record final approval of surplus status and a question about the method of sale.",
+          "sha256": "e92059616eab3eaf80c4dafbc37e356256be1159ef0dec02960f1fcd823374e9",
+          "date": "2026-12-07T19:33:57+00:00"
+        },
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=25",
+          "locator": "PDF page 25",
+          "observation": "The November packet contains resolution language authorizing the mayor to sign at $875,000.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        },
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=27",
+          "locator": "PDF page 27",
+          "observation": "The offer sets December 15, 2026 as the intended closing date and allows the parties to change it in writing. Section 6.A, lines 89–90.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        },
+        {
+          "title": "Florida Division of Corporations · application and certificate",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ConvertTiffToPDF?documentNumber=M24000003590&storagePath=COR%5C2024%5C0322%5C25589231.Tif#page=6",
+          "locator": "PDF page 6",
+          "observation": "The Delaware certificate dated March 19, 2024 identifies file 3142446 and formation on December 15, 1999.",
+          "sha256": "edb793ec184763545478303a87ef20d0035026108660f08452d9635a3460cb70",
+          "date": "2026-12-07T19:34:01+00:00"
+        },
+        {
+          "title": "Florida Division of Corporations · application and certificate",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ConvertTiffToPDF?documentNumber=M24000003590&storagePath=COR%5C2024%5C0322%5C25589231.Tif#page=1",
+          "locator": "PDF page 1",
+          "observation": "The Florida application package carries document number M24000003590. It does not establish ownership, Tennessee qualification or sale completion.",
+          "sha256": "edb793ec184763545478303a87ef20d0035026108660f08452d9635a3460cb70",
+          "date": "2026-12-07T19:34:01+00:00"
+        },
+        {
+          "title": "Florida Division of Corporations · application and certificate",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ConvertTiffToPDF?documentNumber=M24000003590&storagePath=COR%5C2024%5C0322%5C25589231.Tif#page=3",
+          "locator": "PDF page 3",
+          "observation": "The Florida application form reports January 29, 2000 in its incorporation-date field. The attached Delaware certificate gives a different formation date.",
+          "sha256": "edb793ec184763545478303a87ef20d0035026108660f08452d9635a3460cb70",
+          "date": "2026-12-07T19:34:01+00:00"
+        },
+        {
+          "title": "McMinnville · January 13 minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2001%2013%202026.docx?t=202601281545380",
+          "locator": "Word paragraph 2",
+          "observation": "The January 13 minutes contain no extracted reference to Magness, Shopping Center Group or Resolution 2026-07.",
+          "sha256": "7c95877ed907c50e3a686a18b703f5ce2522adc796d0982949b5c4caa2a74082",
+          "date": "2026-12-07T21:00:37+00:00"
+        },
+        {
+          "title": "Board of Mayor and Aldermen minutes, January 27",
+          "url": "https://www.mcminnvilletn.gov/Minutes%201%2027%202026.docx?t=202603061354580",
+          "locator": "Word paragraph 28",
+          "observation": "On January 27 the board approved an exclusive listing agreement with The Shopping Center Group, LLC. The vote table following Resolution 2026-07 records seven yes votes.",
+          "sha256": "69c134be2557dc9379bedc0506109e36421baad90dfab49373ff63de6701a0a0",
+          "date": "2026-12-07T20:57:05+00:00"
+        },
+        {
+          "title": "Board of Mayor and Aldermen minutes, January 27",
+          "url": "https://www.mcminnvilletn.gov/Minutes%201%2027%202026.docx?t=202603061354580",
+          "locator": "Word paragraph 31",
+          "observation": "The minutes record discussion of a 4% commission if the listing firm found the buyer, 7% if another agent was involved and a 3% cooperating-agent component. Actual fees require the signed terms and settlement statement.",
+          "sha256": "69c134be2557dc9379bedc0506109e36421baad90dfab49373ff63de6701a0a0",
+          "date": "2026-12-07T20:57:05+00:00"
+        }
+      ],
+      "roadmap": [
+        {
+          "date": "2026-12-16",
+          "label": "Check after the proposed closing date",
+          "detail": "First check after the dated event. Later checks continue for a posted decision or evidence. Publication can take longer.",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php"
+        }
+      ]
+    },
+    {
+      "id": "city-purchasing-controls",
+      "title": "Did the new controls on city charge accounts take effect?",
+      "subjects": [
+        "City",
+        "Budget",
+        "Contracts"
+      ],
+      "priority": "High",
+      "brief": "The city described new safeguards after an audit found improper charges. A later test would show whether those safeguards took effect.",
+      "expected": "Receipt approval should leave a dated trail that someone independent can check.",
+      "observed": "The FY2025 audit identifies a significant control deficiency. The city’s response lists independent receipt checks and gives June 30, 2026 as its target completion date.",
+      "resolution": "Locate a dated follow-up audit or control test and compare it to the measures in the city’s response. A redacted sample can document when the checks started.",
+      "task_ids": [
+        "city-control-followup"
+      ],
+      "contact": {
+        "name": "Samantha Moore",
+        "role": "McMinnville Finance Director",
+        "phone": "931-473-1200",
+        "url": "https://www.mcminnvilletn.gov/departments/administration/finance/index.php",
+        "why": "Finance can identify the accounts-payable procedure and any public follow-up report.",
+        "script": "Could you point me to the current receipt approval procedure and any dated public test of the controls described in finding 2025-001?"
+      },
+      "evidence": [
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=94",
+          "locator": "PDF page 94",
+          "observation": "The FY2025 city audit records internal-control finding 2025-001. It reports that a manager approved charges for items outside city business and identifies a significant deficiency in financial reporting controls.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        },
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=95",
+          "locator": "PDF page 95",
+          "observation": "The corrective plan describes independent receipt confirmation, department approval and random checks, with June 30, 2026 as the target date.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        }
+      ],
+      "roadmap": []
+    },
+    {
+      "id": "school-amendment",
+      "title": "What changed in the My Benefits Channel agreement?",
+      "subjects": [
+        "Schools",
+        "Contracts"
+      ],
+      "priority": "Moderate",
+      "brief": "The board’s December 10 agenda refers to a contract amendment. We still need the signed terms to say what changed or what the schools owe.",
+      "expected": "A resident should be able to connect the amendment to the authority for signing it, the approved minutes, a price schedule and any payment.",
+      "observed": "Consent item 3.A.(5) refers to November 3 executive minutes concerning My Benefits Channel Amendment 2. A separate school time-records finding was marked corrected in the FY2025 audit. The records available here establish no link between them.",
+      "resolution": "Link the adopted minutes, original agreement and executed amendment. Compare old and new prices and terms, then match any charge to a dated school payment.",
+      "task_ids": [
+        "school-amendment-outcome"
+      ],
+      "contact": {
+        "name": "Grant Swallows",
+        "role": "Warren County Director of Schools",
+        "phone": "931-668-4022 ext. 11103",
+        "url": "https://www.warrenschools.com/district-departmentsandservices/director-of-schools-office",
+        "why": "The Director’s office can route residents to the office holding signed agreements and the board’s official minutes.",
+        "script": "Could you point me to the signed My Benefits Channel Amendment 2 and its price schedule, if available, and to the adopted minutes showing the board’s action?"
+      },
+      "evidence": [
+        {
+          "title": "Warren County Schools · December 10 consent agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "Agenda item 3.A.(5)",
+          "observation": "Item 3.A.(5) lists executive minutes concerning My Benefits Channel Amendment #2 for consent on December 10.",
+          "sha256": "66643c357dfaccbe75bc759d4b4311c89f1e36a56ab94f2f1d3e7173f3df887d",
+          "date": "2026-12-07T19:34:03+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 audit marks FY2024 finding 2024-004 on school employee time records corrected. The schedule identifies no vendor connection to the amendment.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ],
+      "roadmap": [
+        {
+          "date": "2026-12-11",
+          "label": "Look for the board’s recorded action",
+          "detail": "First check after the dated event. Later checks continue for a posted decision or evidence. Publication can take longer.",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205"
+        }
+      ]
+    },
+    {
+      "id": "camera-procurement",
+      "title": "Can the first installment on the city equipment order be traced?",
+      "subjects": [
+        "City",
+        "Contracts",
+        "Budget"
+      ],
+      "priority": "Moderate",
+      "brief": "The city authorized $38,456.50 for police body cameras. A quote lists installments, and a paid invoice would show the actual charge.",
+      "expected": "The authorized equipment, signed order, serial-number inventory and payment should be traceable to the same purchase.",
+      "observed": "The June 9 consent vote included Resolution 2026-32. Axon’s estimate lists a $7,691.30 installment before estimated tax. The quote cannot establish who was paid or when cameras arrived.",
+      "resolution": "Connect the order to an itemized invoice, the city’s payment date and a redacted inventory or acceptance record. Compare the actual price and term against the authorized cooperative purchase.",
+      "task_ids": [
+        "camera-payment"
+      ],
+      "contact": {
+        "name": "Samantha Moore",
+        "role": "McMinnville Finance Director",
+        "phone": "931-473-1200",
+        "url": "https://www.mcminnvilletn.gov/departments/administration/finance/index.php",
+        "why": "Finance handles city disbursements and can identify the signed order and paid invoice.",
+        "script": "For Resolution 2026-32, where can I find the signed order, the first paid invoice and a receiving or inventory record?"
+      },
+      "evidence": [
+        {
+          "title": "June 9 Board of Mayor and Aldermen minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=1",
+          "locator": "PDF page 1",
+          "observation": "The June 9 minutes record passage of the consent block including Resolution 2026-32. Keri Morton moved and Sally Brock seconded.",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8",
+          "date": "2026-12-07T19:49:04+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=1",
+          "locator": "PDF page 1",
+          "observation": "The June 9 agenda lists Resolution 2026-32 under consent for a $38,456.50 cooperative purchase.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T19:49:03+00:00"
+        },
+        {
+          "title": "June 9 Board of Mayor and Aldermen packet",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=22",
+          "locator": "PDF page 22",
+          "observation": "The non-binding estimate lists an August 2026 installment of $7,691.30 before estimated tax. It does not document a payment.",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b",
+          "date": "2026-12-07T19:49:03+00:00"
+        }
+      ],
+      "roadmap": []
+    },
+    {
+      "id": "county-general-fund",
+      "title": "How did Warren County’s FY2025 General Fund finish against budget?",
+      "subjects": [
+        "County",
+        "Budget"
+      ],
+      "priority": "Mild",
+      "brief": "Warren County’s General Fund ended FY2025 higher than planned on the county’s budget basis. These are separate books from the city’s.",
+      "expected": "A resident should be able to compare the adopted county plan, any amendments and actual results on the same accounting basis.",
+      "observed": "The county had planned a $1,875,703 decrease. Its audited budget schedule instead shows a $1,641,786 increase. The separate financial-reporting measure rose $2,384,083.",
+      "resolution": "Compare the next county report on the same basis and identify the adopted amendments and spending lines that account for the largest differences.",
+      "task_ids": [
+        "county-fiscal-update"
+      ],
+      "contact": {
+        "name": "Justin Cotten",
+        "role": "Warren County Finance Director",
+        "phone": "931-473-2381 ext. 1001",
+        "url": "https://www.warrencountytn.gov/departments/finance_department/finance_staff.php",
+        "why": "The county finance office manages the county budget and the accounts used in its audit.",
+        "script": "Which county budget-to-actual schedule and adopted amendments explain the biggest differences in the General Fund, and where can I read them?"
+      },
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=29",
+          "locator": "PDF page 29",
+          "observation": "On the budgetary basis, the county General Fund increased $1,641,786 against a planned $1,875,703 decrease in the final budget. GAAP fund balance increased $2,384,083.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=29",
+          "locator": "PDF page 29",
+          "observation": "Warren County’s FY2025 audit reports actual budgetary-basis General Fund expenditures of $24,346,946 against a $28,715,602 final budget, a $4,368,656 underrun. Exhibit C-5 separately shows GAAP expenditures of $23,604,649.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=28",
+          "locator": "PDF page 28",
+          "observation": "County General Fund spending on the budgetary basis included $120,000 for libraries and $55,333 for senior citizens assistance. Each line matched its FY2025 final budget.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ],
+      "roadmap": []
+    },
+    {
+      "id": "county-bid-audit",
+      "title": "What happened to the county’s FY2024 competitive-bidding finding?",
+      "subjects": [
+        "County",
+        "Schools",
+        "Contracts"
+      ],
+      "priority": "Mild",
+      "brief": "State auditors marked the earlier county bidding finding corrected. The next check is whether later audits report a recurrence.",
+      "expected": "County purchases should follow the bidding rules applicable at the time and retain the records supporting the chosen method.",
+      "observed": "The FY2024 audit covered $933,953 of employee insurance and a $60,724 school roof project. Those were purchase amounts. The FY2025 follow-up marked the finding corrected.",
+      "resolution": "Retain both audits and link a later independent control test or a new, comparable procurement. A recurrence would need its own dated evidence.",
+      "task_ids": [
+        "county-bid-followup"
+      ],
+      "contact": {
+        "name": "Cynthia Burch",
+        "role": "Warren County Purchasing Agent",
+        "phone": "931-473-2381 ext. 1003",
+        "url": "https://www.warrencountytn.gov/departments/finance_department/finance_staff.php",
+        "why": "County Purchasing maintains solicitations and bid records. The Comptroller publishes the independent audit.",
+        "script": "Where can I read the updated procurement procedure and a later example of competitive bids following the correction to 2024-003?"
+      },
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF page 195",
+          "observation": "The FY2024 audit reported a failure to solicit competitive bids for $933,953 in county and highway employee insurance and a $60,724 school roof project. Those figures describe purchases, not established losses.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T21:00:11+00:00"
+        },
+        {
+          "title": "Tennessee Comptroller · FY2024 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+          "locator": "PDF page 195",
+          "observation": "The finance director concurred. Management reported that its broker had solicited insurers privately and that construction-material purchases through cooperative agreements would stop.",
+          "sha256": "5d61fab2bb7af3abfc9bae6d238f9d745dffdee3ac010c42b7a8babebab37f49",
+          "date": "2026-12-07T21:00:11+00:00"
+        }
+      ],
+      "roadmap": []
+    }
+  ],
+  "lead_groups": [
+    {
+      "id": "baseline-1",
+      "title": "County procurement",
+      "question": "Compare the corrective action with the next audit and any new bid or award for the same category.",
+      "scope": "Research report · Finding 2024-003 and response",
+      "status": "Corrected in FY2025 audit",
+      "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+      "case_id": "county-bid-audit"
+    },
+    {
+      "id": "baseline-1b",
+      "title": "School timekeeping",
+      "question": "Which dated record verifies the timekeeping correction, and what services does the separate contract amendment actually cover?",
+      "scope": "Research report · Finding 2024-004",
+      "status": "Earlier finding corrected",
+      "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=196",
+      "case_id": "school-amendment"
+    },
+    {
+      "id": "baseline-2",
+      "title": "School consent and contracts",
+      "question": "Match each consent item to the signed contract, delegated authority and adopted minutes.",
+      "scope": "Research report · Agenda items 3.A to 3.C",
+      "status": "Related case available",
+      "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+      "case_id": "school-amendment"
+    },
+    {
+      "id": "baseline-3",
+      "title": "County Commission meeting records and committee rosters",
+      "question": "Compare each county meeting packet and certified committee appointment with its published index entry.",
+      "scope": "Research report · Docket, agenda and minutes links",
+      "status": "Unverified lead",
+      "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+      "case_id": null
+    },
+    {
+      "id": "baseline-4",
+      "title": "Magness Drive property disposition",
+      "question": "Match the offer to the authorized conveyance, recorded deed, settlement statement and deposit.",
+      "scope": "Research report · City staff surplus memo",
+      "status": "Case available",
+      "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet%203%2025%202025.pdf?t=202503201551500#page=94",
+      "case_id": "magness-drive"
+    },
+    {
+      "id": "baseline-5",
+      "title": "Under-threshold purchases",
+      "question": "Compare like purchases during the policy period with the bids, order and actual payments.",
+      "scope": "Research report · Official committee packet engine memo",
+      "status": "Related case available",
+      "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=18",
+      "case_id": "engine-procurement"
+    },
+    {
+      "id": "baseline-6",
+      "title": "School transportation award and leases",
+      "question": "Compare the school transport bid tab, adopted award, signed leases and payments over the same term.",
+      "scope": "Research report · Notice and procurement instructions",
+      "status": "Unverified lead",
+      "url": "https://www.warrenschools.com/uploaded/personal/Warren_County_BOE_School_Bus_RFP_%281%29.pdf#page=2",
+      "case_id": null
+    },
+    {
+      "id": "baseline-7",
+      "title": "Community appropriations and reports",
+      "question": "Match the county appropriation to the signed resolution, payment ledger and recipient report.",
+      "scope": "Research report · Official source to check",
+      "status": "Unverified lead",
+      "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+      "case_id": null
+    },
+    {
+      "id": "baseline-8",
+      "title": "County property tax rate",
+      "question": "What rate does the signed levy set, and does the trustee’s rate for the same year agree?",
+      "scope": "Research report · Resolution 9-2025, section 1",
+      "status": "Unverified lead",
+      "url": "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",
+      "case_id": null
+    },
+    {
+      "id": "baseline-9",
+      "title": "Appointments and overlapping city roles",
+      "question": "Compare appointment dates, formal duties and approval authority with dated minutes and policies.",
+      "scope": "Research report · Official source to check",
+      "status": "Unverified lead",
+      "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+      "case_id": null
+    },
+    {
+      "id": "party-1",
+      "title": "Wholesalers Property Co., LLC",
+      "scope": "Magness buyer · Florida filing M24000003590 includes Delaware certificate 3142446. A Tennessee name search did not resolve qualification. Determine the activity, date and exact party from the executed instrument.",
+      "question": "Match offer and deed to FL M24000003590 and DE 3142446. Check TN only for the applicable activity and date.",
+      "status": "Party identified in offer",
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ConvertTiffToPDF?documentNumber=M24000003590&storagePath=COR%5C2024%5C0322%5C25589231.Tif#page=1",
+      "case_id": "magness-drive"
+    },
+    {
+      "id": "party-2",
+      "title": "Foster & Foster Realty, LLC",
+      "scope": "Magness contract provider · The offer’s drafting or brokerage label does not establish who earned a fee. The January 27 minutes separately name The Shopping Center Group in a listing agreement. Obtain the signed terms and closing statement.",
+      "question": "Signed brokerage agreement, firm license, closing fees and exact legal name.",
+      "status": "Brokerage role open",
+      "url": "https://www.mcminnvilletn.gov/Minutes%201%2027%202026.docx?t=202603061354580",
+      "case_id": "magness-drive"
+    },
+    {
+      "id": "party-3",
+      "title": "Baker Realty Company",
+      "scope": "Name appearing on offer · Tennessee control 000123362 exists. The public records checked do not establish that this corporation acted in the transaction.",
+      "question": "Read signature capacity or brokerage disclosure before attributing a role.",
+      "status": "Same-name filing only",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": "magness-drive"
+    },
+    {
+      "id": "party-4",
+      "title": "ECCO Ride LLC",
+      "scope": "School transport · ECCO Ride LLC (001381510) and ECCO Ride of Tennessee, LLC (000822226) have separate Tennessee filings. The signed agreement must identify the contractor and any leasing party.",
+      "question": "Match exact contracting entity and lease parties; distinguish ECCO Ride of Tennessee. Obtain bid tabs, executed agreements and disbursements.",
+      "status": "Two related registrations",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-5",
+      "title": "Applied Industrial Technologies",
+      "scope": "City gearbox · Applied Industrial Technologies Inc. (002128425) and a Dixie affiliate (000008991) have different registrations. Match quote 516098180 to the city order, invoice and receiving record.",
+      "question": "Match quotation 516098180 to invoice and dated registration. Distinguish Dixie affiliate.",
+      "status": "Multiple legal entities",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-6",
+      "title": "Boyce Ballard Construction, LLC",
+      "scope": "School change order 001 · The Tennessee registry lists Boyce Ballard Construction, LLC, control 000753766. Match change order 001 to its contract and inspection. A business filing does not verify a construction license.",
+      "question": "Check executed AIA agreement, dated license and classification, approved change, payment/application number.",
+      "status": "Registration found",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-7",
+      "title": "Unidentified roofing contractor",
+      "scope": "FY2024 school roof finding · The FY2024 audit identifies a $60,724 school roof project. The published finding does not name the contractor. A dated award or paid invoice would identify the payee.",
+      "question": "Identify actual awardee from invoice; verify license as of bid only after classification and value are documented.",
+      "status": "Payee unknown",
+      "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2024/FY24WarrenAFR.pdf#page=195",
+      "case_id": null
+    },
+    {
+      "id": "party-8",
+      "title": "Swope Educational Consulting",
+      "scope": "School consulting · A prefix search did not resolve the legal entity. Obtain the signed consulting agreement and payment record before matching a filing.",
+      "question": "Match vendor and legal form on redacted procurement file and USAC award.",
+      "status": "Exact entity unresolved",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-9",
+      "title": "Navigate360, LLC",
+      "scope": "School agreement · Navigate360, LLC, Tennessee control 000800391, previously used the name ALICE Training Institute. Match the agreement date, services and invoice to that entity.",
+      "question": "Verify agreement counterparty, authority, effective date and payments.",
+      "status": "Registration found",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-10",
+      "title": "Edupoint Educational Systems, LLC",
+      "scope": "School training · Edupoint Educational Systems, LLC has Tennessee control 000793645. Identify training delivered, the signed order and the payee.",
+      "question": "Match exact quote, executing entity and payment.",
+      "status": "Registration found",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-11",
+      "title": "Instructure",
+      "scope": "School order · Instructure, Inc. has Tennessee control 000698874. Match the school order and delivered service period to the correct vendor.",
+      "question": "Confirm contracting subsidiary on order before consulting parent filings.",
+      "status": "Candidate registration",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-12",
+      "title": "Right on Cue Services, LLC",
+      "scope": "School service agreement · A prefix search did not resolve this name. The executed agreement can identify the service provider and its jurisdiction.",
+      "question": "Match provider on signed agreement and applicable licensing terms.",
+      "status": "Exact entity unresolved",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-13",
+      "title": "My Benefits Channel",
+      "scope": "School amendment · The December 10 consent agenda names this service. A trade name can differ from the legal entity. The signed amendment and invoice are needed.",
+      "question": "Verify legal vendor on signed amendment and check register.",
+      "status": "Contracting name unresolved",
+      "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+      "case_id": "school-amendment"
+    },
+    {
+      "id": "party-14",
+      "title": "Volunteer Behavioral Health Care System",
+      "scope": "School agreement · Volunteer Behavioral Health Care System is listed in Tennessee under control 000289179. The signed service agreement and a redacted performance record would show what was provided.",
+      "question": "Confirm nonprofit entity and executed agreement; exclude service-recipient information.",
+      "status": "Registration found",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-15",
+      "title": "NAPA of McMinnville",
+      "scope": "City engine proposal · A 2020 NAPA roster lists McMinnville Auto Parts Inc., row KNO142. The registry has active foreign corporation 000547477 and another historical Tennessee record. The 2026 bidder’s legal identity awaits the signed order.",
+      "question": "Match quoted store to invoicing legal entity; track returned-core credit.",
+      "status": "Bidder identity under review",
+      "url": "https://psabuy.org/Portals/0/Contracts/20-201%20NAPA/Executed_DocuSign_PSA_Contract_20-201_Docusign.pdf?ver=2020-04-21-110521-233#page=252",
+      "case_id": "engine-procurement"
+    },
+    {
+      "id": "party-16",
+      "title": "Wascon, Inc.",
+      "scope": "City pump · Wascon, Inc. has Tennessee control 000098322. Check the pump order, installation or acceptance, and payment using the city purchase reference.",
+      "question": "Verify accepted order, method, legal payee and receipt.",
+      "status": "Registration found",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    },
+    {
+      "id": "party-17",
+      "title": "Axon",
+      "scope": "Body cameras · Tennessee control 000851426 identifies Axon Enterprise, Inc. The city’s June 9 consent resolution approved the cooperative purchase. Verification of delivery and payment remains open.",
+      "question": "Identify entity and cooperative contract, amendment and actual payments.",
+      "status": "Authorization documented",
+      "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=1",
+      "case_id": "camera-procurement"
+    },
+    {
+      "id": "party-18",
+      "title": "Ford of Murfreesboro",
+      "scope": "City vehicle · Tennessee control 000651417 lists Ford of Murfreesboro as an assumed name of TT of F. Murfreesboro, Inc. The state SWC209 roster names that company under contract 88762. City Resolution 2026-42 authorized $51,674.27. The paid invoice and asset receipt remain open.",
+      "question": "Match statewide award, vendor legal name, PO, delivery and payment.",
+      "status": "Assumed name and authority matched",
+      "url": "https://www.mcminnvilletn.gov/Minutes%2009%2022%202026.pdf#page=1",
+      "case_id": null
+    },
+    {
+      "id": "party-19",
+      "title": "The Last Outlaws, Inc.",
+      "scope": "Concert · The Last Outlaws, Inc. has Tennessee control 000570930. Compare any approved entertainment agreement to the vendor’s invoice and the venue’s settlement.",
+      "question": "Verify agreement, guarantees, reimbursable cap and settlement.",
+      "status": "Registration found",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "case_id": null
+    }
+  ]
+}

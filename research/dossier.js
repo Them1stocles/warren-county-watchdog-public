@@ -1,5 +1,7 @@
 'use strict';
 
+const registryBase = new URL('.', document.currentScript.src);
+
 const taskStates = {
   editor_closed: 'Closed with cited evidence',
   editor_reopened: 'Reopened by the editor',
@@ -136,7 +138,8 @@ function renderTask(task, attempts, logAvailable) {
   const metadata = element('dl', undefined, 'task-data');
   metadata.append(caption('Assigned to', task.owner));
   if (latest?.checked_at) metadata.append(caption('Last check', time(latest.checked_at, true)));
-  if (latest?.next_due) metadata.append(caption('Next check due', time(latest.next_due, true)));
+  const due = latest ? latest.next_due : task.review_at;
+  if (due) metadata.append(caption('Next check due', time(due, true)));
   block.append(metadata);
   if (latest?.summary) block.append(element('h4','Latest search result'),element('p',latest.summary));
   if (task.evidence?.length) {
@@ -222,7 +225,7 @@ function calendarDownload(entries, updated) {
 }
 
 async function load(filename) {
-  const response = await fetch(filename, {cache:'no-cache'});
+  const response = await fetch(new URL(filename, registryBase), {cache:'no-cache'});
   if (!response.ok) throw new Error('Unavailable');
   const data = await response.json();
   if (data.schema_version !== 1) throw new Error('Unsupported edition');
@@ -236,16 +239,20 @@ async function display() {
     update.textContent = 'The task register could not be loaded. Refresh the page to try again.';
     return;
   }
-  const tasks = registry.value.tasks;
+  const assigned = new Set((document.getElementById('task-list').dataset.taskIds || '').split(/\s+/));
+  const tasks = registry.value.tasks.filter(task => assigned.has(task.id));
   const logAvailable = log.status === 'fulfilled' && Array.isArray(log.value.attempts);
   const attempts = logAvailable ? log.value.attempts : [];
   const taskList = document.getElementById('task-list');
   const calendar = document.getElementById('calendar');
   const due = [];
+  let closed = 0;
   for (const task of tasks) {
     const history = attempts.filter(a => a.task_id === task.id).sort((a,b) => b.sequence - a.sequence);
+    if (history[0]?.status === 'editor_closed') closed++;
     taskList.append(renderTask(task, history, logAvailable));
-    if (history[0]?.next_due) due.push({task, date:history[0].next_due});
+    const next = history.length ? history[0].next_due : task.review_at;
+    if (next) due.push({task, date:next});
   }
   due.sort((a,b) => Date.parse(a.date) - Date.parse(b.date));
   for (const entry of due) {
@@ -257,7 +264,10 @@ async function display() {
     calendar.append(item);
   }
   if (due.length) calendar.after(calendarDownload(due, log.value.as_of));
-  if (!due.length) calendar.append(element('li', logAvailable ? 'Recheck dates appear after each first attempt.' : 'The published schedule is unavailable.'));
+  if (!due.length) {
+    const message = tasks.length && closed === tasks.length ? 'All assigned checks are closed with cited evidence.' : 'Recheck dates appear after the first attempt.';
+    calendar.append(element('li', logAvailable ? message : 'The published schedule is unavailable.'));
+  }
   document.getElementById('task-count').textContent = tasks.length + (tasks.length === 1 ? ' task' : ' tasks');
   if (!logAvailable) update.textContent = 'The task register is available. Its search history could not be loaded; refresh to retry.';
   else if (log.value.as_of) update.textContent = 'Latest published log · ' + formatDate(log.value.as_of, true);

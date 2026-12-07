@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "date": "2026-12-08",
+      "time": "6:35 p.m. Central",
+      "title": "Park Theater performance contract",
+      "body": "McMinnville Parks & Recreation Committee",
+      "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=2",
+      "case_ids": [],
+      "detail": "The committee is scheduled to consider the BlackHawk performance contract. See the staff memo on page 3."
+    },
+    {
+      "date": "2026-12-08",
+      "time": "6:40 p.m. Central",
+      "title": "Dump-truck engine bid review",
+      "body": "McMinnville Water and Sewer Committee",
+      "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=2",
+      "case_ids": [
+        "engine-procurement"
+      ],
+      "detail": "The agenda calls for a review of the bids and a possible purchase decision. Check the posted minutes after the meeting."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "5:00 p.m. Central",
+      "title": "Regular school board meeting",
+      "body": "Warren County Board of Education",
+      "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+      "case_ids": [
+        "school-amendment"
+      ],
+      "detail": "The consent agenda includes the November 3 executive minutes concerning My Benefits Channel Amendment 2. The item can be changed before a vote."
+    }
+  ]
+}

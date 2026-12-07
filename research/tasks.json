@@ -366,6 +366,398 @@
           "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
         }
       ]
+    },
+    {
+      "id": "engine-award",
+      "title": "Trace the engine bids to a decision and a paid invoice",
+      "question": "What happened after the two sealed bids were opened?",
+      "owner": "Procurement records investigator",
+      "custodian": "City Water & Wastewater; City Finance",
+      "evidence_standard": "Adopted decision naming the supplier, followed by a signed order, receiving record, paid invoice and core credit if issued. Keep the bids, award and final payment separate.",
+      "request_draft": "Existing committee minutes, purchase order, receiving record, engine invoice and core return or credit memo for the November 24 CAT 3126E bids.",
+      "cadence_days": 3,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "engine",
+            "approved"
+          ],
+          "link_terms": [
+            "minutes",
+            "12 08 2026",
+            "committee packet",
+            "agenda packet",
+            "2027"
+          ],
+          "posted_since": "2026-12-01"
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance · monthly reports and attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "engine",
+            "core"
+          ],
+          "link_terms": [
+            "26 report",
+            "fy 26",
+            "december",
+            "november",
+            "2027",
+            "budget to actual"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "McMinnville · December 8 committee packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/12%2008%202026%20Committee%20Public%20Hearing%20Packet.pdf#page=19",
+          "locator": "PDF page 19",
+          "observation": "The November 24 bid-opening sheet lists two base bids before core charges. Stowers CAT quoted $25,647.35 and NAPA Auto quoted $15,368.38. Two signatures certify the tabulation.",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "date": "2026-12-07T20:56:24+00:00"
+        }
+      ],
+      "review_at": "2026-12-09T07:05:00Z"
+    },
+    {
+      "id": "magness-closing",
+      "title": "Check whether the proposed sale closed",
+      "question": "Does a subsequent signed instrument or ledger establish closing, parcel scope and net proceeds?",
+      "owner": "Property records investigator",
+      "custodian": "Warren County Register of Deeds; McMinnville Finance",
+      "evidence_standard": "A matching recorded instrument and legal description, executed agreement or revision, settlement statement and dated deposit. Review the register separately if deeds require interactive access.",
+      "request_draft": "Existing recorded deed for the described Magness Drive property, closing statement and city deposit entry, if a conveyance has occurred.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "magness",
+            "closing"
+          ],
+          "link_terms": [
+            "minutes",
+            "12 08 2026",
+            "committee packet",
+            "agenda packet",
+            "2027"
+          ],
+          "posted_since": "2026-12-01"
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance · monthly reports and attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "magness",
+            "proceeds"
+          ],
+          "link_terms": [
+            "26 report",
+            "fy 26",
+            "december",
+            "november",
+            "2027",
+            "budget to actual"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "November 10 Board of Mayor and Aldermen packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%202026%2011%2010.pdf#page=33",
+          "locator": "PDF page 33",
+          "observation": "The buyer signed the posted offer as president. The city acceptance and signature fields are blank in this copy.",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1",
+          "date": "2026-12-07T20:56:20+00:00"
+        }
+      ],
+      "review_at": "2026-12-16T07:05:00Z"
+    },
+    {
+      "id": "city-control-followup",
+      "title": "Find a test of the receipt controls",
+      "question": "Has a later report tested the purchase approval changes?",
+      "owner": "Audit records investigator",
+      "custodian": "McMinnville Finance; Tennessee Comptroller",
+      "evidence_standard": "A dated independent report that identifies finding 2025-001 and tests implementation, plus the original corrective plan.",
+      "request_draft": "Existing dated follow-up to city finding 2025-001 and public redacted results of a later test.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "2025-001",
+            "corrective"
+          ],
+          "link_terms": [
+            "minutes",
+            "12 08 2026",
+            "committee packet",
+            "agenda packet",
+            "2027"
+          ],
+          "posted_since": "2026-12-01"
+        },
+        {
+          "id": "state-audits",
+          "title": "State audit search linked by the city",
+          "url": "https://comptroller.tn.gov/advanced-search.html#t=advanced&sort=date%20descending&numberOfResults=25&f:city=[McMinnville]",
+          "terms": [
+            "2025-001",
+            "corrected"
+          ],
+          "link_terms": [
+            "mcminnville",
+            "2026"
+          ],
+          "dynamic_index": true
+        }
+      ],
+      "evidence": [
+        {
+          "title": "City of McMinnville FY2025 annual financial report, revised",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=94",
+          "locator": "PDF page 94",
+          "observation": "The FY2025 city audit records internal-control finding 2025-001. It reports that a manager approved charges for items outside city business and identifies a significant deficiency in financial reporting controls.",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6",
+          "date": "2026-12-07T21:02:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "school-amendment-outcome",
+      "title": "Find the school board decision and signed terms",
+      "question": "What did the board actually approve and what price or services changed?",
+      "owner": "Schools records investigator",
+      "custodian": "Warren County Board of Education and Director of Schools",
+      "evidence_standard": "Adopted December 10 minutes or a subsequent certified record identifying the action. Match Amendment 2 to its signed terms, prices, authority and payment. An agenda match opens review only.",
+      "request_draft": "Existing adopted minutes, executed My Benefits Channel Amendment 2, price schedule and first related paid invoice.",
+      "cadence_days": 3,
+      "sources": [
+        {
+          "id": "school-meeting",
+          "title": "Warren County Schools · published December 10 meeting record",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "terms": [
+            "my benefits channel",
+            "motion carried"
+          ],
+          "locator": "December 10 meeting record"
+        },
+        {
+          "id": "future-board",
+          "title": "Warren County Schools · subsequent board agendas and approvals",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "terms": [
+            "12/10/26",
+            "minutes"
+          ],
+          "minimum_meeting": 778205,
+          "link_terms": [
+            "agenda",
+            "minutes"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Warren County Schools · December 10 consent agenda",
+          "url": "https://meeting.boeconnect.net/Public/Agenda/3213?meeting=778205",
+          "locator": "Agenda item 3.A.(5)",
+          "observation": "Item 3.A.(5) lists executive minutes concerning My Benefits Channel Amendment #2 for consent on December 10.",
+          "sha256": "66643c357dfaccbe75bc759d4b4311c89f1e36a56ab94f2f1d3e7173f3df887d",
+          "date": "2026-12-07T19:34:03+00:00"
+        }
+      ],
+      "review_at": "2026-12-11T07:05:00Z"
+    },
+    {
+      "id": "camera-payment",
+      "title": "Trace the camera order to delivery and payment",
+      "question": "Did the cameras arrive and when and how much did the city pay?",
+      "owner": "Procurement records investigator",
+      "custodian": "City Finance and Police Department",
+      "evidence_standard": "An executed order matching Resolution 2026-32 and signed receiving or inventory record paired with a disbursement. The installment quote is an estimate.",
+      "request_draft": "Existing camera order, first paid invoice, payment date and redacted inventory receipt for Resolution 2026-32.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "finance-reports",
+          "title": "City Finance · monthly reports and attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "axon",
+            "camera"
+          ],
+          "link_terms": [
+            "26 report",
+            "fy 26",
+            "december",
+            "november",
+            "2027",
+            "budget to actual"
+          ]
+        },
+        {
+          "id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "axon",
+            "invoice"
+          ],
+          "link_terms": [
+            "minutes",
+            "12 08 2026",
+            "committee packet",
+            "agenda packet",
+            "2027"
+          ],
+          "posted_since": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "June 9 Board of Mayor and Aldermen minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2006%2009%202026.pdf?t=202606261801300#page=1",
+          "locator": "PDF page 1",
+          "observation": "The June 9 minutes record passage of the consent block including Resolution 2026-32. Keri Morton moved and Sally Brock seconded.",
+          "sha256": "733b127c2321feadf5a460f89537515df76783e026f5e5a1db6dfaf4088c10e8",
+          "date": "2026-12-07T19:49:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fire-truck-delivery",
+      "title": "Trace the $51,674.27 fire vehicle from approval to use",
+      "question": "What did the fire department receive and what did the city pay under Resolution 2026-42?",
+      "owner": "Procurement records investigator",
+      "custodian": "McMinnville Fire Department and City Finance",
+      "evidence_standard": "Match the executed SWC209 order and dated payment to a receiving record or asset entry for the 2027 F250. Identify the fund before attributing the cost to the General Fund.",
+      "request_draft": "Existing purchase order, paid invoice and receiving or asset entry for Resolution 2026-42 and the accounting fund charged.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "finance-reports",
+          "title": "City Finance · monthly reports and attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "murfreesboro",
+            "f250"
+          ],
+          "link_terms": [
+            "26 report",
+            "fy 26",
+            "december",
+            "november",
+            "2027",
+            "budget to actual"
+          ]
+        },
+        {
+          "id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "2026-42",
+            "delivery"
+          ],
+          "link_terms": [
+            "minutes",
+            "12 08 2026",
+            "committee packet",
+            "agenda packet",
+            "2027"
+          ],
+          "posted_since": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "September 22 adopted minutes · Resolution 2026-42",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2009%2022%202026.pdf#page=1",
+          "locator": "PDF page 1",
+          "observation": "The board voted 6–0 with one absent to authorize $51,674.27 for a 2027 Ford F250 for the fire department through SWC209. This identifies an authorization. Its payment, delivery and funding source remain open.",
+          "sha256": "87e25a9f28c674c0e2143a2b0bd7bcb18482d0282f968cb5d0a1c821009ca078",
+          "date": "2026-12-07T22:27:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "county-fiscal-update",
+      "title": "Find the next county financial statement",
+      "question": "What do the next audited General Fund actuals show on the same budget basis?",
+      "owner": "County fiscal investigator",
+      "custodian": "County Finance and Tennessee Comptroller",
+      "evidence_standard": "New county audit or certified year-end schedule showing actual and final budget, same fund, same basis and fiscal period ending June 30, 2026.",
+      "request_draft": "Existing final FY2026 General Fund budgetary-basis statement and approved amendments.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "state-audits",
+          "title": "Comptroller · county audit report catalog",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "terms": [
+            "warren",
+            "2026"
+          ],
+          "locator": "Warren County link in the county-by-county list",
+          "county_listing": true
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=29",
+          "locator": "PDF page 29",
+          "observation": "On the budgetary basis, the county General Fund increased $1,641,786 against a planned $1,875,703 decrease in the final budget. GAAP fund balance increased $2,384,083.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "county-bid-followup",
+      "title": "Check the next county audit for bidding controls",
+      "question": "Does a later audit confirm a new procurement finding or retain the earlier correction?",
+      "owner": "County audit investigator",
+      "custodian": "County Purchasing and Tennessee Comptroller",
+      "evidence_standard": "Published subsequent annual audit identifying the finding number, period and tested transaction. Keep the 2025 correction current until contrary evidence is verified.",
+      "request_draft": "Existing subsequent audit or follow-up on county finding 2024-003 and a later sample bid file.",
+      "cadence_days": 14,
+      "sources": [
+        {
+          "id": "state-audits",
+          "title": "Comptroller · county audit report catalog",
+          "url": "https://comptroller.tn.gov/office-functions/la/reports/audit-reports.html",
+          "terms": [
+            "warren",
+            "2026"
+          ],
+          "locator": "Warren County link in the county-by-county list",
+          "county_listing": true
+        }
+      ],
+      "evidence": [
+        {
+          "title": "Tennessee Comptroller · FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=199",
+          "locator": "PDF page 199",
+          "observation": "The FY2025 follow-up schedule marks competitive-bidding finding 2024-003 corrected.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-07T20:56:31+00:00"
+        }
+      ]
     }
   ]
 }

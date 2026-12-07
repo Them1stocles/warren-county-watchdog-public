@@ -35,9 +35,10 @@ jobs:
         run: |
           set -eu
           mkdir -p _site
-          cp --parents index.html guide/index.html sample/library-repair/index.html \
-            assets/{site.css,site.js,public-desk.png,library-repair.png} \
-            research/{index.html,dossier.css,dossier.js,tasks.json,log.json} _site/
+          while IFS= read -r file; do
+            [[ "$file" =~ ^[a-z0-9/-]+\.(html|js|css|json|png)$ && -f "$file" && ! -L "$file" ]]
+            cp --parents -- "$file" _site/
+          done < site-files.txt
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: _site

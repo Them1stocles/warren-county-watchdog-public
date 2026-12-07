@@ -51,3 +51,4 @@
 
 .balances h3{font:650 1rem/1.4 var(--sans);margin:0 0 .85rem}.balances dl+h3{border-top:1px solid #bccbbd;padding-top:1rem;margin-top:1.2rem}
 .edition-note{margin:0 0 1.5rem}.edition-note summary{cursor:pointer;font-weight:650}.edition-note p{max-width:70ch}
+.task-tag[data-state="candidate_for_review"]{background:#e3ebf1;color:#284556}.task-tag[data-state="editor_closed"]{background:#e6ece9;color:#30463e}.finance-record .balance-list div{border-left-color:#8da1a9}

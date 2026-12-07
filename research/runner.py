@@ -13,6 +13,7 @@ reopen on the current sequence. Requests are never sent by this worker.
 """
 import argparse
 import hashlib
+import io
 import json
 import os
 import re
@@ -20,6 +21,7 @@ import socket
 import subprocess
 import time
 import unicodedata
+import zipfile
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -27,6 +29,7 @@ from tempfile import NamedTemporaryFile
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parent
 EXTRACTOR_VERSION = "2026-12-07.2"
@@ -70,6 +73,8 @@ def official(url):
     except ValueError:
         return False
     path = unquote(parts.path)
+    if parts.hostname == "meeting.boeconnect.net":
+        return bool(re.fullmatch(r"https://meeting\.boeconnect\.net/Public/(?:Organization/3213|(?:Agenda|Minutes)/3213\?meeting=[0-9]{1,9})", url))
     if url == "https://webinq.lgccloud.com/webin/sites/42901/dashboard":
         return True
     return bool(parts.scheme == "https" and prefix and port in (None, 443)
@@ -151,8 +156,11 @@ class Index(HTMLParser):
         self.text = []
         self.anchor = None
         self.hidden = 0
+        self.lines = [[]]
 
     def handle_starttag(self, tag, attrs):
+        if tag in ("br", "p", "h4"):
+            self.lines.append([])
         if tag in ("script", "style", "noscript"):
             self.hidden += 1
         elif tag == "a" and not self.hidden:
@@ -168,11 +176,12 @@ class Index(HTMLParser):
     def handle_data(self, data):
         if not self.hidden:
             self.text.append(data)
+            self.lines[-1].append(data)
             if self.anchor is not None:
                 self.anchor[1].append(data)
 
 
-def linked_docs(index, origin, terms):
+def linked_docs(index, origin, terms, minimum_meeting=None, posted_since=None):
     matches = {}
     for href, label in index.links:
         try:
@@ -183,11 +192,20 @@ def linked_docs(index, origin, terms):
         if not official(target):
             continue
         parsed = urlsplit(target)
-        if not unquote(parsed.path).lower().endswith(".pdf"):
-            continue
-        # Only stable, plainly public identifiers may be persisted or fetched.
-        if parsed.query and not re.fullmatch(r"t=\d{1,20}", parsed.query):
-            continue
+        if parsed.hostname == "meeting.boeconnect.net":
+            if minimum_meeting is None or not parsed.query or int(parsed.query.split("=")[1]) < minimum_meeting:
+                continue
+        else:
+            if not unquote(parsed.path).lower().endswith((".pdf",".docx")):
+                continue
+            # Only stable, plainly public identifiers may be persisted or fetched.
+            if parsed.query and not re.fullmatch(r"t=\d{1,20}", parsed.query):
+                continue
+            # Revize's dated cache field helps skip historic packets that have the
+            # same month/day in the filename. An absent timestamp remains eligible.
+            if posted_since and parsed.query and re.fullmatch(r"t=20\d{10,15}", parsed.query):
+                if parsed.query[2:10] < posted_since.replace("-", ""):
+                    continue
         scope = normalized(label + " " + unquote(parsed.path).rsplit("/", 1)[-1])
         score = sum(1 for term in terms if normalized(term) in scope)
         if score:
@@ -224,6 +242,22 @@ def select_links(targets, sequence):
     return [targets[0]] + [remaining[(offset+i) % len(remaining)] for i in range(MAX_LINKS-1)]
 
 
+def word_paragraphs(body):
+    ns = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    try:
+        with zipfile.ZipFile(io.BytesIO(body)) as doc:
+            member = doc.getinfo("word/document.xml")
+            if member.file_size > MAX_TEXT or len(doc.infolist()) > 2000:
+                raise CheckFailure("limited", "The Word document exceeded the extraction allowance.")
+            xml = doc.read(member)
+        if b"<!DOCTYPE" in xml or b"<!ENTITY" in xml:
+            raise CheckFailure("unreadable", "The Word document contains unsupported XML declarations.")
+        root = ElementTree.fromstring(xml)
+        return ["".join(n.text or "" for n in p.iter(ns+"t")) for p in root.iter(ns+"p")]
+    except (zipfile.BadZipFile, KeyError, ElementTree.ParseError, RuntimeError, NotImplementedError) as exc:
+        raise CheckFailure("unreadable", "The official Word document could not be read.") from exc
+
+
 def check_source(fetcher, source, checked, registered, sequence):
     rows = []
     pending = [(source["url"], False)]
@@ -242,7 +276,7 @@ def check_source(fetcher, source, checked, registered, sequence):
                 row["url"] = public_link
             elif not reviewed:
                 row["url_role"] = "parent_index"
-                row["locator"] = "Linked PDF from registered index"
+                row["locator"] = "Linked document from registered index"
         try:
             body, mime, final, retrieved = fetcher.get(url)
             row["checked_at"] = retrieved
@@ -265,21 +299,42 @@ def check_source(fetcher, source, checked, registered, sequence):
                                detail="The specified terms occur together. An editor must check the period, fund and meaning.")
                 elif len(pages) >= MAX_PAGES:
                     row.update(status="limited", detail="The first 120 PDF pages were checked. Later pages may remain.")
+            elif urlsplit(final).path.lower().endswith(".docx"):
+                passages = word_paragraphs(body)
+                terms = [normalized(t) for t in source["terms"]]
+                hits = [n for n,p in enumerate(map(normalized,passages),1) if all(t in p for t in terms)]
+                row.update(method="Word document · all terms in one paragraph", status="checked",
+                           locator=f"Word paragraphs 1–{len(passages)}", detail="The specified terms did not occur together in a paragraph.")
+                if hits:
+                    row.update(status="candidate", locator="Word paragraph "+", ".join(map(str,hits[:8])),
+                               detail="The search terms occur together. A reviewer must verify the record.")
             elif (mime in ("text/html","application/xhtml+xml") or body[:250].lstrip().lower().startswith((b"<!doctype html", b"<html"))):
                 if len(body) > MAX_HTML:
                     raise CheckFailure("limited", "The HTML page exceeded the 2 MiB analysis limit.")
                 index = Index()
                 index.feed(body.decode("utf-8", "replace"))
-                targets = linked_docs(index, final, source.get("link_terms", [])) if not linked else []
+                targets = linked_docs(index, final, source.get("link_terms", []), source.get("minimum_meeting"),
+                                      source.get("posted_since")) if not linked else []
                 selected = select_links(targets,sequence)
-                row.update(method="Official index · inspect registered terms and PDF links",
+                row.update(method="Official index · inspect registered document links",
                            locator=source.get("locator", "Official web page"),
-                           status="checked", detail=f"{len(targets)} eligible PDF links matched the link terms; {min(MAX_LINKS,len(targets))} selected.")
+                           status="checked", detail=f"{len(targets)} eligible document links matched the link terms; {min(MAX_LINKS,len(targets))} selected.")
                 if len(targets) > MAX_LINKS:
                     row["status"] = "limited"
-                if not targets and source.get("dynamic_index"):
+                if source.get("county_listing"):
+                    lines = [normalized("".join(line)) for line in index.lines]
+                    names = [line for line in lines if re.fullmatch(r"\*?\s*warren\s*\*?", line)]
+                    legend = any("audit report available for fiscal year ended june 30, 2026" in line for line in lines)
+                    row["method"] = "Read Warren County’s listing and the FY2026 publication legend"
+                    if len(names) != 1 or not legend:
+                        row.update(status="limited", detail="The county entry or FY2026 legend could not be identified. An interactive catalog check is needed.")
+                    elif "*" in names[0]:
+                        row.update(status="candidate", detail="The catalog marks Warren County’s FY2026 audit as available. Retrieve the report and check the relevant exhibit and period.")
+                    else:
+                        row["detail"] = "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
+                elif not targets and source.get("dynamic_index"):
                     row.update(status="limited",detail="The search interface needs an interactive results check. Reading its landing page did not search the audit catalog.")
-                elif not source.get("link_terms"):
+                elif linked or not source.get("link_terms"):
                     text = normalized(" ".join(index.text))
                     row.update(method="Read HTML text · check registered search terms", detail="The required terms did not occur together on the registered web page.")
                     if all(normalized(t) in text for t in source["terms"]):
@@ -327,6 +382,11 @@ def validate_registry(registry):
             raise ValueError("Missing task metadata")
         if not 1 <= task.get("cadence_days", 0) <= 90:
             raise ValueError("Invalid task cadence")
+        if "review_at" in task:
+            value = task["review_at"]
+            if not isinstance(value,str) or not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ",value):
+                raise ValueError("A dated review must specify UTC")
+            datetime.fromisoformat(value.replace("Z","+00:00"))
         sources = task.get("sources", [])
         if not 1 <= len(sources) <= 12:
             raise ValueError("Invalid number of sources")
@@ -335,6 +395,9 @@ def validate_registry(registry):
             if not KEY.fullmatch(s.get("id", "")) or s["id"] in source_ids or not official(s.get("url","")):
                 raise ValueError("Invalid or repeated registered source")
             source_ids.add(s["id"])
+            if "minimum_meeting" in s and (s["url"] != "https://meeting.boeconnect.net/Public/Organization/3213"
+                    or type(s["minimum_meeting"]) is not int or s["minimum_meeting"] <= 0):
+                raise ValueError("Invalid school meeting scope")
             for key in ("terms","link_terms"):
                 terms=s.get(key,[])
                 if not isinstance(terms,list) or not all(isinstance(t,str) and t.strip() for t in terms):
@@ -444,13 +507,16 @@ def run(registry, previous, now, fetcher):
         delay = timedelta(days=task["cadence_days"])
         if errors:
             delay = min(delay,timedelta(hours=min(72, 6 * 2**min(failures-1,4))))
+        next_due = stamp(now + delay)
+        if task.get("review_at") and stamp(now) < task["review_at"] < next_due:
+            next_due = task["review_at"]
         count_unresolved = 1 if not before or before["registry_digest"] != revision else before.get("unresolved_checks",0) + 1
         ledger["attempts"].append({
             "id": f"{task['id']}-{sequence:04d}", "sequence": sequence, "task_id": task["id"],
             "checked_at":stamp(now),"owner":task["owner"],"status":state,"summary":summary,
             "registry_digest": revision,"consecutive_failures":failures,"unresolved_checks":count_unresolved,
             "request_status":"private_draft_suggested" if count_unresolved >= 2 and not candidates else "not_sent",
-            "next_due":stamp(now+delay),"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context()
+            "next_due":next_due,"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context()
         })
     if len(ledger["attempts"]) != len(previous["attempts"]):
         ledger["as_of"] = stamp(now)
