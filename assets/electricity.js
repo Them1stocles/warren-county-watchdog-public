@@ -63,3 +63,19 @@
     status.textContent = 'Live status could not be loaded. Use the run history below to check the latest receipt.';
   }
 })();
+
+const printPlan = document.querySelector('#print-bill-plan');
+if (printPlan) {
+  printPlan.hidden = false;
+  printPlan.addEventListener('click', () => {
+    const costDetails = document.querySelector('#savings details');
+    const wasOpen = costDetails.open;
+    costDetails.open = true;
+    document.body.classList.add('print-bill-plan');
+    window.addEventListener('afterprint', () => {
+      document.body.classList.remove('print-bill-plan');
+      costDetails.open = wasOpen;
+    }, {once:true});
+    window.print();
+  });
+}
