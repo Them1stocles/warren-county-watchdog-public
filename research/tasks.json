@@ -3049,6 +3049,313 @@
           "limitation": "This dated invitation established the process for one 2019 seat."
         }
       ]
+    },
+    {
+      "id": "grant-bigbee",
+      "title": "Check Bigbee trail delivery and reimbursements",
+      "question": "Check Bigbee trail delivery and reimbursements?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the RTP award ID to the approved scope, boardwalk and parking acceptance, in-kind time and grantor draws.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "terms": [
+            "bigbee",
+            "recreational trails"
+          ]
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "bigbee",
+            "recreational trails"
+          ],
+          "link_terms": [
+            "reconcil",
+            "financial",
+            "audit"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-hart",
+      "title": "Check river mapping and sign installation",
+      "question": "Check river mapping and sign installation?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match a dated map and installed sign inventory to the HART agreement and final reimbursements over both years.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "terms": [
+            "healthy active rural",
+            "river safety",
+            "wayfinding"
+          ]
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "healthy active rural",
+            "river safety",
+            "wayfinding"
+          ],
+          "link_terms": [
+            "reconcil",
+            "financial",
+            "audit"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-sewer",
+      "title": "Find the 2026 sewer agreement and covered streets",
+      "question": "Find the 2026 sewer agreement and covered streets?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Find the December 2026 award ID, streets, city match, inspections and payment ledger. Distinguish earlier CDBG projects.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "terms": [
+            "cdbg",
+            "sewer system improvements"
+          ]
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "cdbg",
+            "sewer system improvements"
+          ],
+          "link_terms": [
+            "reconcil",
+            "financial",
+            "audit"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-downtown",
+      "title": "Check downtown façade reimbursements",
+      "question": "Check downtown façade reimbursements?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the award and approved buildings to inspections, dated invoices, paid reimbursements and grantor closeout.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "terms": [
+            "facade",
+            "façade",
+            "downtown improvement"
+          ]
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "facade",
+            "façade",
+            "downtown improvement"
+          ],
+          "link_terms": [
+            "reconcil",
+            "financial",
+            "audit"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-city-ledger",
+      "title": "Find the city grant register and omitted awards",
+      "question": "Find the city grant register and omitted awards?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Reconcile active, canceled and closed awards across city funds to grant IDs, expenditures, receipts and returns.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "terms": [
+            "grant register",
+            "grant ledger",
+            "grant schedule"
+          ]
+        },
+        {
+          "id": "finance-reports",
+          "title": "City Finance reports and reconciliation schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "grant register",
+            "grant ledger",
+            "grant schedule"
+          ],
+          "link_terms": [
+            "reconcil",
+            "financial",
+            "audit"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-county-ledger",
+      "title": "Reconcile county, authority and local-recipient awards",
+      "question": "Reconcile county, authority and local-recipient awards?",
+      "owner": "Public funding records investigator",
+      "custodian": "County Finance and the named recipient",
+      "evidence_standard": "Identify legal recipients, subawards, scopes and balances. Verify the location where work was performed.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda"
+          ],
+          "terms": [
+            "grant agreement",
+            "grant register",
+            "schedule of expenditures"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-utilities",
+      "title": "Check grant draws and forgivable utility loans",
+      "question": "Check grant draws and forgivable utility loans?",
+      "owner": "Public funding records investigator",
+      "custodian": "City utilities, WCUD and County Finance",
+      "evidence_standard": "Separate amounts borrowed and forgiven, disbursements, commissioning and final grantor acceptance.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "terms": [
+            "principal forgiveness",
+            "state revolving fund",
+            "water treatment"
+          ]
+        },
+        {
+          "id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda"
+          ],
+          "terms": [
+            "principal forgiveness",
+            "state revolving fund",
+            "water treatment"
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-schools",
+      "title": "Find school awards and spending by program",
+      "question": "Find school awards and spending by program?",
+      "owner": "Public funding records investigator",
+      "custodian": "District business office and awarding agency",
+      "evidence_standard": "Link school awards, annual cash or noncash costs and outcomes to a specific grant and period.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County Schools meeting records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "link_terms": [
+            "board",
+            "regular"
+          ],
+          "terms": [
+            "grant agreement",
+            "school uplift",
+            "federal projects"
+          ]
+        },
+        {
+          "id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda"
+          ],
+          "terms": [
+            "grant agreement",
+            "school uplift",
+            "federal projects"
+          ]
+        }
+      ],
+      "evidence": []
     }
   ]
 }

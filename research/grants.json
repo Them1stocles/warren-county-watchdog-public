@@ -1,0 +1,2359 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-08",
+  "records": [
+    {
+      "id": "bigbee-river-trail-and-linear-parks",
+      "title": "Bigbee River Trail and linear parks",
+      "period": "2026-08-20",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$100,000",
+      "summary": "Rocket Park, Sally’s Alley and Hobbs Park are in the city’s plan for a replacement boardwalk, parking improvements and trail signs. The city identifies labor, equipment and volunteer time as the local match. Check the signed scope, inspection, match log and reimbursement ledger.",
+      "sources": [
+        {
+          "label": "TDEC award table · McMinnville row",
+          "url": "https://comptroller.aem.extglb.tn.gov/environment/news/2026/8/20/tdec-20-million-local-parks-recreation-fund-recreational-trails-grants.html"
+        },
+        {
+          "label": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/connecting-mcminnville-enhancing-the-bigbee-river-trail-linear-parks-with-the-rtp-grant",
+          "sha256": "afeaf57efde387f3f9dae8e9686db31cd628e8b48da4312f9f93df61d2c8abb1"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Parks & Recreation and City Finance",
+      "task_id": "grant-bigbee"
+    },
+    {
+      "id": "hart-river-safety-and-wayfinding",
+      "title": "HART river safety and wayfinding",
+      "period": "2026-10-13",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$148,000",
+      "summary": "The October 13 minutes record a 5–0 vote to accept $148,000 across two fiscal years, with no local match, for mapping, signs and safety along 65 miles of the Collins, Barren Fork and Caney Fork. Look for the signed agreement, a map of installed signs and the grant draw ledger.",
+      "sources": [
+        {
+          "label": "City minutes · item 11, page 2",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=2",
+          "sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3"
+        },
+        {
+          "label": "State grantor award workbook",
+          "url": "https://www.tn.gov/content/dam/tn/health/xlsx/2026-RHTP-HART-Grant-Awards-FINAL.xlsx",
+          "access": "Source unavailable in the direct check"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "October 13 board minutes, page 2, item 11. Five members voted to accept the award."
+        }
+      },
+      "office": "McMinnville Parks & Recreation and City Finance",
+      "task_id": "grant-hart"
+    },
+    {
+      "id": "city-sewer-system-improvements",
+      "title": "City sewer system improvements",
+      "period": "2026-12-07",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$1,000,000",
+      "summary": "Tennessee announced a $1 million Community Development Block Grant on December 7. The announcement gives the city and purpose. Obtain the executed agreement, streets covered, local match, construction schedule, draws and inspection.",
+      "sources": [
+        {
+          "label": "TNECD · December 7 award table, City of McMinnville row",
+          "url": "https://tnecd.com/news/tnecd-announces-45-communities-to-receive-community-development-block-grants/",
+          "sha256": "0d9f4b7ebc671df306a38d69e8a1bc7943283ff023ba7c271f5267fcf799854c"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Water & Sewer and City Finance",
+      "task_id": "grant-sewer"
+    },
+    {
+      "id": "city-fire-emt-training-and-overtime",
+      "title": "City Fire EMT training and overtime",
+      "period": "2026-10-13",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$105,691.10 project total · $5,032.91 local match",
+      "summary": "The meeting account identifies the project total and local match. Match the consent item to the FEMA award notice, then check training rosters in aggregate, allowable overtime and reimbursement.",
+      "sources": [
+        {
+          "label": "Meeting record and grant exhibit",
+          "url": "https://tennesseerecord.org/mcminnville/meetings/2026-10-13-board-of-mayor-and-aldermen-video-2026-10-13-7f9c15f7-ea66-4348-8f87-8d82bd80eb30",
+          "sha256": "50cc2fd0c3be493196a71e480d31bee93ec14ae9b4f01080142c13f7d1263010"
+        },
+        {
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320#page=1",
+          "label": "City minutes · consent vote, PDF p. 1 (items not individually identified)"
+        }
+      ],
+      "proof": {},
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "morrison-street-brownfield-assessments",
+      "title": "Morrison Street brownfield assessments",
+      "period": "2026",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "Amount not tied to signed award",
+      "summary": "A regional report lists a $100,000 city assessment award. The city packet describes EnSafe Phase I and II work at two Shale-Moore properties. The executed contract and award ID are needed to tie that amount to Morrison Street.",
+      "sources": [
+        {
+          "label": "UCDD, PDF p. 6",
+          "url": "https://uchra.org/wp-content/uploads/2026/02/12-11-2025-UCDD-UCHRA-Executive-Board-Meeting.pdf#page=6"
+        },
+        {
+          "label": "City packet",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260728.pdf?t=202607231631300#page=199",
+          "access": "File exceeded the retrieval limit"
+        }
+      ],
+      "proof": {},
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "city-rescue-equipment",
+      "title": "City rescue equipment",
+      "period": "2026",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$27,927.50 application figure",
+      "summary": "City minutes describe a $27,927.50 application and report an award of mostly rope and some swift-water equipment. Confirm the final award value, invoice, inventory and reimbursement.",
+      "sources": [
+        {
+          "label": "City minutes, PDF p. 3",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet.pdf?t=202601131719490#page=3",
+          "sha256": "4b8d84439bf56e70dd36e6558c618125200ee285ac78676948836583591fb773"
+        },
+        {
+          "label": "Grantor list",
+          "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/rs-awardees.html",
+          "access": "Source unavailable in the direct check"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "City minutes identify awarded equipment. The final approved dollar amount needs the award letter."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "tennessee-america-250-round-1",
+      "title": "Tennessee America 250, round 1",
+      "period": "2025–26",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$20,000",
+      "summary": "City named in official award list. Tourism amendment later zeroed corresponding projected FY26 revenue; that alone does not prove the award was canceled. Get signed scope and disbursement.",
+      "sources": [
+        {
+          "label": "Award list",
+          "url": "https://assets.speakcdn.com/assets/3042/america_250_grants.pdf",
+          "sha256": "5cbd33c82df927950d5919fe268f74f2952c3e981e14a3ee03c71eba30e0ecc5"
+        },
+        {
+          "label": "Budget amendment",
+          "url": "https://cms2.revize.com/revize/mcminnville/05%2026%202026%20BoMA%20Packet.pdf?t=202605221619070#page=6",
+          "sha256": "18cdda576838afd3ffd5a7a370fc4dda23640296d1746729337555bf98337b45"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "tennessee-america-250-round-2",
+      "title": "Tennessee America 250, round 2",
+      "period": "2026",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$25,000",
+      "summary": "Independent award round; confirm scope before attributing to nursery heritage or a specific project.",
+      "sources": [
+        {
+          "label": "Award list, p. 7",
+          "url": "https://assets.speakcdn.com/assets/3042/tn_250_grant_awards_round_2_final.pdf#page=7",
+          "sha256": "b6d491ab42e97a9d3c1b3f490902166c60652c42bea5e6f9701825e51ebb868e"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "riverfront-park-adaptive-kayak-launch",
+      "title": "Riverfront Park adaptive kayak launch",
+      "period": "2026",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "About $61,000 reported; $5,000 match",
+      "summary": "Tennessee Tourism Enhancement. City minutes describe the award and local match; reported installed by November 26. Get official award ceiling, vendor invoice, reimbursement and final acceptance. Separate from Bigbee and the older Pepper Branch grant.",
+      "sources": [
+        {
+          "label": "City minutes, PDF p. 2",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet.pdf?t=202601131719490#page=2",
+          "sha256": "4b8d84439bf56e70dd36e6558c618125200ee285ac78676948836583591fb773"
+        },
+        {
+          "label": "Delivery report",
+          "url": "https://theucnow.com/2026/11/26/mcminnville-seeks-additional-accessible-river-amenities/",
+          "sha256": "8234c0498a2457d5fa6ff7938ba625b826655b537f832f5311bf99595d23d848"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "mcminnville-police-traffic-enforcement",
+      "title": "McMinnville Police traffic enforcement",
+      "period": "FFY2026",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$45,000",
+      "summary": "Tennessee Highway Safety Office award listing. Verify reimbursement claims; do not add a same-award fiscal-year budget or expense line as a second grant.",
+      "sources": [
+        {
+          "label": "Award table, PDF p. 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf#page=10",
+          "sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "city-drinking-water-plant-two-loan-tranches",
+      "title": "City drinking-water plant, two loan tranches",
+      "period": "2024–25",
+      "recipient": "City of McMinnville",
+      "group": "Utilities",
+      "kind": "Loan package",
+      "amount": "$11,000,000 financing",
+      "summary": "DWB22 2024-270: $5.7m, $2.85m repayable and $2.85m principal forgiveness. DW21 2024-270-01: $5.3m, $3.18m repayable and $2.12m forgiveness. Combined $6.03m repayable and $4.97m forgiveness. Tranche 2 explicitly includes tranche 1 in its $11m project total. Get project ledger and distinguish separate ARP money.",
+      "sources": [
+        {
+          "label": "2024 state minutes",
+          "url": "https://comptroller.tn.gov/content/dam/cot/tlda/documents/minutes/2024/TLDA072224.pdf#page=2",
+          "sha256": "2d34875d012a6fa540978f9ea277e6c57f2dcf7965e0e75e4c150e2cb92cb11b"
+        },
+        {
+          "label": "2025 state packet",
+          "url": "https://www.comptroller.tn.gov/content/dam/cot/tlda/documents/meeting-packets/2025/TLDABoardPacket2025.02.13.pdf#page=19",
+          "sha256": "13029bf4f7fbd2a729cf2bc3b996668da90e6b2db70cc1deef81a21deacb7912"
+        }
+      ],
+      "proof": {
+        "approved": {
+          "source": 1,
+          "note": "State financing record. Repayable principal and forgivable principal are separate parts of the package."
+        }
+      },
+      "office": "City of McMinnville utility finance office",
+      "task_id": "grant-utilities"
+    },
+    {
+      "id": "city-broadband-ready-adoption",
+      "title": "City Broadband Ready adoption",
+      "period": "2024-10",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$21,782.25",
+      "summary": "State awarded figure; city application proposed $21,800 and names Milner Center/Dottie West Park Wi-Fi and tablets for Housing Authority children and Magness Library. Do not duplicate with county broadband awards.",
+      "sources": [
+        {
+          "label": "TNECD announcement",
+          "url": "https://www.tn.gov/ecd/rural-development/broadband-office/broadband-announcements0/2024/10/30/tnecd-announces-approval-of-proposal-to-invest--101-6-million-in-broadband-expansion.html"
+        },
+        {
+          "label": "City scope",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/broadband-ready-grant",
+          "sha256": "d279a4f823d0b425f037f947b3a4f403068ae8d0b0bcf7c2850c936462e6ecd0"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "rocket-park-improvements",
+      "title": "Rocket Park improvements",
+      "period": "2024-08-15",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$115,000",
+      "summary": "TDEC Local Parks and Recreation Fund. Separate from $100k 2026 Bigbee award; compare overlapping park work and invoices. The city’s later budget uses a $105k projected receipt, not a revised award without documentation.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://www.tn.gov/environment/news/2024/8/15/21-million-parks-recreation-grants.html",
+          "sha256": "5d6ed50b7e57d4aebbd5ee18bc13c5d7e0f401fbfcfa666e4f58914f0e0eafe2"
+        },
+        {
+          "label": "City budget packet, PDF p. 88",
+          "url": "https://cms2.revize.com/revize/mcminnville/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051534130#page=88",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "used-oil-program",
+      "title": "Used oil program",
+      "period": "2024-08",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$54,500",
+      "summary": "City reports TDEC reimbursement award with no match. Get purchases, reimbursement and operating record.",
+      "sources": [
+        {
+          "label": "City award page",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/used-oil-grant",
+          "sha256": "bc11c63e7c2af5f8ac6272ae7659673443b22c48f47e3637008e37bcc6f71a83"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "tennessee-urban-farm-and-forest",
+      "title": "Tennessee Urban Farm and Forest",
+      "period": "2024-04",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$21,500 project; $10,750 implied reimbursement",
+      "summary": "The city lists an April 5, 2024 award and a May 20 signed contract. Check the contract ceiling, planting records and actual reimbursement.",
+      "sources": [
+        {
+          "label": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/tennessee-urban-farm-and-forest-grant"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "earlier-city-sewer-enhancement-lindlocust-area",
+      "title": "Earlier city sewer enhancement / Lind–Locust area",
+      "period": "2023-12",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$630,000 state announcement; city portal lists up to $700,000 reimbursement",
+      "summary": "Do not count these as two grants without contract IDs. The state lists sewer system enhancements; city portal describes Lind, Walnut, High and Locust and has inconsistent project-total/match labels. Obtain signed award and amendments. Separate from December 2026 $1m.",
+      "sources": [
+        {
+          "label": "State award list",
+          "url": "https://www.tn.gov/ecd/news/2023/12/20/-governor-lee--commissioner-mcwhorter-announce-78-communities-to-receive-community-development-block-grants.html",
+          "sha256": "7ba8e20a86b3d41b33fd31c8898156be9a2434c3f735f881dff3dfff65a1247a"
+        },
+        {
+          "label": "City award description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-development-block-grant-2023",
+          "sha256": "e2f73ec5949c014d49c042cada2bd9ca482464e8e68b099eeb23ac46f019bb80"
+        },
+        {
+          "label": "City project budget",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/lind-st-locust-st-sewer-line-improvements",
+          "sha256": "5ad40f973c96b375f40ebf1b6c4df3f22bf4b033c9e7d32d66d0c1b0a31b33cc"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "bobby-ray-wetland-park",
+      "title": "Bobby Ray Wetland Park",
+      "period": "2023-12-12",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$503,500; $26,500 match",
+      "summary": "TDEC ARP resource protection grant. City describes park/wetland near Calvin Street and Bobby Ray Elementary. $530,000 is total planned cost, not the grant. Check final contract, any changes, payment and acceptance.",
+      "sources": [
+        {
+          "label": "State award",
+          "url": "https://www.tn.gov/environment/news/2023/12/12/191-2-million-water-infrastructure-investments.html",
+          "sha256": "b116e9b62b06112fa98a3d07d9688ab0499ea36e6299735d3002cdcef257978c"
+        },
+        {
+          "label": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/bobby-ray-wetland-park-project",
+          "sha256": "0abba38ac04e3815817a18b771d36e8916bae51af07b21741f5323ad9364d000"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "potter-lane-wetland-rehabilitation",
+      "title": "Potter Lane wetland rehabilitation",
+      "period": "2023-12-12",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$503,500; $26,500 match",
+      "summary": "Distinct ARP resource protection award with the same amount and date. Match contract ID to the site, check any conservation easement, project delivery and closeout.",
+      "sources": [
+        {
+          "label": "State awards",
+          "url": "https://www.tn.gov/environment/news/2023/12/12/191-2-million-water-infrastructure-investments.html",
+          "sha256": "b116e9b62b06112fa98a3d07d9688ab0499ea36e6299735d3002cdcef257978c"
+        },
+        {
+          "label": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2024-arp-stormwater-infrastructure-grant-potter-ln"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "downtown-facades-and-public-space",
+      "title": "Downtown façades and public space",
+      "period": "2023-11-09",
+      "recipient": "City / Main Street McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$300,000",
+      "summary": "TNECD Downtown Improvement Grant, publicly identified by Main Street McMinnville. Recipient reports some façade work; individual reimbursements, match and complete grant closeout not verified.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://tnecd.com/news/governor-lee-commissioner-mcwhorter-announce-downtown-improvement-grant-recipients-2/",
+          "sha256": "3c145d63be801630ff2a21a2d639ee72c242eb07159c67fdac6d4b5f1d4e12a9"
+        },
+        {
+          "label": "Local grant program",
+          "url": "https://www.mainstreetmcminnville.org/downtown-improvement-grant/",
+          "sha256": "a05d3e4a561b9e850f9b29360725fc95ecc62754dc0b1127b2de4448a4f2092b"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "State award announcement and Main Street McMinnville’s local program describe the downtown improvements."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-downtown"
+    },
+    {
+      "id": "city-drinking-water-infrastructure-arp",
+      "title": "City drinking-water infrastructure ARP",
+      "period": "2023-01-06",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$2,515,822",
+      "summary": "State’s announced TDEC grant amount. City project page shows $2,515,812.31. Treat as one grant pending agreement/amendment confirmation, not as another loan tranche.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://www.tn.gov/environment/news/2023/1/6/-125-9-million-in-water-infrastructure.html",
+          "sha256": "e523461e104c287a3d43a525255cd00bde9e1db079293e1067b141a11c86f56d"
+        },
+        {
+          "label": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/water-treatment-plant-upgrades",
+          "sha256": "2c650113328e0626013ed4d6deb1e7f447ac43adf98abd5d9848ca11944f2035"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "city-direct-federal-recovery-allocation",
+      "title": "City direct federal recovery allocation",
+      "period": "2021-era",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$4,085,448",
+      "summary": "The FY2022 audit identifies a $4,085,448 allocation. It says half had arrived by June 30, 2022. Obtain the remaining payment history and match the final reporting to the city ledger.",
+      "sources": [
+        {
+          "label": "FY2022 city audit · Note Z, PDF p. 57",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2022/city/1771-2022-c-mcminnville-rpt-cpa437-5-02-23-rev1.pdf#page=57",
+          "sha256": "a7722e337655d1e18ea01ad77a5376da4fc4867f8fd42b9869cffd50776e562f"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        },
+        "receipt": {
+          "source": 0,
+          "note": "The FY2022 audit says half of the allocation had been received by June 30, 2022."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "multimodal-access-sr-56-to-locust",
+      "title": "Multimodal Access, SR 56 to Locust",
+      "period": "2020",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$570,616 award; $600,648.42 total per city",
+      "summary": "Get status and invoices; distinct from older canceled 2015 sidewalk project.",
+      "sources": [
+        {
+          "label": "TDOT list, p. 6",
+          "url": "https://www.tn.gov/content/dam/tn/tdot/local-programs/MMAG2024_AwardSummary.pdf#page=6",
+          "sha256": "bc30bbb5e688d73041cac242b6993ee98353575d7a8636de998b321c75a8ba72"
+        },
+        {
+          "label": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/multimodal-access-grant-2020"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "traffic-signalization-2020",
+      "title": "Traffic signalization",
+      "period": "2020",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$898,072.20 total including $179,614.60 match",
+      "summary": "City project listing; verify original contract and reimbursement, and match the named intersections to actual delivery.",
+      "sources": [
+        {
+          "label": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2020-traffic-signalization-grant"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "traffic-signalization-2017",
+      "title": "Traffic signalization",
+      "period": "2017",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$411,000 reported by city",
+      "summary": "Confirm funding vs total cost and closeout. Not the 2017 TAP pedestrian-crosswalk project.",
+      "sources": [
+        {
+          "label": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2017-traffic-signalization-grant"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "older-sewer-system-award",
+      "title": "Older sewer-system award",
+      "period": "2020-era",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$630,000 award; $236,567 FY22 expense",
+      "summary": "The FY2022 audit records the award, $236,567 spent and $130,206 receivable. Match the grant ID to the final reimbursement and inspection. The 2023 announcement carries the same dollar amount.",
+      "sources": [
+        {
+          "label": "FY22 audit, p. 57",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2022/city/1771-2022-c-mcminnville-rpt-cpa437-5-02-23-rev1.pdf#page=57",
+          "sha256": "a7722e337655d1e18ea01ad77a5376da4fc4867f8fd42b9869cffd50776e562f"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "multimodal-access-mazy-to-security-circle",
+      "title": "Multimodal Access, Mazy to Security Circle",
+      "period": "2015",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$948,080.05 original TDOT award",
+      "summary": "City voted in April 2026 to cancel, after reporting $351,112.94 spent and about $140,000 reimbursement anticipated, not confirmed received. The city portal’s later combined MMAG/Motlow SIA figure is not additive. Check final reimbursement and disposition.",
+      "sources": [
+        {
+          "label": "TDOT award list, p. 9",
+          "url": "https://www.tn.gov/content/dam/tn/tdot/local-programs/MMAG2024_AwardSummary.pdf#page=9",
+          "sha256": "bc30bbb5e688d73041cac242b6993ee98353575d7a8636de998b321c75a8ba72"
+        },
+        {
+          "label": "City minutes · April 14, cancellations",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2004%2014%202026.docx?t=202604291428110",
+          "sha256": "ddb9f049f08132fa0470dc87784ec7bed8e98c9a403d2c7286ba6e11d05ef12d"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        },
+        "cancelled": {
+          "source": 1,
+          "note": "Commissioned work stopped following the April 14 city vote to cancel. Final disposition remains open."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "tap-pedestrian-crossing-project",
+      "title": "TAP pedestrian-crossing project",
+      "period": "2017",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$464,975 total incl. $146,495 match per city portal",
+      "summary": "City voted April 2026 to cancel. Reported $71,037.15 spent; need final accounting and grantor disposition.",
+      "sources": [
+        {
+          "label": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/transportation-alternatives-program-grant"
+        },
+        {
+          "label": "City minutes · April 14, cancellations",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2004%2014%202026.docx?t=202604291428110",
+          "sha256": "ddb9f049f08132fa0470dc87784ec7bed8e98c9a403d2c7286ba6e11d05ef12d"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        },
+        "cancelled": {
+          "source": 1,
+          "note": "Commissioned work stopped following the April 14 city vote to cancel. Final disposition remains open."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "pepper-branch-tourism-river-access",
+      "title": "Pepper Branch tourism/river access",
+      "period": "FY2019",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$75,000 grant; $9,130 local",
+      "summary": "The September 2022 recipient report describes completion and submission for final reimbursement. The linked state file was unavailable in our direct check. Recover the closeout report and verify the final payment.",
+      "sources": [
+        {
+          "label": "Closeout, p. 51",
+          "url": "https://www.tn.gov/content/dam/tn/tourism/documents/enhancement-grant/TEG_Round4_CloseoutReports.pdf#page=51",
+          "access": "Source unavailable in the direct check"
+        }
+      ],
+      "proof": {},
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "warren-county-health-department-at-three-star-mall",
+      "title": "Warren County Health Department at Three Star Mall",
+      "period": "2023",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$9.1m grant contract",
+      "summary": "County resolution cites the Department of Health grant. FY25 audit lists $951,691 in the State Health Department Capital Projects Fund, one year's spending only. Reported open July 2026; signed grant, final costs and grantor closeout still needed.",
+      "sources": [
+        {
+          "label": "County resolution, p. 84",
+          "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/b07814a7-902e-11ed-96ab-0050569183fa-bbc5af7e-aea9-4982-b011-491b2ef2e8e1-1678815736.pdf#page=84",
+          "sha256": "7d687bd49d18e1560e874376ef835f2ef0293269f89fa54df8e6c58e092794b2"
+        },
+        {
+          "label": "Audit, p. 173",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=173",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911"
+        },
+        {
+          "label": "Opening",
+          "url": "https://thewarrencountyway.com/news/ribbon-cutting-ceremony",
+          "sha256": "33fba66fa6b17068c4af7a9aa0f42458c0c63240c9b2668b8c9af45e392c7546"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "mountain-view-industrial-park-north",
+      "title": "Mountain View Industrial Park North",
+      "period": "2026-06-30",
+      "recipient": "Joint IDB",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$975,000",
+      "summary": "TNECD Site Development award for sewer infrastructure at the Morrison site. City packet said contracting underway. Get contract, match, installed sewer capacity, payments and acceptance.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://tnecd.com/news/tnecd-announces-new-round-of-site-development-grants/",
+          "sha256": "36b6b7a4e1066d0438ffae9d30b392ce26748b2fe31f66c262e23afa7b992d00"
+        },
+        {
+          "label": "City packet, p. 9",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260714.pdf?t=202607101736480#page=9",
+          "sha256": "37282794bba6d6a8399b935c0c8ad696b9648a460cb294dec3d837c84a444a0d"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Joint IDB finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "brownfield-redevelopment",
+      "title": "Brownfield redevelopment",
+      "period": "2026",
+      "recipient": "Joint IDB",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$367,500 approved",
+      "summary": "July report says MOU drafted and property-owner discussions. UCDD previously listed IDB planning $25,000 and assessment $100,000, and regional UCDD $280,000; don't add those figures to the later IDB amount or assign the regional amount to McMinnville absent contract IDs/sites.",
+      "sources": [
+        {
+          "label": "IDB report",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260714.pdf?t=202607101736480#page=9",
+          "sha256": "37282794bba6d6a8399b935c0c8ad696b9648a460cb294dec3d837c84a444a0d"
+        },
+        {
+          "label": "UCDD, p. 6",
+          "url": "https://uchra.org/wp-content/uploads/2026/02/12-11-2025-UCDD-UCHRA-Executive-Board-Meeting.pdf#page=6"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Joint IDB finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "water-treatment-plant",
+      "title": "Water treatment plant",
+      "period": "2026-10-19",
+      "recipient": "Warren County Utility District",
+      "group": "Utilities",
+      "kind": "Loan package",
+      "amount": "$18m financing",
+      "summary": "State approved $12.6m repayable and $5.4m principal forgiveness. Not a City Hall award. Track award, draws, commissioning and rate impacts.",
+      "sources": [
+        {
+          "label": "State project sheet",
+          "url": "https://www.comptroller.tn.gov/content/dam/cot/tlda/documents/meeting-packets/2026/TLDABoardPacket2026.10.19.pdf#page=17",
+          "sha256": "27f4fc8c56ab0771dd983d411357956feb337499bad6a62c8412b3073611eff3"
+        },
+        {
+          "label": "Recorded state vote",
+          "url": "https://comptroller.tn.gov/content/dam/cot/tlda/documents/meeting-packets/2026/TLDABoardPacket2026.11.23.pdf#page=4",
+          "sha256": "223a173fc7e02fd3a0562a0791c7420d331163b8418856d82943804c8f628dc1"
+        }
+      ],
+      "proof": {
+        "approved": {
+          "source": 1,
+          "note": "State financing record. Repayable principal and forgivable principal are separate parts of the package."
+        }
+      },
+      "office": "Warren County Utility District utility finance office",
+      "task_id": "grant-utilities"
+    },
+    {
+      "id": "spencer-water-system-replacement",
+      "title": "Spencer water system replacement",
+      "period": "2023-12",
+      "recipient": "Warren County Utility District",
+      "group": "Utilities",
+      "kind": "Grant",
+      "amount": "$9.5m",
+      "summary": "TDEC ARP regionalization grant; work primarily in Spencer, not a McMinnville capital project. Relevant to district finances, not city grant total.",
+      "sources": [
+        {
+          "label": "TDEC award",
+          "url": "https://www.tn.gov/environment/news/2023/12/12/191-2-million-water-infrastructure-investments.html",
+          "sha256": "b116e9b62b06112fa98a3d07d9688ab0499ea36e6299735d3002cdcef257978c"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County Utility District utility finance office",
+      "task_id": "grant-utilities"
+    },
+    {
+      "id": "emergency-communications",
+      "title": "Emergency communications",
+      "period": "2025-11",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$419,196",
+      "summary": "CDBG grant. An August 2026 equipment bid notice shows procurement activity, not closeout.",
+      "sources": [
+        {
+          "label": "Award",
+          "url": "https://tnecd.com/news/governor-lee-and-deputy-governor-and-commissioner-mcwhorter-announce-44-communities-to-receive-community-development-block-grants/",
+          "sha256": "ed013229f4e2221d8204447413bccd4619d6d2efe25ba48619e17d4529f6b11b"
+        },
+        {
+          "label": "Bid log",
+          "url": "https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/go-bid/current-procurement-opportunities/grants.html",
+          "sha256": "e1b72aeb6b3de8b6314893e82614dcb2ed17754e382701f304366c46cc412ea2"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "threestar-community-hub",
+      "title": "ThreeStar community hub",
+      "period": "2025-10",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$250,000",
+      "summary": "UCDD identifies proposed conversion of a vacant Three Star Mall storefront. Confirm signed scope, lease, expenditures and whether operating.",
+      "sources": [
+        {
+          "label": "State award",
+          "url": "https://www.tn.gov/ecd/news/2025/10/2/governor-lee--commissioner-mcwhorter-award-threestar-grants-to-34-tennessee-recipients.html",
+          "sha256": "2527c5cbe0069acb91790b45dcb9744756e9379e4ddde593f2d30e31615ef469"
+        },
+        {
+          "label": "UCDD project",
+          "url": "https://ucdd.org/ucdd-announces-record-year-in-three-star-grant-award-submissions/",
+          "sha256": "490d9a7fbbf4350c9890b8c0e5d743454387fdea6b46f8f6da296a4f947732e6"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "connected-community-facilities",
+      "title": "Connected Community Facilities",
+      "period": "2024",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$675,000",
+      "summary": "County budgets this to the Three Star Mall community room: $675,000 plus $75,000 local match. Confirm scope, match expenditure and draws separately from ThreeStar and broadband adoption.",
+      "sources": [
+        {
+          "label": "County amendment",
+          "url": "https://api.agendas.revize.com/api/meetings/files/5a5a509e-5f67-4aae-b4fd-31b249810f46#page=1",
+          "sha256": "9a13b2d4f7c11bda6a31cc33260a4db8d9131a1bbb270c0b5e3811f5a8145a7e"
+        },
+        {
+          "label": "State award",
+          "url": "https://www.tn.gov/ecd/rural-development/broadband-office/broadband-announcements0/2024/4/30/governor-lee--commissioner-mcwhorter-announce--163-million-in-funding-to-further-expand-broadband.html",
+          "sha256": "5e28ca1ab34854f53a86e4b245588f648ad103bb2d2ac76b10a845fcb2414b62"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "broadband-ready-communities",
+      "title": "Broadband Ready Communities",
+      "period": "2024",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$96,208",
+      "summary": "County budgets $96,207.40, no match, at the same Three Star Mall community room; state rounded to $96,208. . Separate TNECD award; not the city's later $21,782.25 award.",
+      "sources": [
+        {
+          "label": "County amendment",
+          "url": "https://api.agendas.revize.com/api/meetings/files/5a5a509e-5f67-4aae-b4fd-31b249810f46#page=1",
+          "sha256": "9a13b2d4f7c11bda6a31cc33260a4db8d9131a1bbb270c0b5e3811f5a8145a7e"
+        },
+        {
+          "label": "State award",
+          "url": "https://www.tn.gov/ecd/rural-development/broadband-office/broadband-announcements0/2024/4/30/governor-lee--commissioner-mcwhorter-announce--163-million-in-funding-to-further-expand-broadband.html",
+          "sha256": "5e28ca1ab34854f53a86e4b245588f648ad103bb2d2ac76b10a845fcb2414b62"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "workforce-impact-and-flexible-innovation",
+      "title": "Workforce Impact and Flexible Innovation",
+      "period": "2024",
+      "recipient": "TCAT McMinnville",
+      "group": "Schools and colleges",
+      "kind": "Grant",
+      "amount": "$2,000,000",
+      "summary": "Identify the executed grant, training delivered and placement outcomes.",
+      "sources": [
+        {
+          "label": "GIVE awards",
+          "url": "https://www.tn.gov/thec/news/2024/8/28/give.html",
+          "sha256": "31b4e2113f2acd8f414a3ea704d0ce6957183090c3958ef3cc759838a93e05c2"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "TCAT McMinnville business office",
+      "task_id": "grant-schools"
+    },
+    {
+      "id": "rural-health-care-workforce-grant",
+      "title": "Rural Health Care workforce grant",
+      "period": "2025-05",
+      "recipient": "TCAT McMinnville",
+      "group": "Schools and colleges",
+      "kind": "Grant",
+      "amount": "$2,000,000",
+      "summary": "Identify the executed grant, training delivered and placement outcomes.",
+      "sources": [
+        {
+          "label": "Rural health awards",
+          "url": "https://www.tn.gov/thec/news/2025/5/21/rural-health-care-grant-recipients.html",
+          "sha256": "0ff93c6b05cf98ebea442e2af86b05506eae9145819693eecdb52efb210ba587"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "TCAT McMinnville business office",
+      "task_id": "grant-schools"
+    },
+    {
+      "id": "historic-roof-restoration",
+      "title": "Historic roof restoration",
+      "period": "2026-08",
+      "recipient": "First Presbyterian Church–McMinnville",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "$40,292",
+      "summary": "Federal Historic Preservation Fund through Tennessee Historical Commission. Non-city grantee, local site. Ask for completion and allowable reimbursement evidence.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://www.tn.gov/historicalcommission/news/2026/8/11/hpf.html",
+          "sha256": "8584184802c1346bbc19827cb051e1c4d747f920e87ff5bdde78e401d9f3ec32"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "First Presbyterian Church–McMinnville and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "downtown-historic-mural",
+      "title": "Downtown historic mural",
+      "period": "2025",
+      "recipient": "Main Street McMinnville",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "amount not disclosed",
+      "summary": "The recipient reports installing the mural on East Morford. Obtain the acceptance record, individual award amount and final reimbursement.",
+      "sources": [
+        {
+          "label": "Main Street McMinnville · June 5, 2025 mural report",
+          "url": "https://www.locable.com/connections/26604-main-street-mcminnville/posts/2025/6/5/19488/a-new-mural-in-downtown-mcminnville-celebrates-our-past-and-paints-a-bright-future/",
+          "sha256": "6f10265c88d9f76a19472ffbf4420c07876e44b067522b7fff213435e8b5bf47"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        },
+        "delivery": {
+          "source": 0,
+          "note": "Main Street McMinnville’s dated project report documents and pictures the finished mural on East Morford. This verifies the artwork described here."
+        }
+      },
+      "office": "Main Street McMinnville and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "diabetes-care-expansion",
+      "title": "Diabetes care expansion",
+      "period": "2026-03",
+      "recipient": "Family Care Wellness, McMinnville",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "$303,465",
+      "summary": "UT Health Sciences rural implementation grant. $1.75m was the statewide round, not the McMinnville grant.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://news.uthsc.edu/tennessee-rural-health-care-center-of-excellence-announces-1-75-million-in-grant-awards/",
+          "sha256": "3bb0b4dcbb6dbb928ea962405800beafe9865f440bfbe4bac3a4a3f6d1c29743"
+        },
+        {
+          "label": "Individual award amount",
+          "url": "https://magazine.uthsc.edu/2026/connecting-resources-to-communities/",
+          "sha256": "b14b61a095b1bd600746674ee13d77c4ec704033c08553e99c83c405cd2bd650"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Family Care Wellness, McMinnville and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "medically-tailored-meals",
+      "title": "Medically tailored meals",
+      "period": "2026-08",
+      "recipient": "Warren County Home Delivery Meals",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "individual amount not stated",
+      "summary": "Ascension Community Catalyst private award. $250k was the regional round, not this recipient's share.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://about.ascension.org/news/2026/08/ascension-saint-thomas-awards-250000-in-community-catalyst-grants-to-support-upper-cumberland-organizations",
+          "sha256": "8b54e4a6f4d94923a7d1d2e5d7a36827a699705d22bff7ae40189b2b88da53d3"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County Home Delivery Meals and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "senior-center-award-2024",
+      "title": "Senior center award · 2024",
+      "period": "2024",
+      "recipient": "McMinnville–Warren County Senior Center",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "Amount to confirm",
+      "summary": "Match the award round to the signed agreement, funded services and receipts.",
+      "sources": [
+        {
+          "label": "2024",
+          "url": "https://www.tn.gov/disability-and-aging/news/2024/9/12/dda-awards--3-million-in-grant-funding-to-72-senior-centers.html",
+          "sha256": "31d6e2447350a5704d5196f2d74fd9230083a6542ac728be06b7a841e0b14207"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville–Warren County Senior Center and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "senior-center-award-2026",
+      "title": "Senior center award · 2026",
+      "period": "2026",
+      "recipient": "McMinnville–Warren County Senior Center",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "Amount to confirm",
+      "summary": "Match the award round to the signed agreement, funded services and receipts.",
+      "sources": [
+        {
+          "label": "2026",
+          "url": "https://www.tn.gov/disability-and-aging/news/2026/9/23/-5-million-dollars-awarded-to-senior-centers-across-tennessee.html",
+          "sha256": "ccae71875f0c340f74353bafe28d340c29b9b2a1cced1bd79fb642a889311da8"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville–Warren County Senior Center and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "cardwell-mountain-archaeological-park",
+      "title": "Cardwell Mountain archaeological park",
+      "period": "FY24/25",
+      "recipient": "State capital appropriation",
+      "group": "Other local recipients",
+      "kind": "Capital appropriation",
+      "amount": "$22m",
+      "summary": "Project 126/020-01-2024: visitor and maintenance facilities, utilities and amenities. State park dedication in May 2026 does not establish completion or spending of capital project.",
+      "sources": [
+        {
+          "label": "State Building Commission, p. 57",
+          "url": "https://www.tn.gov/content/dam/tn/statearchitect/agenda-minutes/JulySBC24.pdf#page=57",
+          "sha256": "b059bb88003fbebbd107da077a70da6297db26d1aa4f52d6fbd85bb6d0d3378a"
+        },
+        {
+          "label": "Park",
+          "url": "https://www.tn.gov/environment/program-areas/archaeology/arch-parks/cardwell-mountain.html",
+          "sha256": "869fb0d6196074641c13a41c0d4b7ab087418500acc40f2d97ca4a7a057f9ec5"
+        }
+      ],
+      "proof": {},
+      "office": "State capital appropriation and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "warren-county-memorial-airport-rnc",
+      "title": "Warren County Memorial Airport (RNC)",
+      "period": "FY25/FY26",
+      "recipient": "Warren County Memorial Airport (RNC)",
+      "group": "County and authorities",
+      "kind": "Allocation",
+      "amount": "see source amounts",
+      "summary": "FY25 FAA formula allocation $282,000; FY26 FAA nonprimary entitlement $150,000. May 2026 state report lists $253,500 federal and $44,550 state funding. Don't sum them without grant IDs. County identifies TDOT-funded Runway 05 study, not necessarily construction.",
+      "sources": [
+        {
+          "label": "FAA FY25",
+          "url": "https://www.faa.gov/iija/aig/allocations/FY25_AIG_Allocations_2-14-2025.pdf#page=81",
+          "access": "Source unavailable in the direct check"
+        },
+        {
+          "label": "FAA FY26",
+          "url": "https://www.faa.gov/airports/aip/grantapportion_data/arp-FY-2026-AIP-NonPrimary-Entitlements.pdf#page=62",
+          "access": "Source unavailable in the direct check"
+        },
+        {
+          "label": "State report",
+          "url": "https://capitol.tn.gov/Archives/Joint/committees/gov-opps/com/TN%20Aeronautics%20Commission_QA_2026.pdf#page=6",
+          "sha256": "a93e7996f5d72035887f746a5b7d58add522920889762590356575c5eed8f3df"
+        },
+        {
+          "label": "County project status",
+          "url": "https://cms3.revize.com/revize/warrencounty/June%2023%2C%202025%20-%20Agenda.pdf#page=12",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County Memorial Airport (RNC) finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "911-district-formula-operating-allocation",
+      "title": "911 district formula operating allocation",
+      "period": "FY25",
+      "recipient": "Warren County Emergency Communications District",
+      "group": "County and authorities",
+      "kind": "Formula funding",
+      "amount": "$1,087,158",
+      "summary": "State base funding, not the emergency communications CDBG project.",
+      "sources": [
+        {
+          "label": "State base funding",
+          "url": "https://www.tn.gov/commerce/e911/district-resources/ecd-management-information/base-funding.html",
+          "sha256": "d6343c1f5ac2a69960b1017cb8883b1de6d3102ecfbdaaebc34c922a80a297ee"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County Emergency Communications District finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "county-and-school-grant-expenditures",
+      "title": "County and school grant expenditures",
+      "period": "FY25",
+      "recipient": "Warren County and schools",
+      "group": "County and authorities",
+      "kind": "Annual spending",
+      "amount": "$14,446,293 federal · $5,294,114 state expenditures",
+      "summary": "Audited spending, not award ceilings or a city share. Federal amount includes $335,342 noncash school commodities. State schedule includes $221,478 passed through to WCUD; count once. Individual awards and outcomes must be joined to the annual expenditure lines.",
+      "sources": [
+        {
+          "label": "FY25 audit, pp. 196–198",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=196",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County and schools finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "local-public-appropriations",
+      "title": "Local public appropriations",
+      "period": "FY26",
+      "recipient": "Warren County appropriations to local organizations",
+      "group": "County and authorities",
+      "kind": "Local appropriations",
+      "amount": "separate local taxpayer funding",
+      "summary": "Budget schedule lists $120,000 Magness Memorial Library, $6,000 Main Street, $7,000 Chamber tourism and $28,500 Rescue Squad. Budget authority, not payment.",
+      "sources": [
+        {
+          "label": "County packet, p. 82",
+          "url": "https://cms3.revize.com/revize/warrencounty/June%2023%2C%202025%20-%20Agenda.pdf#page=82",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County appropriations to local organizations finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "statewide-program-spending-in-warren",
+      "title": "Statewide-program spending in Warren",
+      "period": "FY25–26",
+      "recipient": "Multiple local recipients",
+      "group": "County and authorities",
+      "kind": "Annual spending",
+      "amount": "multiple programs",
+      "summary": "County figures include $106,265 arts grants to 5 recipients, $69,863 tourism marketing grants to 2 recipients, $61,900 bridge grants and $197,300 state aid road spending. Amounts not individually attributed to City Hall; join to named recipients.",
+      "sources": [
+        {
+          "label": "Legislative profile, p. 8",
+          "url": "https://capitol.tn.gov/Archives/Joint/staff/budget-analysis/county-reports/counties25-26/Warren.pdf#page=8",
+          "sha256": "e873bc5c4d86b8a619c57d3cd3fa697c0367040cc700ca614ea6ef27f5dce827"
+        }
+      ],
+      "proof": {},
+      "office": "Multiple local recipients finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "linden-site-due-diligence",
+      "title": "Linden Site due diligence",
+      "period": "2024-06",
+      "recipient": "Joint IDB",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$100,000",
+      "summary": "Distinct Site Development Grant. Do not confuse with the Mountain View North Site sewer extension.",
+      "sources": [
+        {
+          "label": "Grantor",
+          "url": "https://www.tn.gov/ecd/news/2024/6/18/governor-lee--commissioner-mcwhorter-announce-15-new-site-development-grant-recipients.html",
+          "sha256": "aaeda9ac9bbd7a6c7a7cda1af3b9919061a0fdc351fa0012416d1962f41c45a6"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Joint IDB finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "opioid-abatement-trust-distribution",
+      "title": "Opioid abatement trust distribution",
+      "period": "2026",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Settlement payment",
+      "amount": "$113,473.66 paid",
+      "summary": "Settlement distribution, not a grant. Project-level disbursement not verified.",
+      "sources": [
+        {
+          "label": "State payment file",
+          "url": "https://www.tn.gov/content/dam/tn/oac/documents/2026_Opioid_Abatement_Trust_Funds_County_Payment.pdf",
+          "sha256": "f1023c95c4e74f688eaadb3f6601e212e009a8b5628e1f381b5a7043b2906525"
+        }
+      ],
+      "proof": {
+        "receipt": {
+          "source": 0,
+          "note": "The 2026 state payment list identifies Warren County and the amount paid."
+        }
+      },
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "stronger-connections",
+      "title": "Stronger Connections",
+      "period": "FY24",
+      "recipient": "Warren County Schools",
+      "group": "Schools and colleges",
+      "kind": "Grant",
+      "amount": "amount not listed",
+      "summary": "State recipient list; September 30, 2026 obligation deadline is not proof of complete spending.",
+      "sources": [
+        {
+          "label": "TDOE source, p. 7",
+          "url": "https://eplan.tn.gov/documentlibrary/ViewDocument.aspx?DocumentKey=2272121&inline=true#page=7",
+          "sha256": "4dfbe8a377a6d5ba80a5b8bc43d179fad6a7c5d221e2234e233e193466090119"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County Schools business office",
+      "task_id": "grant-schools"
+    },
+    {
+      "id": "dui-prosecution",
+      "title": "DUI prosecution",
+      "period": "FFY26",
+      "recipient": "31st Judicial District",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "$274,075.01",
+      "summary": "THSO award for the DA's district, not city police or city-only money.",
+      "sources": [
+        {
+          "label": "THSO award list, p. 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf#page=10",
+          "sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "31st Judicial District and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "rescue-equipment-warren-county",
+      "title": "Rescue equipment · Warren County",
+      "period": "2026",
+      "recipient": "Warren County",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "Amount to confirm",
+      "summary": "The research register identifies this recipient. The linked state list could not be reopened. Obtain the award letter, then match its amount to invoices and the equipment inventory.",
+      "sources": [
+        {
+          "label": "Grantor list",
+          "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/rs-awardees.html",
+          "access": "Source unavailable in the direct check"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "rescue-equipment-warren-county-emergency-rescue-squad-inc",
+      "title": "Rescue equipment · Warren County Emergency & Rescue Squad Inc.",
+      "period": "2026",
+      "recipient": "Warren County Emergency & Rescue Squad Inc.",
+      "group": "Other local recipients",
+      "kind": "Grant",
+      "amount": "Amount to confirm",
+      "summary": "The research register identifies this recipient. The linked state list could not be reopened. Obtain the award letter, then match its amount to invoices and the equipment inventory.",
+      "sources": [
+        {
+          "label": "Grantor list",
+          "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/rs-awardees.html",
+          "access": "Source unavailable in the direct check"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County Emergency & Rescue Squad Inc. and the grant administrator",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "school-uplift-energy-efficiency-grant",
+      "title": "School Uplift energy-efficiency grant",
+      "period": "2026",
+      "recipient": "Warren County Schools, West Elementary School",
+      "group": "Schools and colleges",
+      "kind": "Grant",
+      "amount": "$10,000",
+      "summary": "McMinnville Electric System reports the award to West Elementary through TVA’s School Uplift program. Keep open until the award scope, spending, and acceptance are documented. Ask for West Elementary’s own energy results, not program-wide averages.",
+      "sources": [
+        {
+          "label": "TVA award list",
+          "url": "https://www.tva.com/the-powerhouse/stories/student-energy-smart-efforts-pay-off",
+          "access": "Source unavailable in the direct check"
+        },
+        {
+          "label": "McMinnville Electric System",
+          "url": "https://www.mesystem.net/news-releases/mcminnville-electric-system-partners-with-tva-to-award-10000-grant-to-west-elementary-school-through-school-uplift-program/",
+          "sha256": "fb067598485b733a0d3a2f0721940bd7225975a58c98f913f32ad4f075dd126b"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 1,
+          "note": "McMinnville Electric System identifies West Elementary as a $10,000 School Uplift recipient."
+        }
+      },
+      "office": "Warren County Schools, West Elementary School business office",
+      "task_id": "grant-schools"
+    },
+    {
+      "id": "community-champions-rocket-park-playground",
+      "title": "Community Champions Rocket Park playground",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "Up to $98,947.80 GameTime on $104,129 project",
+      "summary": "July 2024 application. No award verified; equipment funding not the same as the state Rocket Park award.",
+      "sources": [
+        {
+          "label": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-champions-playground-grant-2024",
+          "sha256": "69d962a65339fe994f8f191f5639b68999a41f1c5c9ea87b44c8e3eb47ebfca9"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "bluecross-playground-and-splash-pad",
+      "title": "BlueCross playground and splash pad",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "No figure verified",
+      "summary": "Application plan only in city portal.",
+      "sources": [
+        {
+          "label": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/bluecross-blueshield-grant-2024",
+          "sha256": "be473ffd17d611651baad3721f2b9d018c5e73d26233fa556b37d4c8e562413c"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "nursery-heritage-alley",
+      "title": "Nursery Heritage alley",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "Amount to confirm",
+      "summary": "Find an award notice and signed scope for this proposal.",
+      "sources": [
+        {
+          "label": "Nursery alley",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/honoring-our-roots-the-warren-county-nursery-heritage-project",
+          "sha256": "5ef3b38b50c33b6bd0fd9e2f868d3f034eca8a618c535c31fd32faaa7689ca20"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "park-theater-mural-proposal",
+      "title": "Park Theater mural proposal",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "Amount to confirm",
+      "summary": "Find an award notice and signed scope for this proposal.",
+      "sources": [
+        {
+          "label": "Park Theater",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/park-theater-mural-selfie-wall-project",
+          "sha256": "a6d6b94e0cad0d2f22e1ad4513381351e8a7ce05819c51a47e8ead32de427742"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "levitt-amp-fall-series",
+      "title": "Levitt AMP fall series",
+      "period": "Date to confirm",
+      "recipient": "Local series organizers",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "Terms and final disposition to confirm",
+      "summary": "Selected for the program, but 2026 series reported canceled after cash match could not be secured. Do not count as delivered or as current grant revenue; get written disposition.",
+      "sources": [
+        {
+          "label": "State series",
+          "url": "https://tnecd.com/news/tennessee-entertainment-commission-announces-outdoor-concert-dates-for-levitt-amp-music-series/",
+          "sha256": "80b4c926ad87f9b26f889c1d562bcfc00c203e396dd4f4862f1daa33e631f61e"
+        },
+        {
+          "label": "Local cancellation report",
+          "url": "https://thewarrencountyway.com/news/why-the-fall-concert-series-wont-proceed-in-2026",
+          "sha256": "33805e744285f7b05e44a9daa93db8cb6aedc418360840fde1b0f44d758f3c94"
+        }
+      ],
+      "proof": {},
+      "office": "Local series organizers or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "fy26-tourism-and-marketing-fund",
+      "title": "FY26 Tourism and Marketing fund",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Budget estimate",
+      "amount": "Marketing $28,193 amended; Tourism Enhancement $95,000 moved to $0 for FY26",
+      "summary": "City amendment attributes change to reimbursement timing. Track program, contract and fiscal-year flow, not a separate award until confirmed.",
+      "sources": [
+        {
+          "label": "City amendment memo, pp. 5–6",
+          "url": "https://cms2.revize.com/revize/mcminnville/05%2026%202026%20BoMA%20Packet.pdf?t=202605221619070#page=6",
+          "sha256": "18cdda576838afd3ffd5a7a370fc4dda23640296d1746729337555bf98337b45"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "fema-firefighter-assistance-lead",
+      "title": "FEMA firefighter assistance lead",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "$119,720 reported",
+      "summary": "Match EMW2024FG01811 to the FEMA notice, recipient and scope before linking to any October council action.",
+      "sources": [
+        {
+          "label": "FEMA lead",
+          "url": "https://govtribe.com/award/federal-grant-award/project-grant-emw2024fg01811"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "project-safe-neighborhoods-subaward-lead",
+      "title": "Project Safe Neighborhoods subaward lead",
+      "period": "Date to confirm",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "$47,600 reported",
+      "summary": "Check the subaward under prime 15PBJA23GG02502GUNP against the city agreement and budget.",
+      "sources": [
+        {
+          "label": "PSN lead",
+          "url": "https://govtribe.com/award/federal-grant-award/formula-grant-15pbja23gg02502gunp"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "other-federal-city-identity-leads",
+      "title": "Other federal city identity leads",
+      "period": "Recipient match pending",
+      "recipient": "City of McMinnville",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "USDA Community Facilities and other awards",
+      "summary": "Verify using official award records and local ledgers. Some mirror rows are zero/deobligated; don’t treat historical face amounts as cash.",
+      "sources": [
+        {
+          "label": "Federal search",
+          "url": "https://www.usaspending.gov/search"
+        },
+        {
+          "label": "Search leads",
+          "url": "https://govtribe.com/vendors/city-of-mcminnville-5tc08"
+        }
+      ],
+      "proof": {},
+      "office": "City of McMinnville or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "school-teletherapy",
+      "title": "School teletherapy",
+      "period": "Date to confirm",
+      "recipient": "Warren County Schools",
+      "group": "Applications and leads",
+      "kind": "Application or lead",
+      "amount": "Over $900,000 reported, exact agreement missing",
+      "summary": "April 2026 school board presentation described a three-year rural health grant. Get executed award, transfer schedule and performance proof.",
+      "sources": [
+        {
+          "label": "Meeting source lead",
+          "url": "https://citizenportal.ai/source/7850453/warren-county-school-board-meeting-april-2026"
+        }
+      ],
+      "proof": {},
+      "office": "Warren County Schools or the program administrator",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "safe-communities-outreach",
+      "title": "Safe Communities outreach",
+      "period": "FFY2026",
+      "recipient": "City of McMinnville",
+      "group": "City",
+      "kind": "Grant",
+      "amount": "$3,594",
+      "summary": "The FFY2026 grantor table lists a separate Warren County row. Check the award ID, funded activities and reimbursement claims.",
+      "sources": [
+        {
+          "label": "THSO · FFY2026 awards, Warren County rows, PDF page 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf#page=10",
+          "sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "McMinnville Finance and the project department",
+      "task_id": "grant-city-ledger"
+    },
+    {
+      "id": "sheriffs-traffic-enforcement",
+      "title": "Sheriff’s traffic enforcement",
+      "period": "FFY2026",
+      "recipient": "Warren County Sheriff’s Department",
+      "group": "County and authorities",
+      "kind": "Grant",
+      "amount": "$20,000",
+      "summary": "The FFY2026 grantor table lists a separate Warren County row. Check the award ID, funded activities and reimbursement claims.",
+      "sources": [
+        {
+          "label": "THSO · FFY2026 awards, Warren County rows, PDF page 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf#page=10",
+          "sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa"
+        }
+      ],
+      "proof": {
+        "award": {
+          "source": 0,
+          "note": "Recipient or grantor record identifies this award."
+        }
+      },
+      "office": "Warren County Sheriff’s Department finance office",
+      "task_id": "grant-county-ledger"
+    },
+    {
+      "id": "court-square-to-riverfront-park-walk",
+      "title": "Court Square to Riverfront Park walk",
+      "period": "Date to confirm",
+      "recipient": "Resident proposal for McMinnville",
+      "group": "Applications and leads",
+      "kind": "Resident proposal",
+      "amount": "No award identified",
+      "summary": "A proposed walk from Court Square to Riverfront Park at 120 Riverfront Park Street and the Barren Fork Greenway trailhead, west of downtown. Walk the existing public route and identify a crossing, sidewalk gap or sign that could improve it. Bigbee lies farther east. The river-safety award covers a different project. This proposal excludes rail and industrial redevelopment south of East Colville.",
+      "sources": [
+        {
+          "label": "City greenway concept, PDF p. 56",
+          "url": "https://cms2.revize.com/revize/mcminnville/09.06.2022_McMinnville%20Parks%20%26%20Recreation%20%20Final%20Draft.pdf#page=56",
+          "access": "File exceeded the retrieval limit"
+        }
+      ],
+      "proof": {},
+      "office": "McMinnville Parks & Recreation and Public Works",
+      "task_id": "grant-city-ledger"
+    }
+  ],
+  "city_revenue": [
+    [
+      "Bobby Ray Wetland Park",
+      "0",
+      "0",
+      "415,720"
+    ],
+    [
+      "Potter Lane",
+      "0",
+      "400,000",
+      "80,696"
+    ],
+    [
+      "Rocket Park",
+      "0",
+      "105,000",
+      "0"
+    ],
+    [
+      "THSO Police",
+      "75,654",
+      "47,000",
+      "65,148"
+    ],
+    [
+      "Police retention",
+      "3,670",
+      "38,500",
+      "45,000"
+    ],
+    [
+      "COPS",
+      "80,479",
+      "139,500",
+      "80,000"
+    ],
+    [
+      "Formula grant",
+      "72,596",
+      "0",
+      "0"
+    ],
+    [
+      "Missing persons",
+      "0",
+      "0",
+      "136,900"
+    ],
+    [
+      "FEMA Fire",
+      "0",
+      "28,000",
+      "306,484"
+    ],
+    [
+      "Local Parks & Recreation Fund",
+      "0",
+      "40,000",
+      "0"
+    ],
+    [
+      "Project Safe Neighborhood",
+      "0",
+      "100,836",
+      "18,450"
+    ],
+    [
+      "Animal Friendly",
+      "0",
+      "5,000",
+      "0"
+    ],
+    [
+      "Rural Arts Facilities Fund",
+      "0",
+      "88,700",
+      "0"
+    ],
+    [
+      "Rural Arts Project Support",
+      "0",
+      "6,000",
+      "0"
+    ],
+    [
+      "Cybersecurity",
+      "0",
+      "16,000",
+      "16,000"
+    ],
+    [
+      "Other grants",
+      "19,111",
+      "0",
+      "0"
+    ],
+    [
+      "Safety Partners",
+      "3,000",
+      "2,000",
+      "2,000"
+    ],
+    [
+      "TML Property",
+      "5,000",
+      "2,000",
+      "2,000"
+    ],
+    [
+      "Driver Safety",
+      "3,903",
+      "2,000",
+      "2,000"
+    ],
+    [
+      "Housing Authority drug-program reimbursement",
+      "55,027",
+      "60,000",
+      "60,000"
+    ]
+  ],
+  "county_programs": [
+    {
+      "fund": "Federal",
+      "agency": "USDA",
+      "program": "National School Lunch",
+      "dollars": 3069253
+    },
+    {
+      "fund": "Federal",
+      "agency": "USDA",
+      "program": "Breakfast",
+      "dollars": 1467628
+    },
+    {
+      "fund": "Federal",
+      "agency": "USDA",
+      "program": "Fresh Fruit/Vegetable",
+      "dollars": 51365
+    },
+    {
+      "fund": "Federal",
+      "agency": "USDA",
+      "program": "noncash commodities",
+      "dollars": 335342
+    },
+    {
+      "fund": "Federal",
+      "agency": "USDA",
+      "program": "storage/distribution rebate",
+      "dollars": 16018
+    },
+    {
+      "fund": "Federal",
+      "agency": "USDA",
+      "program": "Child and Adult Care Food",
+      "dollars": 868092
+    },
+    {
+      "fund": "Federal",
+      "agency": "DOJ / DOT",
+      "program": "Crime Victim Assistance",
+      "dollars": 129741
+    },
+    {
+      "fund": "Federal",
+      "agency": "DOJ / DOT",
+      "program": "Drug Court",
+      "dollars": 91304
+    },
+    {
+      "fund": "Federal",
+      "agency": "DOJ / DOT",
+      "program": "Body-Worn Camera",
+      "dollars": 40331
+    },
+    {
+      "fund": "Federal",
+      "agency": "DOJ / DOT",
+      "program": "Airport Improvement",
+      "dollars": 1265
+    },
+    {
+      "fund": "Federal",
+      "agency": "DOJ / DOT",
+      "program": "Highway Safety",
+      "dollars": 32217
+    },
+    {
+      "fund": "Federal",
+      "agency": "Treasury / ARC",
+      "program": "TDEC ARP pass-through to WCUD",
+      "dollars": 221478
+    },
+    {
+      "fund": "Federal",
+      "agency": "Treasury / ARC",
+      "program": "Local Assistance and Tribal Consistency",
+      "dollars": 25000
+    },
+    {
+      "fund": "Federal",
+      "agency": "Treasury / ARC",
+      "program": "TDOE ARP",
+      "dollars": 115397
+    },
+    {
+      "fund": "Federal",
+      "agency": "Treasury / ARC",
+      "program": "Appalachian Area Development",
+      "dollars": 562
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "Title I",
+      "dollars": 2407504
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "IDEA states",
+      "dollars": 1887758
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "IDEA preschool",
+      "dollars": 62471
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "Career/Technical",
+      "dollars": 193404
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "21st Century Learning",
+      "dollars": 445029
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "Rural Education",
+      "dollars": 62910
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "English Acquisition",
+      "dollars": 39654
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "Effective Instruction",
+      "dollars": 635205
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "Academic Enrichment",
+      "dollars": 368652
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "ESSER ARP homeless",
+      "dollars": 21749
+    },
+    {
+      "fund": "Federal",
+      "agency": "U.S. Education",
+      "program": "ESSER ARP",
+      "dollars": 1690351
+    },
+    {
+      "fund": "Federal",
+      "agency": "HHS / DHS",
+      "program": "Provider Relief/ARP rural",
+      "dollars": 115700
+    },
+    {
+      "fund": "Federal",
+      "agency": "HHS / DHS",
+      "program": "Emergency Management Performance",
+      "dollars": 22490
+    },
+    {
+      "fund": "Federal",
+      "agency": "HHS / DHS",
+      "program": "State/Local Cybersecurity",
+      "dollars": 28423
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Court Security",
+      "dollars": 39804
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Juvenile Court Improvement",
+      "dollars": 9000
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Corrections Training Equipment",
+      "dollars": 12933
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Recruitment/Retention",
+      "dollars": 24000
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Law Enforcement Academy",
+      "dollars": 36000
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Evidence-Based Programming",
+      "dollars": 234425
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Mental Health Transport",
+      "dollars": 77289
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Certified Recovery Court",
+      "dollars": 145796
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Highway Safety Recovery Court Enhancement",
+      "dollars": 55661
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Mental Health Court",
+      "dollars": 99682
+    },
+    {
+      "fund": "State",
+      "agency": "Courts and safety",
+      "program": "Statewide SRO",
+      "dollars": 825000
+    },
+    {
+      "fund": "State",
+      "agency": "Education",
+      "program": "Driver’s Ed",
+      "dollars": 19395
+    },
+    {
+      "fund": "State",
+      "agency": "Education",
+      "program": "Innovative School Models",
+      "dollars": 979300
+    },
+    {
+      "fund": "State",
+      "agency": "Education",
+      "program": "Special Ed Preschool",
+      "dollars": 168809
+    },
+    {
+      "fund": "State",
+      "agency": "Education",
+      "program": "Summer Learning",
+      "dollars": 534360
+    },
+    {
+      "fund": "State",
+      "agency": "Education",
+      "program": "Summer Learning transport",
+      "dollars": 117848
+    },
+    {
+      "fund": "State",
+      "agency": "Education",
+      "program": "Voluntary Pre-K",
+      "dollars": 813371
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "ThreeStar",
+      "dollars": 40000
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Materials Management Convenience Center",
+      "dollars": 95607
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Healthy Built Environment",
+      "dollars": 77972
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Rural Local Health",
+      "dollars": 691045
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Airport Maintenance",
+      "dollars": 20999
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Litter",
+      "dollars": 41550
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Threshold Relocation/Airfield Lighting",
+      "dollars": 29354
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "Voting Systems",
+      "dollars": 2914
+    },
+    {
+      "fund": "State",
+      "agency": "Other state programs",
+      "program": "SPARC",
+      "dollars": 102000
+    }
+  ],
+  "city_schedule": {
+    "label": "June 9, 2026 city budget packet, pp. 88–90",
+    "url": "https://cms2.revize.com/revize/mcminnville/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=88"
+  },
+  "county_schedule": {
+    "label": "audit schedule, pp. 196–198",
+    "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=196"
+  },
+  "city_legacy": {
+    "source": {
+      "label": "FY22 city schedule, p. 65",
+      "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2022/city/1771-2022-c-mcminnville-rpt-cpa437-5-02-23-rev1.pdf#page=65"
+    },
+    "items": [
+      [
+        "FEMA Bridge Street",
+        41441
+      ],
+      [
+        "Park Theater shuttered venue relief",
+        42057
+      ],
+      [
+        "Tourism",
+        36867
+      ],
+      [
+        "Governor Highway Safety",
+        23327
+      ],
+      [
+        "Healthy Built Environments",
+        37750
+      ],
+      [
+        "COPS FAST",
+        110670
+      ],
+      [
+        "Traffic signal improvement",
+        4423
+      ]
+    ]
+  },
+  "exclusion": [
+    {
+      "label": "USDA Tennessee project summary, p. 2",
+      "url": "https://www.rd.usda.gov/sites/default/files/CCProjectSummariesTennessee.pdf#page=2"
+    },
+    {
+      "label": "USDA FY2021 award list, p. 3",
+      "url": "https://www.rd.usda.gov/sites/default/files/cc_awardsby_application_fiscalyear2021.pdf#page=3"
+    }
+  ]
+}

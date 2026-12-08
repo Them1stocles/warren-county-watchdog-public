@@ -47,3 +47,5 @@ body{font-size:1.125rem;line-height:1.58}a{text-decoration-thickness:.085em;colo
 .original-schedule{padding:1rem 0;border-block:1px solid var(--rule)}.original-schedule summary{font-weight:700;min-height:44px;cursor:pointer}
 .original-schedule table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.original-schedule caption{text-align:left;font-weight:700;margin:.6rem 0}.original-schedule :is(td,th){text-align:left;vertical-align:top;padding:.55rem .35rem;border-top:1px solid var(--rule)}.original-schedule .money{text-align:right}
 @media(max-width:630px){.original-schedule table{font-size:.95rem}.original-schedule :is(td,th){padding:.5rem .14rem}.original-schedule td.money{overflow-wrap:anywhere}}
+
+.footer .site-motto{flex:0 0 100%;margin:0 0 .65rem;color:#203e45;font:600 clamp(1.1rem,2vw,1.45rem)/1.4 var(--serif)}

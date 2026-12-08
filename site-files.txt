@@ -17,6 +17,8 @@ assets/electricity-card.png
 assets/electricity.css
 assets/electricity.js
 assets/governance.css
+assets/grants.css
+assets/grants.js
 assets/issues/applied-industrial.png
 assets/issues/axon-cameras.png
 assets/issues/baker-realty.png
@@ -35,6 +37,7 @@ assets/issues/edupoint.png
 assets/issues/engine-procurement.png
 assets/issues/ford-of-murfreesboro.png
 assets/issues/foster-and-foster.png
+assets/issues/grants.png
 assets/issues/how-watchdog-works.png
 assets/issues/independent-southern-gate.png
 assets/issues/instructure.png
@@ -87,6 +90,7 @@ contractors/wholesalers-property/index.html
 county-commission/index.html
 electricity/day.json
 electricity/index.html
+grants/index.html
 guide/index.html
 how-watchdog-works/index.html
 index.html
@@ -113,6 +117,7 @@ research/cases.json
 research/commission.json
 research/dossier.css
 research/dossier.js
+research/grants.json
 research/index.html
 research/lead-assignments.json
 research/log.json
