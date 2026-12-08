@@ -51,6 +51,23 @@ HOST_PATH = {
     "cms3.revize.com": "/revize/warrencounty/",
     "comptroller.tn.gov": "/",
     "www.comptroller.tn.gov": "/",
+    "www.tn.gov": "/",
+    "tnecd.com": "/news/",
+    "engage.zencity.io": "/mcminnville-tn/en-US/projects/",
+    "comptroller.aem.extglb.tn.gov": "/environment/news/",
+    "tntrafficsafety.org": "/sites/default/files/",
+    "assets.speakcdn.com": "/assets/3042/",
+    "news.uthsc.edu": "/",
+    "eplan.tn.gov": "/documentlibrary/",
+    "capitol.tn.gov": "/Archives/",
+    "www.faa.gov": "/",
+    "www.locable.com": "/connections/26604-main-street-mcminnville/posts/",
+    "about.ascension.org": "/news/",
+    "www.mainstreetmcminnville.org": "/downtown-improvement-grant/",
+    "uchra.org": "/wp-content/uploads/",
+    "tcatmcminnville.edu": "/news",
+
+
 }
 KEY = re.compile(r"^[a-z0-9][a-z0-9_-]{0,89}$")
 
@@ -83,6 +100,8 @@ def official(url):
     if url.split("#", 1)[0] in {
         "https://wwvud.nexbillpayonline.com/notices-alerts/",
         "https://wwvudtn.com/news/",
+        "https://wcudonline.com/board-of-commissioners/",
+        "https://www.mesystem.net/news-releases/mcminnville-electric-system-partners-with-tva-to-award-10000-grant-to-west-elementary-school-through-school-uplift-program/",
         "https://www.mesystem.net/about-us/board/",
         "https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf",
         "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
@@ -293,6 +312,44 @@ def word_paragraphs(body):
         raise CheckFailure("unreadable", "The official Word document could not be read.") from exc
 
 
+# These are leads for the editor, never automatically established project facts.
+GRANT_SIGNALS = {
+    "scope": ("scope of work", "service area", "project map", "street list", "linear feet", "project area"),
+    "receipt": ("drawdown", "draw request", "reimbursement", "funds received", "grant receipts", "cash received"),
+    "spending": ("invoice", "disbursement", "payment application", "pay request", "expenditure", "amount paid"),
+    "delivery": ("inspection", "completion", "completed", "acceptance", "installed", "closeout", "close-out"),
+    "agreement": ("executed", "award letter", "grant agreement", "grant contract", "contract amendment", "notice to proceed"),
+}
+
+
+def passage_matches(passage, source, evidence):
+    """Require a project identity and progress language in the same local context."""
+    if not source.get("grant_followup"):
+        return all(normalized(t) in passage for t in source["terms"])
+    matched = False
+    for terms in [source["terms"], *source.get("alternate_terms", [])]:
+        terms = [normalized(t) for t in terms]
+        anchor = max(terms, key=len)
+        for hit in re.finditer(re.escape(anchor), passage):
+            nearby = passage[max(0, hit.start() - 300):hit.end() + 300]
+            if not all(term in nearby for term in terms):
+                continue
+            signals = {kind for kind, words in GRANT_SIGNALS.items() if any(word in nearby for word in words)}
+            if signals:
+                evidence["signals"].update(signals)
+                evidence["hashes"].add(digest(nearby.encode()))
+                matched = True
+    return matched
+
+
+def describe_grant_match(row, evidence):
+    if evidence["signals"]:
+        row.update(progress_signals=sorted(evidence["signals"]),
+                   passage_sha256=digest("".join(sorted(evidence["hashes"])).encode()),
+                   detail="Project identifiers occur near language about " + ", ".join(sorted(evidence["signals"])) +
+                          ". An editor must verify the award ID, period and original record before updating any fact.")
+
+
 def check_source(fetcher, source, checked, registered, sequence):
     rows = []
     pending = [(source["url"], False)]
@@ -312,10 +369,17 @@ def check_source(fetcher, source, checked, registered, sequence):
             elif not reviewed:
                 row["url_role"] = "parent_index"
                 row["locator"] = "Linked document from registered index"
+        evidence = {"signals": set(), "hashes": set()}
         try:
             body, mime, final, retrieved = fetcher.get(url)
             row["checked_at"] = retrieved
             row["sha256"] = digest(body)
+            if source.get("reviewed_sha256") == row["sha256"] and not linked:
+                row.update(status="checked", method="Compare with previously reviewed source bytes",
+                           locator=source.get("locator", "Reviewed source"),
+                           detail="The source matches the reviewed version. It adds no new evidence of project progress.")
+                rows.append(row)
+                continue
             # A trusted redirect can still lead to an unrelated index or a login page.
             if body.startswith(b"%PDF-") or mime == "application/pdf":
                 if not body.startswith(b"%PDF-"):
@@ -331,19 +395,19 @@ def check_source(fetcher, source, checked, registered, sequence):
                     if key not in fetcher.pdf_cache:
                         fetcher.pdf_cache[key] = pdf_pages(body, target_page)
                     passage = normalized(" ".join(fetcher.pdf_cache[key]))
-                    matched_terms = all(normalized(t) in passage for t in source["terms"])
+                    matched_terms = passage_matches(passage, source, evidence)
                     row.update(method="PDF text on the assigned page", locator=f"PDF page {target_page}",
                                status="candidate" if matched_terms else "checked",
                                detail="The assigned page matches the terms. Check the figures and period in the original."
                                       if matched_terms else "The assigned page was read. The terms did not all match.")
+                    describe_grant_match(row, evidence)
                     rows.append(row)
                     continue
                 if row["sha256"] not in fetcher.pdf_cache:
                     fetcher.pdf_cache[row["sha256"]] = pdf_pages(body)
                 pages = fetcher.pdf_cache[row["sha256"]]
-                terms = [normalized(t) for t in source["terms"]]
                 normalized_pages = [normalized(page) for page in pages]
-                matched = [i for i, page in enumerate(normalized_pages, 1) if all(t in page for t in terms)]
+                matched = [i for i, page in enumerate(normalized_pages, 1) if passage_matches(page, source, evidence)]
                 scope = "PDF pages 1–" + str(len(pages)) if len(pages) != 1 else "PDF page 1"
                 row.update(method="PDF text · all search terms on one page", locator=scope,
                            status="checked", detail="The specified terms did not occur together in the checked pages.")
@@ -354,8 +418,7 @@ def check_source(fetcher, source, checked, registered, sequence):
                     row.update(status="limited", detail="The first 120 PDF pages were checked. Later pages may remain.")
             elif urlsplit(final).path.lower().endswith(".docx"):
                 passages = word_paragraphs(body)
-                terms = [normalized(t) for t in source["terms"]]
-                hits = [n for n,p in enumerate(map(normalized,passages),1) if all(t in p for t in terms)]
+                hits = [n for n,p in enumerate(map(normalized,passages),1) if passage_matches(p, source, evidence)]
                 row.update(method="Word document · all terms in one paragraph", status="checked",
                            locator=f"Word paragraphs 1–{len(passages)}", detail="The specified terms did not occur together in a paragraph.")
                 if hits:
@@ -387,15 +450,20 @@ def check_source(fetcher, source, checked, registered, sequence):
                         row["detail"] = "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
                 elif not targets and source.get("dynamic_index"):
                     row.update(status="limited",detail="The search interface needs an interactive results check. Reading its landing page did not search the audit catalog.")
+                elif source.get("grant_followup") and source.get("link_terms") and not targets and not linked:
+                    row.update(status="limited", detail="The index returned no eligible linked records in this search. The underlying documents were not checked.")
                 elif linked or not source.get("link_terms"):
                     text = normalized(" ".join(index.text))
                     row.update(method="Read HTML text · check registered search terms", detail="The required terms did not occur together on the registered web page.")
-                    if all(normalized(t) in text for t in source["terms"]):
+                    if source.get("grant_followup") and len(text) < 100:
+                        row.update(status="limited", detail="Too little readable text was returned to establish project coverage.")
+                    elif passage_matches(text, source, evidence):
                         row.update(status="candidate", detail="The registered terms appear on the web page. A reviewer must verify the supporting record.")
                 for target in selected:
                     pending.append((target, True))
             else:
                 raise CheckFailure("unreadable", "The response was not a supported HTML page or PDF.")
+            describe_grant_match(row, evidence)
         except CheckFailure as exc:
             row.update(status=exc.status, detail=exc.detail)
         rows.append(row)
@@ -461,6 +529,14 @@ def validate_registry(registry):
                 terms=s.get(key,[])
                 if not isinstance(terms,list) or not all(isinstance(t,str) and t.strip() for t in terms):
                     raise ValueError("Invalid search terms")
+            if "alternate_terms" in s:
+                groups = s["alternate_terms"]
+                if (not s.get("grant_followup") or not isinstance(groups, list) or len(groups) > 5 or
+                        any(not isinstance(g, list) or not 1 <= len(g) <= 8 or
+                            any(not isinstance(t, str) or not t.strip() for t in g) for g in groups)):
+                    raise ValueError("Invalid alternate project identifiers")
+            if "reviewed_sha256" in s and not re.fullmatch(r"[a-f0-9]{64}", s["reviewed_sha256"]):
+                raise ValueError("Invalid reviewed source fingerprint")
             if not s.get("title") or not s.get("terms"):
                 raise ValueError("Missing receipt title or search criteria")
 
@@ -474,7 +550,11 @@ def execution_context():
     repo = "Them1stocles/warren-county-watchdog-public"
     if (os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("GITHUB_REPOSITORY","").lower() == repo.lower()
             and re.fullmatch(r"[0-9]{1,24}", run_id) and re.fullmatch(r"[0-9]{1,6}", number)):
-        return {"execution":"github_actions", "run_url":f"https://github.com/{repo}/actions/runs/{run_id}/attempts/{number}"}
+        context = {"execution":"github_actions", "run_url":f"https://github.com/{repo}/actions/runs/{run_id}/attempts/{number}"}
+        event = os.environ.get("GITHUB_EVENT_NAME", "")
+        if event in {"schedule", "workflow_dispatch"}:
+            context["event"] = event
+        return context
     return {"execution":"local", "run_url":None}
 
 
@@ -528,7 +608,14 @@ def run(registry, previous, now, fetcher):
     latest = {a["task_id"]:a for a in previous["attempts"]}
     registered = {s["url"].split("#",1)[0] for t in registry["tasks"] for s in t["sources"]}
     ledger = dict(previous, attempts=list(previous["attempts"]))
-    for task in registry["tasks"]:
+    # Retry jobs that actually missed their turn at the network limit, oldest first.
+    # Normal completed and unavailable-source checks still observe their own cadence.
+    def work_order(task):
+        last = latest.get(task["id"], {})
+        since = last.get("deferred_since")
+        return (0, since) if since else (1, "")
+
+    for task in sorted(registry["tasks"], key=work_order):
         before = latest.get(task["id"])
         policy = {k:v for k,v in task.items() if k != "editor_decision"}
         revision = digest(json.dumps([EXTRACTOR_VERSION,policy], sort_keys=True, separators=(",",":")).encode())
@@ -545,6 +632,16 @@ def run(registry, previous, now, fetcher):
         rows = []
         for source in task["sources"]:
             rows.extend(check_source(fetcher, source, stamp(now), registered, sequence))
+        if task.get("grant_id"):
+            # Do not report the same source version and passage as a new lead on every tick.
+            seen = {(s["source_id"], s["url"], s.get("passage_sha256", s["sha256"]), s["locator"])
+                    for attempt in ledger["attempts"] if attempt["task_id"] == task["id"]
+                    and attempt["registry_digest"] == revision
+                    for s in attempt["sources"] if s["status"] == "candidate"}
+            for row in rows:
+                identity = (row["source_id"], row["url"], row.get("passage_sha256", row["sha256"]), row["locator"])
+                if row["status"] == "candidate" and identity in seen:
+                    row.update(previously_flagged=True, detail="This project passage was previously flagged for review. Its checked text is unchanged.")
         candidates = sum(r["status"] == "candidate" for r in rows)
         errors = sum(r["status"] in FAILURES for r in rows)
         prior_failures = before.get("consecutive_failures", 0) if before and before["registry_digest"] == revision else 0
@@ -552,6 +649,8 @@ def run(registry, previous, now, fetcher):
         if candidates:
             state = "candidate_for_review"
             summary = "Source text matched the task’s search criteria. The evidence standard still requires editorial verification."
+            if candidates == sum(r.get("previously_flagged", False) for r in rows):
+                summary = "The previously flagged project passage remains available for editorial review. This check found no new matching passage."
         elif errors == len(rows):
             state = "source_unavailable"
             summary = "The registered checks could not establish an answer. The coverage problem and another check are recorded."
@@ -566,16 +665,23 @@ def run(registry, previous, now, fetcher):
         delay = timedelta(days=task["cadence_days"])
         if errors:
             delay = min(delay,timedelta(hours=min(72, 6 * 2**min(failures-1,4))))
+        deferred = any(row["status"] == "deferred" for row in rows)
+        if deferred:
+            delay = min(delay, timedelta(hours=6))
+            if all(r["status"] == "deferred" for r in rows):
+                summary = "Queued for retry. The run reached its retrieval allowance before it could check this assignment."
         next_due = stamp(now + delay)
         if task.get("review_at") and stamp(now) < task["review_at"] < next_due:
             next_due = task["review_at"]
-        count_unresolved = 1 if not before or before["registry_digest"] != revision else before.get("unresolved_checks",0) + 1
+        previous_unresolved = before.get("unresolved_checks", 0) if before and before["registry_digest"] == revision else 0
+        count_unresolved = previous_unresolved + int(any(row["status"] != "deferred" for row in rows))
         ledger["attempts"].append({
             "id": f"{task['id']}-{sequence:04d}", "sequence": sequence, "task_id": task["id"],
             "checked_at":stamp(now),"owner":task["owner"],"status":state,"summary":summary,
             "registry_digest": revision,"consecutive_failures":failures,"unresolved_checks":count_unresolved,
             "request_status":"private_draft_suggested" if count_unresolved >= 2 and not candidates else "not_sent",
-            "next_due":next_due,"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context()
+            "next_due":next_due,"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context(),
+            **({"deferred_since": (before or {}).get("deferred_since") or stamp(now)} if deferred else {})
         })
     if len(ledger["attempts"]) != len(previous["attempts"]):
         ledger["as_of"] = stamp(now)

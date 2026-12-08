@@ -2,6 +2,188 @@
   "schema_version": 1,
   "tasks": [
     {
+      "id": "grant-sewer",
+      "title": "Follow up on City sewer system improvements",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City sewer system improvements?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Water & Sewer and City Finance",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "cdbg",
+            "sewer",
+            "2026"
+          ],
+          "alternate_terms": [
+            [
+              "community development block grant",
+              "sewer",
+              "2026"
+            ],
+            [
+              "sewer system improvements",
+              "1,000,000"
+            ],
+            [
+              "sewer",
+              "grundy",
+              "van buren"
+            ],
+            [
+              "riverfront",
+              "sewer",
+              "bluff"
+            ],
+            [
+              "cdbg",
+              "resolution",
+              "2026-13"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "cdbg",
+            "sewer",
+            "2026"
+          ],
+          "alternate_terms": [
+            [
+              "community development block grant",
+              "sewer",
+              "2026"
+            ],
+            [
+              "sewer system improvements",
+              "1,000,000"
+            ],
+            [
+              "sewer",
+              "grundy",
+              "van buren"
+            ],
+            [
+              "riverfront",
+              "sewer",
+              "bluff"
+            ],
+            [
+              "cdbg",
+              "resolution",
+              "2026-13"
+            ]
+          ]
+        },
+        {
+          "id": "city-bids",
+          "title": "City purchasing notices and requests for proposals",
+          "url": "https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php",
+          "link_terms": [
+            "cdbg",
+            "wastewater",
+            "sewer",
+            "rehabilitation",
+            "construction",
+            "bid tab"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "cdbg",
+            "sewer",
+            "2026"
+          ],
+          "alternate_terms": [
+            [
+              "community development block grant",
+              "sewer",
+              "2026"
+            ],
+            [
+              "sewer system improvements",
+              "1,000,000"
+            ],
+            [
+              "sewer",
+              "grundy",
+              "van buren"
+            ],
+            [
+              "riverfront",
+              "sewer",
+              "bluff"
+            ],
+            [
+              "cdbg",
+              "resolution",
+              "2026-13"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "TNECD · December 7 award table, City of McMinnville row",
+          "url": "https://tnecd.com/news/tnecd-announces-45-communities-to-receive-community-development-block-grants/",
+          "locator": "TNECD · December 7 award table, City of McMinnville row",
+          "reviewed_sha256": "0d9f4b7ebc671df306a38d69e8a1bc7943283ff023ba7c271f5267fcf799854c",
+          "grant_followup": true,
+          "terms": [
+            "cdbg",
+            "sewer",
+            "2026"
+          ],
+          "alternate_terms": [
+            [
+              "community development block grant",
+              "sewer",
+              "2026"
+            ],
+            [
+              "sewer system improvements",
+              "1,000,000"
+            ],
+            [
+              "sewer",
+              "grundy",
+              "van buren"
+            ],
+            [
+              "riverfront",
+              "sewer",
+              "bluff"
+            ],
+            [
+              "cdbg",
+              "resolution",
+              "2026-13"
+            ]
+          ]
+        }
+      ],
+      "evidence": [],
+      "grant_id": "city-sewer-system-improvements"
+    },
+    {
       "id": "fy26-final",
       "title": "Find the year-end figure for FY2026",
       "question": "How much did the city’s General Fund actually have at June 30, 2026?",
@@ -3051,166 +3233,6 @@
       ]
     },
     {
-      "id": "grant-bigbee",
-      "title": "Check Bigbee trail delivery and reimbursements",
-      "question": "Check Bigbee trail delivery and reimbursements?",
-      "owner": "Public funding records investigator",
-      "custodian": "McMinnville Finance and the project department",
-      "evidence_standard": "Match the RTP award ID to the approved scope, boardwalk and parking acceptance, in-kind time and grantor draws.",
-      "cadence_days": 7,
-      "sources": [
-        {
-          "id": "city-minutes",
-          "title": "City board packets and adopted minutes",
-          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
-          "link_terms": [
-            "minutes",
-            "packet"
-          ],
-          "terms": [
-            "bigbee",
-            "recreational trails"
-          ]
-        },
-        {
-          "id": "finance-reports",
-          "title": "City Finance reports and reconciliation schedules",
-          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
-          "terms": [
-            "bigbee",
-            "recreational trails"
-          ],
-          "link_terms": [
-            "reconcil",
-            "financial",
-            "audit"
-          ]
-        }
-      ],
-      "evidence": []
-    },
-    {
-      "id": "grant-hart",
-      "title": "Check river mapping and sign installation",
-      "question": "Check river mapping and sign installation?",
-      "owner": "Public funding records investigator",
-      "custodian": "McMinnville Finance and the project department",
-      "evidence_standard": "Match a dated map and installed sign inventory to the HART agreement and final reimbursements over both years.",
-      "cadence_days": 7,
-      "sources": [
-        {
-          "id": "city-minutes",
-          "title": "City board packets and adopted minutes",
-          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
-          "link_terms": [
-            "minutes",
-            "packet"
-          ],
-          "terms": [
-            "healthy active rural",
-            "river safety",
-            "wayfinding"
-          ]
-        },
-        {
-          "id": "finance-reports",
-          "title": "City Finance reports and reconciliation schedules",
-          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
-          "terms": [
-            "healthy active rural",
-            "river safety",
-            "wayfinding"
-          ],
-          "link_terms": [
-            "reconcil",
-            "financial",
-            "audit"
-          ]
-        }
-      ],
-      "evidence": []
-    },
-    {
-      "id": "grant-sewer",
-      "title": "Find the 2026 sewer agreement and covered streets",
-      "question": "Find the 2026 sewer agreement and covered streets?",
-      "owner": "Public funding records investigator",
-      "custodian": "McMinnville Finance and the project department",
-      "evidence_standard": "Find the December 2026 award ID, streets, city match, inspections and payment ledger. Distinguish earlier CDBG projects.",
-      "cadence_days": 7,
-      "sources": [
-        {
-          "id": "city-minutes",
-          "title": "City board packets and adopted minutes",
-          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
-          "link_terms": [
-            "minutes",
-            "packet"
-          ],
-          "terms": [
-            "cdbg",
-            "sewer system improvements"
-          ]
-        },
-        {
-          "id": "finance-reports",
-          "title": "City Finance reports and reconciliation schedules",
-          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
-          "terms": [
-            "cdbg",
-            "sewer system improvements"
-          ],
-          "link_terms": [
-            "reconcil",
-            "financial",
-            "audit"
-          ]
-        }
-      ],
-      "evidence": []
-    },
-    {
-      "id": "grant-downtown",
-      "title": "Check downtown façade reimbursements",
-      "question": "Check downtown façade reimbursements?",
-      "owner": "Public funding records investigator",
-      "custodian": "McMinnville Finance and the project department",
-      "evidence_standard": "Match the award and approved buildings to inspections, dated invoices, paid reimbursements and grantor closeout.",
-      "cadence_days": 7,
-      "sources": [
-        {
-          "id": "city-minutes",
-          "title": "City board packets and adopted minutes",
-          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
-          "link_terms": [
-            "minutes",
-            "packet"
-          ],
-          "terms": [
-            "facade",
-            "façade",
-            "downtown improvement"
-          ]
-        },
-        {
-          "id": "finance-reports",
-          "title": "City Finance reports and reconciliation schedules",
-          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
-          "terms": [
-            "facade",
-            "façade",
-            "downtown improvement"
-          ],
-          "link_terms": [
-            "reconcil",
-            "financial",
-            "audit"
-          ]
-        }
-      ],
-      "evidence": []
-    },
-    {
       "id": "grant-city-ledger",
       "title": "Find the city grant register and omitted awards",
       "question": "Find the city grant register and omitted awards?",
@@ -3353,6 +3375,4330 @@
             "school uplift",
             "federal projects"
           ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-bigbee",
+      "title": "Follow up on Bigbee River Trail and linear parks",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Bigbee River Trail and linear parks?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Parks & Recreation and City Finance",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "bigbee"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "bigbee"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/connecting-mcminnville-enhancing-the-bigbee-river-trail-linear-parks-with-the-rtp-grant",
+          "locator": "City project",
+          "reviewed_sha256": "afeaf57efde387f3f9dae8e9686db31cd628e8b48da4312f9f93df61d2c8abb1",
+          "grant_followup": true,
+          "terms": [
+            "bigbee"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": [],
+      "grant_id": "bigbee-river-trail-and-linear-parks"
+    },
+    {
+      "id": "grant-hart",
+      "title": "Follow up on HART river safety and wayfinding",
+      "question": "What records establish the scope, funds received, actual spending and delivery for HART river safety and wayfinding?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Parks & Recreation and City Finance",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "healthy active rural",
+            "waterway"
+          ],
+          "alternate_terms": [
+            [
+              "hart",
+              "river"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "healthy active rural",
+            "waterway"
+          ],
+          "alternate_terms": [
+            [
+              "hart",
+              "river"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "City minutes · item 11, page 2",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320",
+          "locator": "City minutes · item 11, page 2",
+          "reviewed_sha256": "4bd2535949dbfa53e53be78c6b588c4aae5ef71f4613d8cc018949f2c6a9e3f3",
+          "text_page": 2,
+          "grant_followup": true,
+          "terms": [
+            "healthy active rural",
+            "waterway"
+          ],
+          "alternate_terms": [
+            [
+              "hart",
+              "river"
+            ]
+          ]
+        }
+      ],
+      "evidence": [],
+      "grant_id": "hart-river-safety-and-wayfinding"
+    },
+    {
+      "id": "grant-city-fire-emt-training-and-overtime",
+      "grant_id": "city-fire-emt-training-and-overtime",
+      "title": "Follow up on City Fire EMT training and overtime",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City Fire EMT training and overtime?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "emt",
+            "training",
+            "fire"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "emt",
+            "training",
+            "fire"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City minutes · consent vote, PDF p. 1 (items not individually identified)",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2013%202026.pdf?t=202610231018320",
+          "locator": "City minutes · consent vote, PDF p. 1 (items not individually identified)",
+          "text_page": 1,
+          "grant_followup": true,
+          "terms": [
+            "emt",
+            "training",
+            "fire"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-morrison-street-brownfield-assessments",
+      "grant_id": "morrison-street-brownfield-assessments",
+      "title": "Follow up on Morrison Street brownfield assessments",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Morrison Street brownfield assessments?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "morrison",
+            "brownfield"
+          ],
+          "alternate_terms": [
+            [
+              "shale-moore",
+              "assessment"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "morrison",
+            "brownfield"
+          ],
+          "alternate_terms": [
+            [
+              "shale-moore",
+              "assessment"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "UCDD, PDF p. 6",
+          "url": "https://uchra.org/wp-content/uploads/2026/02/12-11-2025-UCDD-UCHRA-Executive-Board-Meeting.pdf",
+          "locator": "UCDD, PDF p. 6",
+          "text_page": 6,
+          "grant_followup": true,
+          "terms": [
+            "morrison",
+            "brownfield"
+          ],
+          "alternate_terms": [
+            [
+              "shale-moore",
+              "assessment"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-city-rescue-equipment",
+      "grant_id": "city-rescue-equipment",
+      "title": "Follow up on City rescue equipment",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City rescue equipment?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "rescue",
+            "rope",
+            "fire"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "rescue",
+            "rope",
+            "fire"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City minutes, PDF p. 3",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet.pdf?t=202601131719490",
+          "locator": "City minutes, PDF p. 3",
+          "reviewed_sha256": "4b8d84439bf56e70dd36e6558c618125200ee285ac78676948836583591fb773",
+          "text_page": 3,
+          "grant_followup": true,
+          "terms": [
+            "rescue",
+            "rope",
+            "fire"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-tennessee-america-250-round-1",
+      "grant_id": "tennessee-america-250-round-1",
+      "title": "Follow up on Tennessee America 250, round 1",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Tennessee America 250, round 1?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "america 250",
+            "20,000"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "america 250",
+            "20,000"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Award list",
+          "url": "https://assets.speakcdn.com/assets/3042/america_250_grants.pdf",
+          "locator": "Award list",
+          "reviewed_sha256": "5cbd33c82df927950d5919fe268f74f2952c3e981e14a3ee03c71eba30e0ecc5",
+          "grant_followup": true,
+          "terms": [
+            "america 250",
+            "20,000"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-tennessee-america-250-round-2",
+      "grant_id": "tennessee-america-250-round-2",
+      "title": "Follow up on Tennessee America 250, round 2",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Tennessee America 250, round 2?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "america 250",
+            "25,000"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "america 250",
+            "25,000"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Award list, p. 7",
+          "url": "https://assets.speakcdn.com/assets/3042/tn_250_grant_awards_round_2_final.pdf",
+          "locator": "Award list, p. 7",
+          "reviewed_sha256": "b6d491ab42e97a9d3c1b3f490902166c60652c42bea5e6f9701825e51ebb868e",
+          "text_page": 7,
+          "grant_followup": true,
+          "terms": [
+            "america 250",
+            "25,000"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-riverfront-park-adaptive-kayak-launch",
+      "grant_id": "riverfront-park-adaptive-kayak-launch",
+      "title": "Follow up on Riverfront Park adaptive kayak launch",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Riverfront Park adaptive kayak launch?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "kayak",
+            "riverfront"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "kayak",
+            "riverfront"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City minutes, PDF p. 2",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet.pdf?t=202601131719490",
+          "locator": "City minutes, PDF p. 2",
+          "reviewed_sha256": "4b8d84439bf56e70dd36e6558c618125200ee285ac78676948836583591fb773",
+          "text_page": 2,
+          "grant_followup": true,
+          "terms": [
+            "kayak",
+            "riverfront"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-mcminnville-police-traffic-enforcement",
+      "grant_id": "mcminnville-police-traffic-enforcement",
+      "title": "Follow up on McMinnville Police traffic enforcement",
+      "question": "What records establish the scope, funds received, actual spending and delivery for McMinnville Police traffic enforcement?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "traffic",
+            "45,000",
+            "police"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "traffic",
+            "45,000",
+            "police"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Award table, PDF p. 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf",
+          "locator": "Award table, PDF p. 10",
+          "reviewed_sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa",
+          "text_page": 10,
+          "grant_followup": true,
+          "terms": [
+            "traffic",
+            "45,000",
+            "police"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-city-drinking-water-plant-two-loan-tranches",
+      "grant_id": "city-drinking-water-plant-two-loan-tranches",
+      "title": "Follow up on City drinking-water plant, two loan tranches",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City drinking-water plant, two loan tranches?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville utility finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "2024-270"
+          ],
+          "alternate_terms": [
+            [
+              "dw21",
+              "2024-270-01"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "2024-270"
+          ],
+          "alternate_terms": [
+            [
+              "dw21",
+              "2024-270-01"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "2024 state minutes",
+          "url": "https://comptroller.tn.gov/content/dam/cot/tlda/documents/minutes/2024/TLDA072224.pdf",
+          "locator": "2024 state minutes",
+          "reviewed_sha256": "2d34875d012a6fa540978f9ea277e6c57f2dcf7965e0e75e4c150e2cb92cb11b",
+          "text_page": 2,
+          "grant_followup": true,
+          "terms": [
+            "2024-270"
+          ],
+          "alternate_terms": [
+            [
+              "dw21",
+              "2024-270-01"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-city-broadband-ready-adoption",
+      "grant_id": "city-broadband-ready-adoption",
+      "title": "Follow up on City Broadband Ready adoption",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City Broadband Ready adoption?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "broadband ready",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "broadband ready",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City scope",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/broadband-ready-grant",
+          "locator": "City scope",
+          "reviewed_sha256": "d279a4f823d0b425f037f947b3a4f403068ae8d0b0bcf7c2850c936462e6ecd0",
+          "grant_followup": true,
+          "terms": [
+            "broadband ready",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-rocket-park-improvements",
+      "grant_id": "rocket-park-improvements",
+      "title": "Follow up on Rocket Park improvements",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Rocket Park improvements?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "rocket park",
+            "115,000"
+          ],
+          "alternate_terms": [
+            [
+              "rocket park",
+              "lprf"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "rocket park",
+            "115,000"
+          ],
+          "alternate_terms": [
+            [
+              "rocket park",
+              "lprf"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://www.tn.gov/environment/news/2024/8/15/21-million-parks-recreation-grants.html",
+          "locator": "Grantor",
+          "reviewed_sha256": "5d6ed50b7e57d4aebbd5ee18bc13c5d7e0f401fbfcfa666e4f58914f0e0eafe2",
+          "grant_followup": true,
+          "terms": [
+            "rocket park",
+            "115,000"
+          ],
+          "alternate_terms": [
+            [
+              "rocket park",
+              "lprf"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-used-oil-program",
+      "grant_id": "used-oil-program",
+      "title": "Follow up on Used oil program",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Used oil program?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "used oil"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "used oil"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City award page",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/used-oil-grant",
+          "locator": "City award page",
+          "reviewed_sha256": "bc11c63e7c2af5f8ac6272ae7659673443b22c48f47e3637008e37bcc6f71a83",
+          "grant_followup": true,
+          "terms": [
+            "used oil"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-tennessee-urban-farm-and-forest",
+      "grant_id": "tennessee-urban-farm-and-forest",
+      "title": "Follow up on Tennessee Urban Farm and Forest",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Tennessee Urban Farm and Forest?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "urban farm",
+            "forest"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "urban farm",
+            "forest"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/tennessee-urban-farm-and-forest-grant",
+          "locator": "City project description",
+          "grant_followup": true,
+          "terms": [
+            "urban farm",
+            "forest"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-earlier-city-sewer-enhancement-lindlocust-area",
+      "grant_id": "earlier-city-sewer-enhancement-lindlocust-area",
+      "title": "Follow up on Earlier city sewer enhancement / Lind–Locust area",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Earlier city sewer enhancement / Lind–Locust area?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "sewer",
+            "lind"
+          ],
+          "alternate_terms": [
+            [
+              "cdbg",
+              "walnut",
+              "locust"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "sewer",
+            "lind"
+          ],
+          "alternate_terms": [
+            [
+              "cdbg",
+              "walnut",
+              "locust"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "City award description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-development-block-grant-2023",
+          "locator": "City award description",
+          "reviewed_sha256": "e2f73ec5949c014d49c042cada2bd9ca482464e8e68b099eeb23ac46f019bb80",
+          "grant_followup": true,
+          "terms": [
+            "sewer",
+            "lind"
+          ],
+          "alternate_terms": [
+            [
+              "cdbg",
+              "walnut",
+              "locust"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-bobby-ray-wetland-park",
+      "grant_id": "bobby-ray-wetland-park",
+      "title": "Follow up on Bobby Ray Wetland Park",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Bobby Ray Wetland Park?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "bobby ray",
+            "wetland"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "bobby ray",
+            "wetland"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/bobby-ray-wetland-park-project",
+          "locator": "City project",
+          "reviewed_sha256": "0abba38ac04e3815817a18b771d36e8916bae51af07b21741f5323ad9364d000",
+          "grant_followup": true,
+          "terms": [
+            "bobby ray",
+            "wetland"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-potter-lane-wetland-rehabilitation",
+      "grant_id": "potter-lane-wetland-rehabilitation",
+      "title": "Follow up on Potter Lane wetland rehabilitation",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Potter Lane wetland rehabilitation?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "potter lane",
+            "wetland"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "potter lane",
+            "wetland"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2024-arp-stormwater-infrastructure-grant-potter-ln",
+          "locator": "City project description",
+          "grant_followup": true,
+          "terms": [
+            "potter lane",
+            "wetland"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-downtown",
+      "title": "Follow up on Downtown façades and public space",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Downtown façades and public space?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "downtown improvement",
+            "facade"
+          ],
+          "alternate_terms": [
+            [
+              "downtown improvement",
+              "façade"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "downtown improvement",
+            "facade"
+          ],
+          "alternate_terms": [
+            [
+              "downtown improvement",
+              "façade"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://tnecd.com/news/governor-lee-commissioner-mcwhorter-announce-downtown-improvement-grant-recipients-2/",
+          "locator": "Grantor",
+          "reviewed_sha256": "3c145d63be801630ff2a21a2d639ee72c242eb07159c67fdac6d4b5f1d4e12a9",
+          "grant_followup": true,
+          "terms": [
+            "downtown improvement",
+            "facade"
+          ],
+          "alternate_terms": [
+            [
+              "downtown improvement",
+              "façade"
+            ]
+          ]
+        }
+      ],
+      "evidence": [],
+      "grant_id": "downtown-facades-and-public-space"
+    },
+    {
+      "id": "grant-city-drinking-water-infrastructure-arp",
+      "grant_id": "city-drinking-water-infrastructure-arp",
+      "title": "Follow up on City drinking-water infrastructure ARP",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City drinking-water infrastructure ARP?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "water",
+            "2,515,822"
+          ],
+          "alternate_terms": [
+            [
+              "water",
+              "2,515,812"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "water",
+            "2,515,822"
+          ],
+          "alternate_terms": [
+            [
+              "water",
+              "2,515,812"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/water-treatment-plant-upgrades",
+          "locator": "City project",
+          "reviewed_sha256": "2c650113328e0626013ed4d6deb1e7f447ac43adf98abd5d9848ca11944f2035",
+          "grant_followup": true,
+          "terms": [
+            "water",
+            "2,515,822"
+          ],
+          "alternate_terms": [
+            [
+              "water",
+              "2,515,812"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-city-direct-federal-recovery-allocation",
+      "grant_id": "city-direct-federal-recovery-allocation",
+      "title": "Follow up on City direct federal recovery allocation",
+      "question": "What records establish the scope, funds received, actual spending and delivery for City direct federal recovery allocation?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "fiscal recovery",
+            "mcminnville"
+          ],
+          "alternate_terms": [
+            [
+              "arpa",
+              "4,085,448"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "fiscal recovery",
+            "mcminnville"
+          ],
+          "alternate_terms": [
+            [
+              "arpa",
+              "4,085,448"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "FY2022 city audit · Note Z, PDF p. 57",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2022/city/1771-2022-c-mcminnville-rpt-cpa437-5-02-23-rev1.pdf",
+          "locator": "FY2022 city audit · Note Z, PDF p. 57",
+          "reviewed_sha256": "a7722e337655d1e18ea01ad77a5376da4fc4867f8fd42b9869cffd50776e562f",
+          "text_page": 57,
+          "grant_followup": true,
+          "terms": [
+            "fiscal recovery",
+            "mcminnville"
+          ],
+          "alternate_terms": [
+            [
+              "arpa",
+              "4,085,448"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-multimodal-access-sr-56-to-locust",
+      "grant_id": "multimodal-access-sr-56-to-locust",
+      "title": "Follow up on Multimodal Access, SR 56 to Locust",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Multimodal Access, SR 56 to Locust?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "locust",
+            "multimodal"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "locust",
+            "multimodal"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/multimodal-access-grant-2020",
+          "locator": "City project description",
+          "grant_followup": true,
+          "terms": [
+            "locust",
+            "multimodal"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-traffic-signalization-2020",
+      "grant_id": "traffic-signalization-2020",
+      "title": "Follow up on Traffic signalization",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Traffic signalization?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "signal",
+            "898,072"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "signal",
+            "898,072"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2020-traffic-signalization-grant",
+          "locator": "City project description",
+          "grant_followup": true,
+          "terms": [
+            "signal",
+            "898,072"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-traffic-signalization-2017",
+      "grant_id": "traffic-signalization-2017",
+      "title": "Follow up on Traffic signalization",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Traffic signalization?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "signal",
+            "411,000"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "signal",
+            "411,000"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2017-traffic-signalization-grant",
+          "locator": "City project description",
+          "grant_followup": true,
+          "terms": [
+            "signal",
+            "411,000"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-older-sewer-system-award",
+      "grant_id": "older-sewer-system-award",
+      "title": "Follow up on Older sewer-system award",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Older sewer-system award?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "sewer",
+            "236,567"
+          ],
+          "alternate_terms": [
+            [
+              "sewer",
+              "130,206"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "sewer",
+            "236,567"
+          ],
+          "alternate_terms": [
+            [
+              "sewer",
+              "130,206"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "FY22 audit, p. 57",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2022/city/1771-2022-c-mcminnville-rpt-cpa437-5-02-23-rev1.pdf",
+          "locator": "FY22 audit, p. 57",
+          "reviewed_sha256": "a7722e337655d1e18ea01ad77a5376da4fc4867f8fd42b9869cffd50776e562f",
+          "text_page": 57,
+          "grant_followup": true,
+          "terms": [
+            "sewer",
+            "236,567"
+          ],
+          "alternate_terms": [
+            [
+              "sewer",
+              "130,206"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-multimodal-access-mazy-to-security-circle",
+      "grant_id": "multimodal-access-mazy-to-security-circle",
+      "title": "Follow up on Multimodal Access, Mazy to Security Circle",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Multimodal Access, Mazy to Security Circle?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "mazy",
+            "security circle"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "mazy",
+            "security circle"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "TDOT award list, p. 9",
+          "url": "https://www.tn.gov/content/dam/tn/tdot/local-programs/MMAG2024_AwardSummary.pdf",
+          "locator": "TDOT award list, p. 9",
+          "reviewed_sha256": "bc30bbb5e688d73041cac242b6993ee98353575d7a8636de998b321c75a8ba72",
+          "text_page": 9,
+          "grant_followup": true,
+          "terms": [
+            "mazy",
+            "security circle"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-tap-pedestrian-crossing-project",
+      "grant_id": "tap-pedestrian-crossing-project",
+      "title": "Follow up on TAP pedestrian-crossing project",
+      "question": "What records establish the scope, funds received, actual spending and delivery for TAP pedestrian-crossing project?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "pedestrian",
+            "crossing",
+            "tap"
+          ],
+          "alternate_terms": [
+            [
+              "pedestrian",
+              "71,037"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "pedestrian",
+            "crossing",
+            "tap"
+          ],
+          "alternate_terms": [
+            [
+              "pedestrian",
+              "71,037"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "City project description",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/transportation-alternatives-program-grant",
+          "locator": "City project description",
+          "grant_followup": true,
+          "terms": [
+            "pedestrian",
+            "crossing",
+            "tap"
+          ],
+          "alternate_terms": [
+            [
+              "pedestrian",
+              "71,037"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-pepper-branch-tourism-river-access",
+      "grant_id": "pepper-branch-tourism-river-access",
+      "title": "Follow up on Pepper Branch tourism/river access",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Pepper Branch tourism/river access?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "pepper branch"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "pepper branch"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Closeout, p. 51",
+          "url": "https://www.tn.gov/content/dam/tn/tourism/documents/enhancement-grant/TEG_Round4_CloseoutReports.pdf",
+          "locator": "Closeout, p. 51",
+          "text_page": 51,
+          "grant_followup": true,
+          "terms": [
+            "pepper branch"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-warren-county-health-department-at-three-star-mall",
+      "grant_id": "warren-county-health-department-at-three-star-mall",
+      "title": "Follow up on Warren County Health Department at Three Star Mall",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Warren County Health Department at Three Star Mall?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "health department",
+            "three star mall"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "health department",
+            "three star mall"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "County resolution, p. 84",
+          "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/b07814a7-902e-11ed-96ab-0050569183fa-bbc5af7e-aea9-4982-b011-491b2ef2e8e1-1678815736.pdf",
+          "locator": "County resolution, p. 84",
+          "reviewed_sha256": "7d687bd49d18e1560e874376ef835f2ef0293269f89fa54df8e6c58e092794b2",
+          "text_page": 84,
+          "grant_followup": true,
+          "terms": [
+            "health department",
+            "three star mall"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-mountain-view-industrial-park-north",
+      "grant_id": "mountain-view-industrial-park-north",
+      "title": "Follow up on Mountain View Industrial Park North",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Mountain View Industrial Park North?",
+      "owner": "Public funding records investigator",
+      "custodian": "Joint IDB finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "mountain view",
+            "north site"
+          ],
+          "alternate_terms": [
+            [
+              "north site",
+              "975,000"
+            ]
+          ]
+        },
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "mountain view",
+            "north site"
+          ],
+          "alternate_terms": [
+            [
+              "north site",
+              "975,000"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://tnecd.com/news/tnecd-announces-new-round-of-site-development-grants/",
+          "locator": "Grantor",
+          "reviewed_sha256": "36b6b7a4e1066d0438ffae9d30b392ce26748b2fe31f66c262e23afa7b992d00",
+          "grant_followup": true,
+          "terms": [
+            "mountain view",
+            "north site"
+          ],
+          "alternate_terms": [
+            [
+              "north site",
+              "975,000"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-brownfield-redevelopment",
+      "grant_id": "brownfield-redevelopment",
+      "title": "Follow up on Brownfield redevelopment",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Brownfield redevelopment?",
+      "owner": "Public funding records investigator",
+      "custodian": "Joint IDB finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "brownfield",
+            "joint industrial"
+          ],
+          "alternate_terms": [
+            [
+              "brownfield",
+              "depot bottom"
+            ]
+          ]
+        },
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "brownfield",
+            "joint industrial"
+          ],
+          "alternate_terms": [
+            [
+              "brownfield",
+              "depot bottom"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "IDB report",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260714.pdf?t=202607101736480",
+          "locator": "IDB report",
+          "reviewed_sha256": "37282794bba6d6a8399b935c0c8ad696b9648a460cb294dec3d837c84a444a0d",
+          "text_page": 9,
+          "grant_followup": true,
+          "terms": [
+            "brownfield",
+            "joint industrial"
+          ],
+          "alternate_terms": [
+            [
+              "brownfield",
+              "depot bottom"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-water-treatment-plant",
+      "grant_id": "water-treatment-plant",
+      "title": "Follow up on Water treatment plant",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Water treatment plant?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Utility District utility finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "district-board",
+          "title": "Warren County Utility District board meeting records",
+          "url": "https://wcudonline.com/board-of-commissioners/",
+          "link_terms": [
+            "agenda",
+            "minute",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county utility district",
+            "water treatment"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county utility district",
+            "water treatment"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State project sheet",
+          "url": "https://www.comptroller.tn.gov/content/dam/cot/tlda/documents/meeting-packets/2026/TLDABoardPacket2026.10.19.pdf",
+          "locator": "State project sheet",
+          "reviewed_sha256": "27f4fc8c56ab0771dd983d411357956feb337499bad6a62c8412b3073611eff3",
+          "text_page": 17,
+          "grant_followup": true,
+          "terms": [
+            "warren county utility district",
+            "water treatment"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-spencer-water-system-replacement",
+      "grant_id": "spencer-water-system-replacement",
+      "title": "Follow up on Spencer water system replacement",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Spencer water system replacement?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Utility District utility finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "district-board",
+          "title": "Warren County Utility District board meeting records",
+          "url": "https://wcudonline.com/board-of-commissioners/",
+          "link_terms": [
+            "agenda",
+            "minute",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "spencer",
+            "water system"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "spencer",
+            "water system"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "TDEC award",
+          "url": "https://www.tn.gov/environment/news/2023/12/12/191-2-million-water-infrastructure-investments.html",
+          "locator": "TDEC award",
+          "reviewed_sha256": "b116e9b62b06112fa98a3d07d9688ab0499ea36e6299735d3002cdcef257978c",
+          "grant_followup": true,
+          "terms": [
+            "spencer",
+            "water system"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-emergency-communications",
+      "grant_id": "emergency-communications",
+      "title": "Follow up on Emergency communications",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Emergency communications?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "emergency communications",
+            "warren county"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "emergency communications",
+            "warren county"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Award",
+          "url": "https://tnecd.com/news/governor-lee-and-deputy-governor-and-commissioner-mcwhorter-announce-44-communities-to-receive-community-development-block-grants/",
+          "locator": "Award",
+          "reviewed_sha256": "ed013229f4e2221d8204447413bccd4619d6d2efe25ba48619e17d4529f6b11b",
+          "grant_followup": true,
+          "terms": [
+            "emergency communications",
+            "warren county"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-threestar-community-hub",
+      "grant_id": "threestar-community-hub",
+      "title": "Follow up on ThreeStar community hub",
+      "question": "What records establish the scope, funds received, actual spending and delivery for ThreeStar community hub?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "threestar",
+            "community hub"
+          ],
+          "alternate_terms": [
+            [
+              "three star mall",
+              "250,000"
+            ]
+          ]
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "threestar",
+            "community hub"
+          ],
+          "alternate_terms": [
+            [
+              "three star mall",
+              "250,000"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "State award",
+          "url": "https://www.tn.gov/ecd/news/2025/10/2/governor-lee--commissioner-mcwhorter-award-threestar-grants-to-34-tennessee-recipients.html",
+          "locator": "State award",
+          "reviewed_sha256": "2527c5cbe0069acb91790b45dcb9744756e9379e4ddde593f2d30e31615ef469",
+          "grant_followup": true,
+          "terms": [
+            "threestar",
+            "community hub"
+          ],
+          "alternate_terms": [
+            [
+              "three star mall",
+              "250,000"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-connected-community-facilities",
+      "grant_id": "connected-community-facilities",
+      "title": "Follow up on Connected Community Facilities",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Connected Community Facilities?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "connected community facilities",
+            "warren"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "connected community facilities",
+            "warren"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State award",
+          "url": "https://www.tn.gov/ecd/rural-development/broadband-office/broadband-announcements0/2024/4/30/governor-lee--commissioner-mcwhorter-announce--163-million-in-funding-to-further-expand-broadband.html",
+          "locator": "State award",
+          "reviewed_sha256": "5e28ca1ab34854f53a86e4b245588f648ad103bb2d2ac76b10a845fcb2414b62",
+          "grant_followup": true,
+          "terms": [
+            "connected community facilities",
+            "warren"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-broadband-ready-communities",
+      "grant_id": "broadband-ready-communities",
+      "title": "Follow up on Broadband Ready Communities",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Broadband Ready Communities?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "broadband ready",
+            "warren county"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "broadband ready",
+            "warren county"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State award",
+          "url": "https://www.tn.gov/ecd/rural-development/broadband-office/broadband-announcements0/2024/4/30/governor-lee--commissioner-mcwhorter-announce--163-million-in-funding-to-further-expand-broadband.html",
+          "locator": "State award",
+          "reviewed_sha256": "5e28ca1ab34854f53a86e4b245588f648ad103bb2d2ac76b10a845fcb2414b62",
+          "grant_followup": true,
+          "terms": [
+            "broadband ready",
+            "warren county"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-workforce-impact-and-flexible-innovation",
+      "grant_id": "workforce-impact-and-flexible-innovation",
+      "title": "Follow up on Workforce Impact and Flexible Innovation",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Workforce Impact and Flexible Innovation?",
+      "owner": "Public funding records investigator",
+      "custodian": "TCAT McMinnville business office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "college-news",
+          "title": "TCAT McMinnville project and program updates",
+          "url": "https://tcatmcminnville.edu/news",
+          "grant_followup": true,
+          "terms": [
+            "workforce impact",
+            "mcminnville"
+          ],
+          "alternate_terms": [
+            [
+              "flexible innovation",
+              "mcminnville"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "GIVE awards",
+          "url": "https://www.tn.gov/thec/news/2024/8/28/give.html",
+          "locator": "GIVE awards",
+          "reviewed_sha256": "31b4e2113f2acd8f414a3ea704d0ce6957183090c3958ef3cc759838a93e05c2",
+          "grant_followup": true,
+          "terms": [
+            "workforce impact",
+            "mcminnville"
+          ],
+          "alternate_terms": [
+            [
+              "flexible innovation",
+              "mcminnville"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-rural-health-care-workforce-grant",
+      "grant_id": "rural-health-care-workforce-grant",
+      "title": "Follow up on Rural Health Care workforce grant",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Rural Health Care workforce grant?",
+      "owner": "Public funding records investigator",
+      "custodian": "TCAT McMinnville business office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "college-news",
+          "title": "TCAT McMinnville project and program updates",
+          "url": "https://tcatmcminnville.edu/news",
+          "grant_followup": true,
+          "terms": [
+            "health",
+            "workforce",
+            "tcat mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Rural health awards",
+          "url": "https://www.tn.gov/thec/news/2025/5/21/rural-health-care-grant-recipients.html",
+          "locator": "Rural health awards",
+          "reviewed_sha256": "0ff93c6b05cf98ebea442e2af86b05506eae9145819693eecdb52efb210ba587",
+          "grant_followup": true,
+          "terms": [
+            "health",
+            "workforce",
+            "tcat mcminnville"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-historic-roof-restoration",
+      "grant_id": "historic-roof-restoration",
+      "title": "Follow up on Historic roof restoration",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Historic roof restoration?",
+      "owner": "Public funding records investigator",
+      "custodian": "First Presbyterian Church–McMinnville and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "first presbyterian",
+            "roof"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "first presbyterian",
+            "roof"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://www.tn.gov/historicalcommission/news/2026/8/11/hpf.html",
+          "locator": "Grantor",
+          "reviewed_sha256": "8584184802c1346bbc19827cb051e1c4d747f920e87ff5bdde78e401d9f3ec32",
+          "grant_followup": true,
+          "terms": [
+            "first presbyterian",
+            "roof"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-downtown-historic-mural",
+      "grant_id": "downtown-historic-mural",
+      "title": "Follow up on Downtown historic mural",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Downtown historic mural?",
+      "owner": "Public funding records investigator",
+      "custodian": "Main Street McMinnville and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "morford",
+            "mural"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "morford",
+            "mural"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Main Street McMinnville · June 5, 2025 mural report",
+          "url": "https://www.locable.com/connections/26604-main-street-mcminnville/posts/2025/6/5/19488/a-new-mural-in-downtown-mcminnville-celebrates-our-past-and-paints-a-bright-future/",
+          "locator": "Main Street McMinnville · June 5, 2025 mural report",
+          "reviewed_sha256": "6f10265c88d9f76a19472ffbf4420c07876e44b067522b7fff213435e8b5bf47",
+          "grant_followup": true,
+          "terms": [
+            "morford",
+            "mural"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-diabetes-care-expansion",
+      "grant_id": "diabetes-care-expansion",
+      "title": "Follow up on Diabetes care expansion",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Diabetes care expansion?",
+      "owner": "Public funding records investigator",
+      "custodian": "Family Care Wellness, McMinnville and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "family care wellness",
+            "diabetes"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "family care wellness",
+            "diabetes"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://news.uthsc.edu/tennessee-rural-health-care-center-of-excellence-announces-1-75-million-in-grant-awards/",
+          "locator": "Grantor",
+          "reviewed_sha256": "3bb0b4dcbb6dbb928ea962405800beafe9865f440bfbe4bac3a4a3f6d1c29743",
+          "grant_followup": true,
+          "terms": [
+            "family care wellness",
+            "diabetes"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-medically-tailored-meals",
+      "grant_id": "medically-tailored-meals",
+      "title": "Follow up on Medically tailored meals",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Medically tailored meals?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Home Delivery Meals and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "home delivery meals",
+            "ascension"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "home delivery meals",
+            "ascension"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://about.ascension.org/news/2026/08/ascension-saint-thomas-awards-250000-in-community-catalyst-grants-to-support-upper-cumberland-organizations",
+          "locator": "Grantor",
+          "reviewed_sha256": "8b54e4a6f4d94923a7d1d2e5d7a36827a699705d22bff7ae40189b2b88da53d3",
+          "grant_followup": true,
+          "terms": [
+            "home delivery meals",
+            "ascension"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-senior-center-award-2024",
+      "grant_id": "senior-center-award-2024",
+      "title": "Follow up on Senior center award · 2024",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Senior center award · 2024?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville–Warren County Senior Center and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "senior center",
+            "mcminnville",
+            "2024"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "senior center",
+            "mcminnville",
+            "2024"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "2024",
+          "url": "https://www.tn.gov/disability-and-aging/news/2024/9/12/dda-awards--3-million-in-grant-funding-to-72-senior-centers.html",
+          "locator": "2024",
+          "reviewed_sha256": "31d6e2447350a5704d5196f2d74fd9230083a6542ac728be06b7a841e0b14207",
+          "grant_followup": true,
+          "terms": [
+            "senior center",
+            "mcminnville",
+            "2024"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-senior-center-award-2026",
+      "grant_id": "senior-center-award-2026",
+      "title": "Follow up on Senior center award · 2026",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Senior center award · 2026?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville–Warren County Senior Center and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "senior center",
+            "mcminnville",
+            "2026"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "senior center",
+            "mcminnville",
+            "2026"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "2026",
+          "url": "https://www.tn.gov/disability-and-aging/news/2026/9/23/-5-million-dollars-awarded-to-senior-centers-across-tennessee.html",
+          "locator": "2026",
+          "reviewed_sha256": "ccae71875f0c340f74353bafe28d340c29b9b2a1cced1bd79fb642a889311da8",
+          "grant_followup": true,
+          "terms": [
+            "senior center",
+            "mcminnville",
+            "2026"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-cardwell-mountain-archaeological-park",
+      "grant_id": "cardwell-mountain-archaeological-park",
+      "title": "Follow up on Cardwell Mountain archaeological park",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Cardwell Mountain archaeological park?",
+      "owner": "Public funding records investigator",
+      "custodian": "State capital appropriation and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "cardwell mountain"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "cardwell mountain"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State Building Commission, p. 57",
+          "url": "https://www.tn.gov/content/dam/tn/statearchitect/agenda-minutes/JulySBC24.pdf",
+          "locator": "State Building Commission, p. 57",
+          "reviewed_sha256": "b059bb88003fbebbd107da077a70da6297db26d1aa4f52d6fbd85bb6d0d3378a",
+          "text_page": 57,
+          "grant_followup": true,
+          "terms": [
+            "cardwell mountain"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-warren-county-memorial-airport-rnc",
+      "grant_id": "warren-county-memorial-airport-rnc",
+      "title": "Follow up on Warren County Memorial Airport (RNC)",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Warren County Memorial Airport (RNC)?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Memorial Airport (RNC) finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county memorial airport"
+          ],
+          "alternate_terms": [
+            [
+              "runway 05",
+              "warren"
+            ]
+          ]
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county memorial airport"
+          ],
+          "alternate_terms": [
+            [
+              "runway 05",
+              "warren"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "FAA FY25",
+          "url": "https://www.faa.gov/iija/aig/allocations/FY25_AIG_Allocations_2-14-2025.pdf",
+          "locator": "FAA FY25",
+          "text_page": 81,
+          "grant_followup": true,
+          "terms": [
+            "warren county memorial airport"
+          ],
+          "alternate_terms": [
+            [
+              "runway 05",
+              "warren"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-911-district-formula-operating-allocation",
+      "grant_id": "911-district-formula-operating-allocation",
+      "title": "Follow up on 911 district formula operating allocation",
+      "question": "What records establish the scope, funds received, actual spending and delivery for 911 district formula operating allocation?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Emergency Communications District finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "emergency communications district",
+            "base funding"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "emergency communications district",
+            "base funding"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State base funding",
+          "url": "https://www.tn.gov/commerce/e911/district-resources/ecd-management-information/base-funding.html",
+          "locator": "State base funding",
+          "reviewed_sha256": "d6343c1f5ac2a69960b1017cb8883b1de6d3102ecfbdaaebc34c922a80a297ee",
+          "grant_followup": true,
+          "terms": [
+            "emergency communications district",
+            "base funding"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-county-and-school-grant-expenditures",
+      "grant_id": "county-and-school-grant-expenditures",
+      "title": "Follow up on County and school grant expenditures",
+      "question": "What records establish the scope, funds received, actual spending and delivery for County and school grant expenditures?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County and schools finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "schedule of expenditures"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "schedule of expenditures"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "FY25 audit, pp. 196–198",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf",
+          "locator": "FY25 audit, pp. 196–198",
+          "reviewed_sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "text_page": 196,
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "schedule of expenditures"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-local-public-appropriations",
+      "grant_id": "local-public-appropriations",
+      "title": "Follow up on Local public appropriations",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Local public appropriations?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County appropriations to local organizations finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "magness memorial library",
+            "appropriation"
+          ],
+          "alternate_terms": [
+            [
+              "rescue squad",
+              "28,500"
+            ]
+          ]
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "magness memorial library",
+            "appropriation"
+          ],
+          "alternate_terms": [
+            [
+              "rescue squad",
+              "28,500"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "County packet, p. 82",
+          "url": "https://cms3.revize.com/revize/warrencounty/June%2023%2C%202025%20-%20Agenda.pdf",
+          "locator": "County packet, p. 82",
+          "reviewed_sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "text_page": 82,
+          "grant_followup": true,
+          "terms": [
+            "magness memorial library",
+            "appropriation"
+          ],
+          "alternate_terms": [
+            [
+              "rescue squad",
+              "28,500"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-statewide-program-spending-in-warren",
+      "grant_id": "statewide-program-spending-in-warren",
+      "title": "Follow up on Statewide-program spending in Warren",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Statewide-program spending in Warren?",
+      "owner": "Public funding records investigator",
+      "custodian": "Multiple local recipients finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "tourism marketing"
+          ],
+          "alternate_terms": [
+            [
+              "warren county",
+              "bridge grants"
+            ]
+          ]
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "tourism marketing"
+          ],
+          "alternate_terms": [
+            [
+              "warren county",
+              "bridge grants"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "Legislative profile, p. 8",
+          "url": "https://capitol.tn.gov/Archives/Joint/staff/budget-analysis/county-reports/counties25-26/Warren.pdf",
+          "locator": "Legislative profile, p. 8",
+          "reviewed_sha256": "e873bc5c4d86b8a619c57d3cd3fa697c0367040cc700ca614ea6ef27f5dce827",
+          "text_page": 8,
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "tourism marketing"
+          ],
+          "alternate_terms": [
+            [
+              "warren county",
+              "bridge grants"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-linden-site-due-diligence",
+      "grant_id": "linden-site-due-diligence",
+      "title": "Follow up on Linden Site due diligence",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Linden Site due diligence?",
+      "owner": "Public funding records investigator",
+      "custodian": "Joint IDB finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "linden",
+            "site development"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "linden",
+            "site development"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor",
+          "url": "https://www.tn.gov/ecd/news/2024/6/18/governor-lee--commissioner-mcwhorter-announce-15-new-site-development-grant-recipients.html",
+          "locator": "Grantor",
+          "reviewed_sha256": "aaeda9ac9bbd7a6c7a7cda1af3b9919061a0fdc351fa0012416d1962f41c45a6",
+          "grant_followup": true,
+          "terms": [
+            "linden",
+            "site development"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-opioid-abatement-trust-distribution",
+      "grant_id": "opioid-abatement-trust-distribution",
+      "title": "Follow up on Opioid abatement trust distribution",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Opioid abatement trust distribution?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "opioid abatement"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "opioid abatement"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State payment file",
+          "url": "https://www.tn.gov/content/dam/tn/oac/documents/2026_Opioid_Abatement_Trust_Funds_County_Payment.pdf",
+          "locator": "State payment file",
+          "reviewed_sha256": "f1023c95c4e74f688eaadb3f6601e212e009a8b5628e1f381b5a7043b2906525",
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "opioid abatement"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-stronger-connections",
+      "grant_id": "stronger-connections",
+      "title": "Follow up on Stronger Connections",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Stronger Connections?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Schools business office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County Schools meeting records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "link_terms": [
+            "regular",
+            "board"
+          ],
+          "minimum_meeting": 778205,
+          "grant_followup": true,
+          "terms": [
+            "stronger connections",
+            "warren county"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "stronger connections",
+            "warren county"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "TDOE source, p. 7",
+          "url": "https://eplan.tn.gov/documentlibrary/ViewDocument.aspx?DocumentKey=2272121&inline=true",
+          "locator": "TDOE source, p. 7",
+          "reviewed_sha256": "4dfbe8a377a6d5ba80a5b8bc43d179fad6a7c5d221e2234e233e193466090119",
+          "grant_followup": true,
+          "terms": [
+            "stronger connections",
+            "warren county"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-dui-prosecution",
+      "grant_id": "dui-prosecution",
+      "title": "Follow up on DUI prosecution",
+      "question": "What records establish the scope, funds received, actual spending and delivery for DUI prosecution?",
+      "owner": "Public funding records investigator",
+      "custodian": "31st Judicial District and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "31st",
+            "dui"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "31st",
+            "dui"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "THSO award list, p. 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf",
+          "locator": "THSO award list, p. 10",
+          "reviewed_sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa",
+          "text_page": 10,
+          "grant_followup": true,
+          "terms": [
+            "31st",
+            "dui"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-rescue-equipment-warren-county",
+      "grant_id": "rescue-equipment-warren-county",
+      "title": "Follow up on Rescue equipment · Warren County",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Rescue equipment · Warren County?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "rescue squad grant program"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "rescue squad grant program"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor list",
+          "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/rs-awardees.html",
+          "locator": "Grantor list",
+          "grant_followup": true,
+          "terms": [
+            "warren county",
+            "rescue squad grant program"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-rescue-equipment-warren-county-emergency-rescue-squad-inc",
+      "grant_id": "rescue-equipment-warren-county-emergency-rescue-squad-inc",
+      "title": "Follow up on Rescue equipment · Warren County Emergency & Rescue Squad Inc.",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Rescue equipment · Warren County Emergency & Rescue Squad Inc.?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Emergency & Rescue Squad Inc. and the grant administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county emergency",
+            "rescue squad"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county emergency",
+            "rescue squad"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Grantor list",
+          "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/rs-awardees.html",
+          "locator": "Grantor list",
+          "grant_followup": true,
+          "terms": [
+            "warren county emergency",
+            "rescue squad"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-school-uplift-energy-efficiency-grant",
+      "grant_id": "school-uplift-energy-efficiency-grant",
+      "title": "Follow up on School Uplift energy-efficiency grant",
+      "question": "What records establish the scope, funds received, actual spending and delivery for School Uplift energy-efficiency grant?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Schools, West Elementary School business office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County Schools meeting records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "link_terms": [
+            "regular",
+            "board"
+          ],
+          "minimum_meeting": 778205,
+          "grant_followup": true,
+          "terms": [
+            "west elementary",
+            "uplift"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "west elementary",
+            "uplift"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "McMinnville Electric System",
+          "url": "https://www.mesystem.net/news-releases/mcminnville-electric-system-partners-with-tva-to-award-10000-grant-to-west-elementary-school-through-school-uplift-program/",
+          "locator": "McMinnville Electric System",
+          "reviewed_sha256": "fb067598485b733a0d3a2f0721940bd7225975a58c98f913f32ad4f075dd126b",
+          "grant_followup": true,
+          "terms": [
+            "west elementary",
+            "uplift"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-community-champions-rocket-park-playground",
+      "grant_id": "community-champions-rocket-park-playground",
+      "title": "Follow up on Community Champions Rocket Park playground",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Community Champions Rocket Park playground?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "rocket park",
+            "gametime"
+          ],
+          "alternate_terms": [
+            [
+              "rocket park",
+              "community champions"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "rocket park",
+            "gametime"
+          ],
+          "alternate_terms": [
+            [
+              "rocket park",
+              "community champions"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "title": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-champions-playground-grant-2024",
+          "locator": "City project",
+          "reviewed_sha256": "69d962a65339fe994f8f191f5639b68999a41f1c5c9ea87b44c8e3eb47ebfca9",
+          "grant_followup": true,
+          "terms": [
+            "rocket park",
+            "gametime"
+          ],
+          "alternate_terms": [
+            [
+              "rocket park",
+              "community champions"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-bluecross-playground-and-splash-pad",
+      "grant_id": "bluecross-playground-and-splash-pad",
+      "title": "Follow up on BlueCross playground and splash pad",
+      "question": "What records establish the scope, funds received, actual spending and delivery for BlueCross playground and splash pad?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "bluecross",
+            "playground"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "bluecross",
+            "playground"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City project",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/bluecross-blueshield-grant-2024",
+          "locator": "City project",
+          "reviewed_sha256": "be473ffd17d611651baad3721f2b9d018c5e73d26233fa556b37d4c8e562413c",
+          "grant_followup": true,
+          "terms": [
+            "bluecross",
+            "playground"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-nursery-heritage-alley",
+      "grant_id": "nursery-heritage-alley",
+      "title": "Follow up on Nursery Heritage alley",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Nursery Heritage alley?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "nursery heritage"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "nursery heritage"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Nursery alley",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/honoring-our-roots-the-warren-county-nursery-heritage-project",
+          "locator": "Nursery alley",
+          "reviewed_sha256": "5ef3b38b50c33b6bd0fd9e2f868d3f034eca8a618c535c31fd32faaa7689ca20",
+          "grant_followup": true,
+          "terms": [
+            "nursery heritage"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-park-theater-mural-proposal",
+      "grant_id": "park-theater-mural-proposal",
+      "title": "Follow up on Park Theater mural proposal",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Park Theater mural proposal?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "park theater",
+            "mural"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "park theater",
+            "mural"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "Park Theater",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/park-theater-mural-selfie-wall-project",
+          "locator": "Park Theater",
+          "reviewed_sha256": "a6d6b94e0cad0d2f22e1ad4513381351e8a7ce05819c51a47e8ead32de427742",
+          "grant_followup": true,
+          "terms": [
+            "park theater",
+            "mural"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-levitt-amp-fall-series",
+      "grant_id": "levitt-amp-fall-series",
+      "title": "Follow up on Levitt AMP fall series",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Levitt AMP fall series?",
+      "owner": "Public funding records investigator",
+      "custodian": "Local series organizers or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "levitt amp",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "levitt amp",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "State series",
+          "url": "https://tnecd.com/news/tennessee-entertainment-commission-announces-outdoor-concert-dates-for-levitt-amp-music-series/",
+          "locator": "State series",
+          "reviewed_sha256": "80b4c926ad87f9b26f889c1d562bcfc00c203e396dd4f4862f1daa33e631f61e",
+          "grant_followup": true,
+          "terms": [
+            "levitt amp",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-fy26-tourism-and-marketing-fund",
+      "grant_id": "fy26-tourism-and-marketing-fund",
+      "title": "Follow up on FY26 Tourism and Marketing fund",
+      "question": "What records establish the scope, funds received, actual spending and delivery for FY26 Tourism and Marketing fund?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "tourism enhancement",
+            "reimbursement"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "tourism enhancement",
+            "reimbursement"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City amendment memo, pp. 5–6",
+          "url": "https://cms2.revize.com/revize/mcminnville/05%2026%202026%20BoMA%20Packet.pdf?t=202605221619070",
+          "locator": "City amendment memo, pp. 5–6",
+          "reviewed_sha256": "18cdda576838afd3ffd5a7a370fc4dda23640296d1746729337555bf98337b45",
+          "text_page": 6,
+          "grant_followup": true,
+          "terms": [
+            "tourism enhancement",
+            "reimbursement"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-fema-firefighter-assistance-lead",
+      "grant_id": "fema-firefighter-assistance-lead",
+      "title": "Follow up on FEMA firefighter assistance lead",
+      "question": "What records establish the scope, funds received, actual spending and delivery for FEMA firefighter assistance lead?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "emw2024fg01811"
+          ],
+          "alternate_terms": [
+            [
+              "emw-2024-fg-01811"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "emw2024fg01811"
+          ],
+          "alternate_terms": [
+            [
+              "emw-2024-fg-01811"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-project-safe-neighborhoods-subaward-lead",
+      "grant_id": "project-safe-neighborhoods-subaward-lead",
+      "title": "Follow up on Project Safe Neighborhoods subaward lead",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Project Safe Neighborhoods subaward lead?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "15pbja23gg02502gunp"
+          ],
+          "alternate_terms": [
+            [
+              "project safe neighborhoods",
+              "mcminnville"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "15pbja23gg02502gunp"
+          ],
+          "alternate_terms": [
+            [
+              "project safe neighborhoods",
+              "mcminnville"
+            ]
+          ]
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-other-federal-city-identity-leads",
+      "grant_id": "other-federal-city-identity-leads",
+      "title": "Follow up on Other federal city identity leads",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Other federal city identity leads?",
+      "owner": "Public funding records investigator",
+      "custodian": "City of McMinnville or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "mcminnville",
+            "community facilities",
+            "usda"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "mcminnville",
+            "community facilities",
+            "usda"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-school-teletherapy",
+      "grant_id": "school-teletherapy",
+      "title": "Follow up on School teletherapy",
+      "question": "What records establish the scope, funds received, actual spending and delivery for School teletherapy?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Schools or the program administrator",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "school-board",
+          "title": "Warren County Schools meeting records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "link_terms": [
+            "regular",
+            "board"
+          ],
+          "minimum_meeting": 778205,
+          "grant_followup": true,
+          "terms": [
+            "teletherapy",
+            "warren"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "teletherapy",
+            "warren"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-safe-communities-outreach",
+      "grant_id": "safe-communities-outreach",
+      "title": "Follow up on Safe Communities outreach",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Safe Communities outreach?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Finance and the project department",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "safe communities",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "safe communities",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "THSO · FFY2026 awards, Warren County rows, PDF page 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf",
+          "locator": "THSO · FFY2026 awards, Warren County rows, PDF page 10",
+          "reviewed_sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa",
+          "text_page": 10,
+          "grant_followup": true,
+          "terms": [
+            "safe communities",
+            "mcminnville"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-sheriffs-traffic-enforcement",
+      "grant_id": "sheriffs-traffic-enforcement",
+      "title": "Follow up on Sheriff’s traffic enforcement",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Sheriff’s traffic enforcement?",
+      "owner": "Public funding records investigator",
+      "custodian": "Warren County Sheriff’s Department finance office",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "link_terms": [
+            "minutes",
+            "agenda",
+            "packet"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county sheriff",
+            "traffic services"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "county-finance",
+          "title": "County Finance reports and schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "link_terms": [
+            "audit",
+            "report",
+            "budget",
+            "register"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "warren county sheriff",
+            "traffic services"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "THSO · FFY2026 awards, Warren County rows, PDF page 10",
+          "url": "https://tntrafficsafety.org/sites/default/files/2025-08/FFY_2026_THSO_Grant_Awards.pdf",
+          "locator": "THSO · FFY2026 awards, Warren County rows, PDF page 10",
+          "reviewed_sha256": "3dcca0fa5c726209419ffbf4ae0e4336ec528532973bd4ad6c3e846dbc3839fa",
+          "text_page": 10,
+          "grant_followup": true,
+          "terms": [
+            "warren county sheriff",
+            "traffic services"
+          ],
+          "alternate_terms": []
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "grant-court-square-to-riverfront-park-walk",
+      "grant_id": "court-square-to-riverfront-park-walk",
+      "title": "Follow up on Court Square to Riverfront Park walk",
+      "question": "What records establish the scope, funds received, actual spending and delivery for Court Square to Riverfront Park walk?",
+      "owner": "Public funding records investigator",
+      "custodian": "McMinnville Parks & Recreation and Public Works",
+      "evidence_standard": "Match the recipient, award identifier, period and scope to a signed agreement or amendment. Verify money received against a draw or deposit, spending against paid invoices and the project ledger, and work against dated inspections, service records or grantor acceptance. Record each unresolved field separately.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "court square",
+            "riverfront park"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "court square",
+            "riverfront park"
+          ],
+          "alternate_terms": []
+        },
+        {
+          "id": "project-record",
+          "title": "City greenway concept, PDF p. 56",
+          "url": "https://cms2.revize.com/revize/mcminnville/09.06.2022_McMinnville%20Parks%20%26%20Recreation%20%20Final%20Draft.pdf",
+          "locator": "City greenway concept, PDF p. 56",
+          "text_page": 56,
+          "grant_followup": true,
+          "terms": [
+            "court square",
+            "riverfront park"
+          ],
+          "alternate_terms": []
         }
       ],
       "evidence": []

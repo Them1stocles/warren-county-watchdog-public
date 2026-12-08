@@ -29,7 +29,19 @@
         }
       },
       "office": "McMinnville Parks & Recreation and City Finance",
-      "task_id": "grant-bigbee"
+      "task_id": "grant-bigbee",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "Rocket Park, Sally’s Alley and Hobbs Park on the Bigbee River Trail."
+        }
+      },
+      "tracking_terms": [
+        [
+          "bigbee"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/connecting-mcminnville-enhancing-the-bigbee-river-trail-linear-parks-with-the-rtp-grant"
     },
     {
       "id": "hart-river-safety-and-wayfinding",
@@ -59,7 +71,23 @@
         }
       },
       "office": "McMinnville Parks & Recreation and City Finance",
-      "task_id": "grant-hart"
+      "task_id": "grant-hart",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "About 65 miles along the Collins, Barren Fork and Caney Fork rivers."
+        }
+      },
+      "tracking_terms": [
+        [
+          "healthy active rural",
+          "waterway"
+        ],
+        [
+          "hart",
+          "river"
+        ]
+      ]
     },
     {
       "id": "city-sewer-system-improvements",
@@ -69,22 +97,105 @@
       "group": "City",
       "kind": "Grant",
       "amount": "$1,000,000",
-      "summary": "Tennessee announced a $1 million Community Development Block Grant on December 7. The announcement gives the city and purpose. Obtain the executed agreement, streets covered, local match, construction schedule, draws and inspection.",
+      "summary": "At the January hearing the city considered another phase of sewer repairs near Riverfront. February minutes list resolution 2026-13 authorizing an application. Tennessee announced the award on December 7. The March closeout hearing and contract 16185 belong to the earlier 2023 grant.",
       "sources": [
         {
           "label": "TNECD · December 7 award table, City of McMinnville row",
           "url": "https://tnecd.com/news/tnecd-announces-45-communities-to-receive-community-development-block-grants/",
           "sha256": "0d9f4b7ebc671df306a38d69e8a1bc7943283ff023ba7c271f5267fcf799854c"
+        },
+        {
+          "label": "City CDBG hearing · January 13, page 1, proposed service area",
+          "url": "https://www.mcminnvilletn.gov/2026%20CDBG%20Public%20Meeting%201-13-26.pdf?t=202601200927410#page=1",
+          "sha256": "6364963cbb132113e35bd1b9c30768ebab41650ca4ed36b28074ba51402380bc"
+        },
+        {
+          "label": "February 10 city minutes · consent agenda, resolution 2026-13",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2002%2010%202026.docx?t=202603061355340",
+          "sha256": "7ed7311ddf350c84bb49508dd6ad31207f5415dbca0b7d1e913c1ef1363bb0a5"
+        },
+        {
+          "label": "Earlier city sewer grant · 2023 award and street list",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-development-block-grant-2023"
+        },
+        {
+          "label": "City Finance reports · index checked December 8",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e"
+        },
+        {
+          "label": "City bids and proposals · index checked December 8",
+          "url": "https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php",
+          "sha256": "2c8860b9f47d8504d628a179a5fc4875db36ee67e419e26b2bf30815b2b3dfb1"
+        },
+        {
+          "label": "Older project · bid tab, ECD contract 16185, page 4",
+          "url": "https://cms2.revize.com/revize/mcminnville/Water%20%26%20Sewer%20committee%20packet.pdf#page=4",
+          "sha256": "ed88edfe2a8dea2eab088dea906bb9fb90ed6978f7e569ae9f0856ad5abe3c2c"
+        },
+        {
+          "label": "March 9 hearing notice · closeout of 2023 CDBG",
+          "url": "https://www.mcminnvilletn.gov/Public%20Hearing%203.9.2026.docx?t=202602241319340",
+          "sha256": "790b290095fdf65c216f2c320154410f4a5ebb9492f00e34311bbb8476885b32"
         }
       ],
       "proof": {
         "award": {
           "source": 0,
-          "note": "Recipient or grantor record identifies this award."
+          "note": "Tennessee’s December 7, 2026 CDBG table lists $1 million for McMinnville sewer system improvements."
         }
       },
       "office": "McMinnville Water & Sewer and City Finance",
-      "task_id": "grant-sewer"
+      "task_id": "grant-sewer",
+      "tracking_terms": [
+        [
+          "cdbg",
+          "sewer",
+          "2026"
+        ],
+        [
+          "community development block grant",
+          "sewer",
+          "2026"
+        ],
+        [
+          "sewer system improvements",
+          "1,000,000"
+        ],
+        [
+          "sewer",
+          "grundy",
+          "van buren"
+        ],
+        [
+          "riverfront",
+          "sewer",
+          "bluff"
+        ],
+        [
+          "cdbg",
+          "resolution",
+          "2026-13"
+        ]
+      ],
+      "progress": {
+        "area": {
+          "text": "Proposed in January: the walkway near Riverfront and Grundy, Van Buren and Bluff streets. The signed 2026 project map is still needed to confirm which blocks are covered.",
+          "source": 1
+        },
+        "received": {
+          "text": "Amount unverified. The December 7 state announcement awards $1 million. A dated transfer matched to the city’s grant account would show how much arrived.",
+          "source": 0
+        },
+        "spent": {
+          "text": "Amount unverified. We still need the city project ledger and paid invoices tied to this award.",
+          "source": 4
+        },
+        "work": {
+          "text": "Construction progress unverified. A dated engineer’s report or inspection matched to the 2026 award would establish the work completed.",
+          "source": 5
+        }
+      }
     },
     {
       "id": "city-fire-emt-training-and-overtime",
@@ -108,7 +219,14 @@
       ],
       "proof": {},
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-city-fire-emt-training-and-overtime",
+      "tracking_terms": [
+        [
+          "emt",
+          "training",
+          "fire"
+        ]
+      ]
     },
     {
       "id": "morrison-street-brownfield-assessments",
@@ -132,7 +250,17 @@
       ],
       "proof": {},
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-morrison-street-brownfield-assessments",
+      "tracking_terms": [
+        [
+          "morrison",
+          "brownfield"
+        ],
+        [
+          "shale-moore",
+          "assessment"
+        ]
+      ]
     },
     {
       "id": "city-rescue-equipment",
@@ -162,7 +290,14 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-city-rescue-equipment",
+      "tracking_terms": [
+        [
+          "rescue",
+          "rope",
+          "fire"
+        ]
+      ]
     },
     {
       "id": "tennessee-america-250-round-1",
@@ -192,7 +327,13 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-tennessee-america-250-round-1",
+      "tracking_terms": [
+        [
+          "america 250",
+          "20,000"
+        ]
+      ]
     },
     {
       "id": "tennessee-america-250-round-2",
@@ -217,7 +358,13 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-tennessee-america-250-round-2",
+      "tracking_terms": [
+        [
+          "america 250",
+          "25,000"
+        ]
+      ]
     },
     {
       "id": "riverfront-park-adaptive-kayak-launch",
@@ -247,7 +394,23 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-riverfront-park-adaptive-kayak-launch",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Riverfront Park in McMinnville."
+        },
+        "work": {
+          "source": 1,
+          "text": "Installation was reported in November 2026. A signed acceptance record and final payment would verify delivery and cost."
+        }
+      },
+      "tracking_terms": [
+        [
+          "kayak",
+          "riverfront"
+        ]
+      ]
     },
     {
       "id": "mcminnville-police-traffic-enforcement",
@@ -272,7 +435,14 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-mcminnville-police-traffic-enforcement",
+      "tracking_terms": [
+        [
+          "traffic",
+          "45,000",
+          "police"
+        ]
+      ]
     },
     {
       "id": "city-drinking-water-plant-two-loan-tranches",
@@ -302,7 +472,16 @@
         }
       },
       "office": "City of McMinnville utility finance office",
-      "task_id": "grant-utilities"
+      "task_id": "grant-city-drinking-water-plant-two-loan-tranches",
+      "tracking_terms": [
+        [
+          "2024-270"
+        ],
+        [
+          "dw21",
+          "2024-270-01"
+        ]
+      ]
     },
     {
       "id": "city-broadband-ready-adoption",
@@ -331,7 +510,20 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-city-broadband-ready-adoption",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "The application names the Milner Center, Dottie West Park, the housing authority and Magness Library. The signed scope is still needed."
+        }
+      },
+      "tracking_terms": [
+        [
+          "broadband ready",
+          "mcminnville"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/broadband-ready-grant"
     },
     {
       "id": "rocket-park-improvements",
@@ -361,7 +553,23 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-rocket-park-improvements",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Rocket Park in McMinnville."
+        }
+      },
+      "tracking_terms": [
+        [
+          "rocket park",
+          "115,000"
+        ],
+        [
+          "rocket park",
+          "lprf"
+        ]
+      ]
     },
     {
       "id": "used-oil-program",
@@ -386,7 +594,13 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-used-oil-program",
+      "tracking_terms": [
+        [
+          "used oil"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/used-oil-grant"
     },
     {
       "id": "tennessee-urban-farm-and-forest",
@@ -410,7 +624,14 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-tennessee-urban-farm-and-forest",
+      "tracking_terms": [
+        [
+          "urban farm",
+          "forest"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/tennessee-urban-farm-and-forest-grant"
     },
     {
       "id": "earlier-city-sewer-enhancement-lindlocust-area",
@@ -445,7 +666,25 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-earlier-city-sewer-enhancement-lindlocust-area",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "The city lists Lind, Walnut, High and Locust for the earlier project."
+        }
+      },
+      "tracking_terms": [
+        [
+          "sewer",
+          "lind"
+        ],
+        [
+          "cdbg",
+          "walnut",
+          "locust"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-development-block-grant-2023"
     },
     {
       "id": "bobby-ray-wetland-park",
@@ -475,7 +714,20 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-bobby-ray-wetland-park",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "Near Calvin Street and Bobby Ray Elementary School."
+        }
+      },
+      "tracking_terms": [
+        [
+          "bobby ray",
+          "wetland"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/bobby-ray-wetland-park-project"
     },
     {
       "id": "potter-lane-wetland-rehabilitation",
@@ -504,7 +756,20 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-potter-lane-wetland-rehabilitation",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "The Potter Lane wetland project in McMinnville."
+        }
+      },
+      "tracking_terms": [
+        [
+          "potter lane",
+          "wetland"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2024-arp-stormwater-infrastructure-grant-potter-ln"
     },
     {
       "id": "downtown-facades-and-public-space",
@@ -534,7 +799,27 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-downtown"
+      "task_id": "grant-downtown",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "Downtown McMinnville. Individual properties must be matched to reimbursement records."
+        },
+        "work": {
+          "source": 1,
+          "text": "The local program reports façade work. Individual project acceptance and the final grant closeout are still needed."
+        }
+      },
+      "tracking_terms": [
+        [
+          "downtown improvement",
+          "facade"
+        ],
+        [
+          "downtown improvement",
+          "façade"
+        ]
+      ]
     },
     {
       "id": "city-drinking-water-infrastructure-arp",
@@ -564,7 +849,18 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-city-drinking-water-infrastructure-arp",
+      "tracking_terms": [
+        [
+          "water",
+          "2,515,822"
+        ],
+        [
+          "water",
+          "2,515,812"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/water-treatment-plant-upgrades"
     },
     {
       "id": "city-direct-federal-recovery-allocation",
@@ -593,7 +889,23 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-city-direct-federal-recovery-allocation",
+      "progress": {
+        "received": {
+          "source": 0,
+          "text": "The FY2022 audit says half the $4,085,448 allocation had arrived by June 30, 2022. Later receipts remain open."
+        }
+      },
+      "tracking_terms": [
+        [
+          "fiscal recovery",
+          "mcminnville"
+        ],
+        [
+          "arpa",
+          "4,085,448"
+        ]
+      ]
     },
     {
       "id": "multimodal-access-sr-56-to-locust",
@@ -622,7 +934,20 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-multimodal-access-sr-56-to-locust",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "The SR 56 to Locust Street project."
+        }
+      },
+      "tracking_terms": [
+        [
+          "locust",
+          "multimodal"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/multimodal-access-grant-2020"
     },
     {
       "id": "traffic-signalization-2020",
@@ -646,7 +971,14 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-traffic-signalization-2020",
+      "tracking_terms": [
+        [
+          "signal",
+          "898,072"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2020-traffic-signalization-grant"
     },
     {
       "id": "traffic-signalization-2017",
@@ -670,7 +1002,14 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-traffic-signalization-2017",
+      "tracking_terms": [
+        [
+          "signal",
+          "411,000"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/2017-traffic-signalization-grant"
     },
     {
       "id": "older-sewer-system-award",
@@ -695,7 +1034,23 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-older-sewer-system-award",
+      "progress": {
+        "spent": {
+          "source": 0,
+          "text": "The FY2022 audit reports $236,567 spent. The $130,206 receivable is an amount owed to the city."
+        }
+      },
+      "tracking_terms": [
+        [
+          "sewer",
+          "236,567"
+        ],
+        [
+          "sewer",
+          "130,206"
+        ]
+      ]
     },
     {
       "id": "multimodal-access-mazy-to-security-circle",
@@ -729,7 +1084,19 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-multimodal-access-mazy-to-security-circle",
+      "progress": {
+        "spent": {
+          "source": 1,
+          "text": "The city reported $351,112.94 spent before cancellation. Final net cost depends on reimbursement."
+        }
+      },
+      "tracking_terms": [
+        [
+          "mazy",
+          "security circle"
+        ]
+      ]
     },
     {
       "id": "tap-pedestrian-crossing-project",
@@ -762,7 +1129,25 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-tap-pedestrian-crossing-project",
+      "progress": {
+        "spent": {
+          "source": 1,
+          "text": "The city reported $71,037.15 spent. Final reimbursement and disposition are open."
+        }
+      },
+      "tracking_terms": [
+        [
+          "pedestrian",
+          "crossing",
+          "tap"
+        ],
+        [
+          "pedestrian",
+          "71,037"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/transportation-alternatives-program-grant"
     },
     {
       "id": "pepper-branch-tourism-river-access",
@@ -782,7 +1167,12 @@
       ],
       "proof": {},
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-pepper-branch-tourism-river-access",
+      "tracking_terms": [
+        [
+          "pepper branch"
+        ]
+      ]
     },
     {
       "id": "warren-county-health-department-at-three-star-mall",
@@ -817,7 +1207,23 @@
         }
       },
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-warren-county-health-department-at-three-star-mall",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Three Star Mall in McMinnville."
+        },
+        "spent": {
+          "source": 1,
+          "text": "$951,691 in the State Health Department Capital Projects Fund in FY2025. This covers one fiscal year."
+        }
+      },
+      "tracking_terms": [
+        [
+          "health department",
+          "three star mall"
+        ]
+      ]
     },
     {
       "id": "mountain-view-industrial-park-north",
@@ -847,7 +1253,27 @@
         }
       },
       "office": "Joint IDB finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-mountain-view-industrial-park-north",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "Mountain View Industrial Park’s North Site at Morrison."
+        },
+        "work": {
+          "source": 1,
+          "text": "The July 2026 IDB update described contracting underway. Installed sewer capacity still needs inspection records."
+        }
+      },
+      "tracking_terms": [
+        [
+          "mountain view",
+          "north site"
+        ],
+        [
+          "north site",
+          "975,000"
+        ]
+      ]
     },
     {
       "id": "brownfield-redevelopment",
@@ -876,7 +1302,17 @@
         }
       },
       "office": "Joint IDB finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-brownfield-redevelopment",
+      "tracking_terms": [
+        [
+          "brownfield",
+          "joint industrial"
+        ],
+        [
+          "brownfield",
+          "depot bottom"
+        ]
+      ]
     },
     {
       "id": "water-treatment-plant",
@@ -906,7 +1342,13 @@
         }
       },
       "office": "Warren County Utility District utility finance office",
-      "task_id": "grant-utilities"
+      "task_id": "grant-water-treatment-plant",
+      "tracking_terms": [
+        [
+          "warren county utility district",
+          "water treatment"
+        ]
+      ]
     },
     {
       "id": "spencer-water-system-replacement",
@@ -931,7 +1373,19 @@
         }
       },
       "office": "Warren County Utility District utility finance office",
-      "task_id": "grant-utilities"
+      "task_id": "grant-spencer-water-system-replacement",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "The Spencer water system. The project primarily serves Spencer."
+        }
+      },
+      "tracking_terms": [
+        [
+          "spencer",
+          "water system"
+        ]
+      ]
     },
     {
       "id": "emergency-communications",
@@ -961,7 +1415,19 @@
         }
       },
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-emergency-communications",
+      "progress": {
+        "work": {
+          "source": 1,
+          "text": "The county advertised for equipment bids in August 2026. Delivery and acceptance remain open."
+        }
+      },
+      "tracking_terms": [
+        [
+          "emergency communications",
+          "warren county"
+        ]
+      ]
     },
     {
       "id": "threestar-community-hub",
@@ -991,7 +1457,23 @@
         }
       },
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-threestar-community-hub",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "A proposed storefront at Three Star Mall."
+        }
+      },
+      "tracking_terms": [
+        [
+          "threestar",
+          "community hub"
+        ],
+        [
+          "three star mall",
+          "250,000"
+        ]
+      ]
     },
     {
       "id": "connected-community-facilities",
@@ -1021,7 +1503,19 @@
         }
       },
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-connected-community-facilities",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Three Star Mall community room."
+        }
+      },
+      "tracking_terms": [
+        [
+          "connected community facilities",
+          "warren"
+        ]
+      ]
     },
     {
       "id": "broadband-ready-communities",
@@ -1051,7 +1545,19 @@
         }
       },
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-broadband-ready-communities",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Three Star Mall community room."
+        }
+      },
+      "tracking_terms": [
+        [
+          "broadband ready",
+          "warren county"
+        ]
+      ]
     },
     {
       "id": "workforce-impact-and-flexible-innovation",
@@ -1076,7 +1582,17 @@
         }
       },
       "office": "TCAT McMinnville business office",
-      "task_id": "grant-schools"
+      "task_id": "grant-workforce-impact-and-flexible-innovation",
+      "tracking_terms": [
+        [
+          "workforce impact",
+          "mcminnville"
+        ],
+        [
+          "flexible innovation",
+          "mcminnville"
+        ]
+      ]
     },
     {
       "id": "rural-health-care-workforce-grant",
@@ -1101,7 +1617,14 @@
         }
       },
       "office": "TCAT McMinnville business office",
-      "task_id": "grant-schools"
+      "task_id": "grant-rural-health-care-workforce-grant",
+      "tracking_terms": [
+        [
+          "health",
+          "workforce",
+          "tcat mcminnville"
+        ]
+      ]
     },
     {
       "id": "historic-roof-restoration",
@@ -1126,7 +1649,13 @@
         }
       },
       "office": "First Presbyterian Church–McMinnville and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-historic-roof-restoration",
+      "tracking_terms": [
+        [
+          "first presbyterian",
+          "roof"
+        ]
+      ]
     },
     {
       "id": "downtown-historic-mural",
@@ -1155,7 +1684,19 @@
         }
       },
       "office": "Main Street McMinnville and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-downtown-historic-mural",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "East Morford Street, downtown McMinnville."
+        }
+      },
+      "tracking_terms": [
+        [
+          "morford",
+          "mural"
+        ]
+      ]
     },
     {
       "id": "diabetes-care-expansion",
@@ -1185,7 +1726,13 @@
         }
       },
       "office": "Family Care Wellness, McMinnville and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-diabetes-care-expansion",
+      "tracking_terms": [
+        [
+          "family care wellness",
+          "diabetes"
+        ]
+      ]
     },
     {
       "id": "medically-tailored-meals",
@@ -1210,7 +1757,13 @@
         }
       },
       "office": "Warren County Home Delivery Meals and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-medically-tailored-meals",
+      "tracking_terms": [
+        [
+          "home delivery meals",
+          "ascension"
+        ]
+      ]
     },
     {
       "id": "senior-center-award-2024",
@@ -1235,7 +1788,14 @@
         }
       },
       "office": "McMinnville–Warren County Senior Center and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-senior-center-award-2024",
+      "tracking_terms": [
+        [
+          "senior center",
+          "mcminnville",
+          "2024"
+        ]
+      ]
     },
     {
       "id": "senior-center-award-2026",
@@ -1260,7 +1820,14 @@
         }
       },
       "office": "McMinnville–Warren County Senior Center and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-senior-center-award-2026",
+      "tracking_terms": [
+        [
+          "senior center",
+          "mcminnville",
+          "2026"
+        ]
+      ]
     },
     {
       "id": "cardwell-mountain-archaeological-park",
@@ -1285,7 +1852,18 @@
       ],
       "proof": {},
       "office": "State capital appropriation and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-cardwell-mountain-archaeological-park",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Cardwell Mountain Archaeological Park."
+        }
+      },
+      "tracking_terms": [
+        [
+          "cardwell mountain"
+        ]
+      ]
     },
     {
       "id": "warren-county-memorial-airport-rnc",
@@ -1320,7 +1898,22 @@
       ],
       "proof": {},
       "office": "Warren County Memorial Airport (RNC) finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-warren-county-memorial-airport-rnc",
+      "progress": {
+        "area": {
+          "source": 3,
+          "text": "Warren County Memorial Airport. The county identifies a Runway 05 study."
+        }
+      },
+      "tracking_terms": [
+        [
+          "warren county memorial airport"
+        ],
+        [
+          "runway 05",
+          "warren"
+        ]
+      ]
     },
     {
       "id": "911-district-formula-operating-allocation",
@@ -1340,7 +1933,13 @@
       ],
       "proof": {},
       "office": "Warren County Emergency Communications District finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-911-district-formula-operating-allocation",
+      "tracking_terms": [
+        [
+          "emergency communications district",
+          "base funding"
+        ]
+      ]
     },
     {
       "id": "county-and-school-grant-expenditures",
@@ -1360,7 +1959,19 @@
       ],
       "proof": {},
       "office": "Warren County and schools finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-county-and-school-grant-expenditures",
+      "progress": {
+        "spent": {
+          "source": 0,
+          "text": "FY2025 audit totals: $14,446,293 federal and $5,294,114 state. The federal figure includes noncash school commodities."
+        }
+      },
+      "tracking_terms": [
+        [
+          "warren county",
+          "schedule of expenditures"
+        ]
+      ]
     },
     {
       "id": "local-public-appropriations",
@@ -1380,7 +1991,17 @@
       ],
       "proof": {},
       "office": "Warren County appropriations to local organizations finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-local-public-appropriations",
+      "tracking_terms": [
+        [
+          "magness memorial library",
+          "appropriation"
+        ],
+        [
+          "rescue squad",
+          "28,500"
+        ]
+      ]
     },
     {
       "id": "statewide-program-spending-in-warren",
@@ -1400,7 +2021,17 @@
       ],
       "proof": {},
       "office": "Multiple local recipients finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-statewide-program-spending-in-warren",
+      "tracking_terms": [
+        [
+          "warren county",
+          "tourism marketing"
+        ],
+        [
+          "warren county",
+          "bridge grants"
+        ]
+      ]
     },
     {
       "id": "linden-site-due-diligence",
@@ -1425,7 +2056,13 @@
         }
       },
       "office": "Joint IDB finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-linden-site-due-diligence",
+      "tracking_terms": [
+        [
+          "linden",
+          "site development"
+        ]
+      ]
     },
     {
       "id": "opioid-abatement-trust-distribution",
@@ -1450,7 +2087,19 @@
         }
       },
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-opioid-abatement-trust-distribution",
+      "progress": {
+        "received": {
+          "source": 0,
+          "text": "$113,473.66 distributed to Warren County in 2026."
+        }
+      },
+      "tracking_terms": [
+        [
+          "warren county",
+          "opioid abatement"
+        ]
+      ]
     },
     {
       "id": "stronger-connections",
@@ -1475,7 +2124,13 @@
         }
       },
       "office": "Warren County Schools business office",
-      "task_id": "grant-schools"
+      "task_id": "grant-stronger-connections",
+      "tracking_terms": [
+        [
+          "stronger connections",
+          "warren county"
+        ]
+      ]
     },
     {
       "id": "dui-prosecution",
@@ -1500,7 +2155,13 @@
         }
       },
       "office": "31st Judicial District and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-dui-prosecution",
+      "tracking_terms": [
+        [
+          "31st",
+          "dui"
+        ]
+      ]
     },
     {
       "id": "rescue-equipment-warren-county",
@@ -1520,7 +2181,13 @@
       ],
       "proof": {},
       "office": "Warren County finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-rescue-equipment-warren-county",
+      "tracking_terms": [
+        [
+          "warren county",
+          "rescue squad grant program"
+        ]
+      ]
     },
     {
       "id": "rescue-equipment-warren-county-emergency-rescue-squad-inc",
@@ -1540,7 +2207,13 @@
       ],
       "proof": {},
       "office": "Warren County Emergency & Rescue Squad Inc. and the grant administrator",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-rescue-equipment-warren-county-emergency-rescue-squad-inc",
+      "tracking_terms": [
+        [
+          "warren county emergency",
+          "rescue squad"
+        ]
+      ]
     },
     {
       "id": "school-uplift-energy-efficiency-grant",
@@ -1570,7 +2243,19 @@
         }
       },
       "office": "Warren County Schools, West Elementary School business office",
-      "task_id": "grant-schools"
+      "task_id": "grant-school-uplift-energy-efficiency-grant",
+      "progress": {
+        "area": {
+          "source": 1,
+          "text": "West Elementary School, Warren County."
+        }
+      },
+      "tracking_terms": [
+        [
+          "west elementary",
+          "uplift"
+        ]
+      ]
     },
     {
       "id": "community-champions-rocket-park-playground",
@@ -1590,7 +2275,24 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-community-champions-rocket-park-playground",
+      "progress": {
+        "area": {
+          "source": 0,
+          "text": "Proposed playground at Rocket Park."
+        }
+      },
+      "tracking_terms": [
+        [
+          "rocket park",
+          "gametime"
+        ],
+        [
+          "rocket park",
+          "community champions"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/community-champions-playground-grant-2024"
     },
     {
       "id": "bluecross-playground-and-splash-pad",
@@ -1610,7 +2312,14 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-bluecross-playground-and-splash-pad",
+      "tracking_terms": [
+        [
+          "bluecross",
+          "playground"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/bluecross-blueshield-grant-2024"
     },
     {
       "id": "nursery-heritage-alley",
@@ -1630,7 +2339,13 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-nursery-heritage-alley",
+      "tracking_terms": [
+        [
+          "nursery heritage"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/honoring-our-roots-the-warren-county-nursery-heritage-project"
     },
     {
       "id": "park-theater-mural-proposal",
@@ -1650,7 +2365,14 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-park-theater-mural-proposal",
+      "tracking_terms": [
+        [
+          "park theater",
+          "mural"
+        ]
+      ],
+      "tracking_source_url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/park-theater-mural-selfie-wall-project"
     },
     {
       "id": "levitt-amp-fall-series",
@@ -1675,7 +2397,13 @@
       ],
       "proof": {},
       "office": "Local series organizers or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-levitt-amp-fall-series",
+      "tracking_terms": [
+        [
+          "levitt amp",
+          "mcminnville"
+        ]
+      ]
     },
     {
       "id": "fy26-tourism-and-marketing-fund",
@@ -1695,7 +2423,13 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-fy26-tourism-and-marketing-fund",
+      "tracking_terms": [
+        [
+          "tourism enhancement",
+          "reimbursement"
+        ]
+      ]
     },
     {
       "id": "fema-firefighter-assistance-lead",
@@ -1714,7 +2448,15 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-fema-firefighter-assistance-lead",
+      "tracking_terms": [
+        [
+          "emw2024fg01811"
+        ],
+        [
+          "emw-2024-fg-01811"
+        ]
+      ]
     },
     {
       "id": "project-safe-neighborhoods-subaward-lead",
@@ -1733,7 +2475,16 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-project-safe-neighborhoods-subaward-lead",
+      "tracking_terms": [
+        [
+          "15pbja23gg02502gunp"
+        ],
+        [
+          "project safe neighborhoods",
+          "mcminnville"
+        ]
+      ]
     },
     {
       "id": "other-federal-city-identity-leads",
@@ -1756,7 +2507,14 @@
       ],
       "proof": {},
       "office": "City of McMinnville or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-other-federal-city-identity-leads",
+      "tracking_terms": [
+        [
+          "mcminnville",
+          "community facilities",
+          "usda"
+        ]
+      ]
     },
     {
       "id": "school-teletherapy",
@@ -1775,7 +2533,13 @@
       ],
       "proof": {},
       "office": "Warren County Schools or the program administrator",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-school-teletherapy",
+      "tracking_terms": [
+        [
+          "teletherapy",
+          "warren"
+        ]
+      ]
     },
     {
       "id": "safe-communities-outreach",
@@ -1800,7 +2564,13 @@
         }
       },
       "office": "McMinnville Finance and the project department",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-safe-communities-outreach",
+      "tracking_terms": [
+        [
+          "safe communities",
+          "mcminnville"
+        ]
+      ]
     },
     {
       "id": "sheriffs-traffic-enforcement",
@@ -1825,7 +2595,13 @@
         }
       },
       "office": "Warren County Sheriff’s Department finance office",
-      "task_id": "grant-county-ledger"
+      "task_id": "grant-sheriffs-traffic-enforcement",
+      "tracking_terms": [
+        [
+          "warren county sheriff",
+          "traffic services"
+        ]
+      ]
     },
     {
       "id": "court-square-to-riverfront-park-walk",
@@ -1845,7 +2621,13 @@
       ],
       "proof": {},
       "office": "McMinnville Parks & Recreation and Public Works",
-      "task_id": "grant-city-ledger"
+      "task_id": "grant-court-square-to-riverfront-park-walk",
+      "tracking_terms": [
+        [
+          "court square",
+          "riverfront park"
+        ]
+      ]
     }
   ],
   "city_revenue": [
@@ -2355,5 +3137,11 @@
       "label": "USDA FY2021 award list, p. 3",
       "url": "https://www.rd.usda.gov/sites/default/files/cc_awardsby_application_fiscalyear2021.pdf#page=3"
     }
+  ],
+  "inventory_task_ids": [
+    "grant-city-ledger",
+    "grant-county-ledger",
+    "grant-schools",
+    "grant-utilities"
   ]
 }

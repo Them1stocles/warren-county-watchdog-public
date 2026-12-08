@@ -49,3 +49,44 @@ body{font-size:1.125rem;line-height:1.58}a{text-decoration-thickness:.085em;colo
 @media(max-width:630px){.original-schedule table{font-size:.95rem}.original-schedule :is(td,th){padding:.5rem .14rem}.original-schedule td.money{overflow-wrap:anywhere}}
 
 .footer .site-motto{flex:0 0 100%;margin:0 0 .65rem;color:#203e45;font:600 clamp(1.1rem,2vw,1.45rem)/1.4 var(--serif)}
+
+/* Primary navigation across public desks and individual records. */
+.mast { position: relative; }
+.mast .site-menu { border: 0; margin: 0; }
+.site-menu > summary, .menu-group > summary {
+  display: flex; align-items: center; justify-content: space-between; gap: .6rem;
+  min-height: 46px; cursor: pointer; color: #193e50;
+}
+.site-menu summary::marker, .site-menu summary::-webkit-details-marker { display: none; content: ""; }
+.site-menu > summary {
+  padding: .4rem .85rem; border: 1px solid #798f98;
+  border-radius: .35rem; background: #f5f6f3; font-size: 1rem;
+}
+.site-menu summary::after {
+  content: ""; width: .48em; height: .48em; flex: none;
+  border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.site-menu[open] > summary::after, .menu-group[open] > summary::after { transform: rotate(225deg); }
+.menu-panel {
+  position: absolute; right: clamp(18px,4vw,48px); top: calc(100% - .3rem); z-index: 4;
+  width: min(37rem,calc(100% - 2.5rem)); max-height: 72vh; max-height: 72dvh;
+  overflow-y: auto; padding: 1rem 1.2rem; background: #fffefa;
+  border: 1px solid #a9b8bd; border-radius: .45rem; box-shadow: 0 8px 24px #18343b24;
+}
+.menu-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.menu-panel .menu-label { margin: 0 0 .35rem; padding: 0; color: #263e49; font: 600 1.2rem/1.3 var(--serif); }
+.menu-panel ul { list-style: none; margin: 0; padding: 0; }
+.mast .menu-panel a {
+  display: flex; min-height: 44px; padding: .35rem .2rem; font: 550 1rem/1.35 var(--sans);
+  white-space: normal; text-align: left;
+}
+.menu-panel a:hover { text-decoration: underline; }
+.menu-group { margin-top: .4rem; border-top: 1px solid var(--rule); }
+.menu-group > summary { padding: .55rem .2rem; }
+@media (max-width: 640px) {
+  .mast .menu-panel { position: static; width: 100%; max-height: none; padding: .85rem; box-shadow: none; }
+  .mast .site-menu[open] { flex: 1 0 100%; }
+  .mast .site-menu[open] > summary { width: max-content; margin-bottom: .4rem; }
+  .mast nav[aria-label="Main navigation"] { width: 100%; }
+  .menu-columns { grid-template-columns: 1fr; gap: 1rem; }
+}

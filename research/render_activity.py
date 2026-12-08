@@ -2,7 +2,7 @@
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -76,6 +76,13 @@ def task_routes(site):
             if ids:
                 for ident in ids.group(1).split():
                     routes.setdefault(ident, "../" + page.parent.relative_to(site).as_posix() + "/")
+    grants_path = site / "research/grants.json"
+    if grants_path.is_file():
+        grants = json.loads(grants_path.read_text())
+        for entry in grants["records"]:
+            routes[entry["task_id"]] = "../grants/#" + entry["id"]
+        for ident in grants.get("inventory_task_ids", []):
+            routes[ident] = "../grants/#coverage"
     return routes
 
 
@@ -83,6 +90,10 @@ def task_row(task, latest, route):
     title, ident = text(task["title"]), text(task["id"])
     heading = f'<a href="{text(route)}">{title}</a>' if route else title
     result = TASK_STATES[latest["status"]] if latest and latest["status"] in TASK_STATES else "Awaiting a check"
+    last_label = "Last checked"
+    if latest and latest["sources"] and all(source["status"] == "deferred" for source in latest["sources"]):
+        result = "Queued for retrieval"
+        last_label = "Last attempt"
     last = stamp(latest["checked_at"]) if latest else "No receipt yet"
     due = latest.get("next_due") if latest else task.get("review_at")
     next_check = stamp(due) if due else ("Closed" if latest and latest["status"] == "editor_closed" else "Date pending")
@@ -100,7 +111,7 @@ def task_row(task, latest, route):
     summary = text(latest["summary"]) if latest else "The first completed check will appear here."
     return (f'<article class="work-row" id="{ident}"><p class="origin">{text(task["owner"])} · {text(result)}</p>'
             f'<h3>{heading}</h3><p>{summary}</p>{finding}<p><strong>Still to check.</strong> {text(task["evidence_standard"])}</p>'
-            f'<p class="work-dates">Last checked {last}<br>Next check due {next_check}</p>{detail}</article>')
+            f'<p class="work-dates">{last_label} {last}<br>Next check due {next_check}</p>{detail}</article>')
 
 
 def render(site):
@@ -129,6 +140,51 @@ def render(site):
             + entries + '</section></div>')
 
 
+def eligible_grant_slot(due):
+    """First UTC cron slot on or after a receipt's due time (research.yml)."""
+    when = datetime.fromisoformat(due.replace("Z", "+00:00")).astimezone(timezone.utc)
+    first = when.replace(hour=1, minute=17, second=0, microsecond=0)
+    for hours in (0, 6, 12, 18, 24):
+        slot = first + timedelta(hours=hours)
+        if slot >= when:
+            return slot.isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def grant_check_summary(latest):
+    if latest is None:
+        return "Queued for a first check. The cloud worker runs roughly every six hours."
+    sources = latest["sources"]
+    checked = sum(bool(source.get("sha256")) for source in sources)
+    waiting = bool(sources) and all(source["status"] == "deferred" for source in sources)
+    status = "Queued for another run" if waiting else TASK_STATES.get(latest["status"], "Check recorded")
+    origin = {"schedule": "Scheduled run", "workflow_dispatch": "Manually started run"}.get(latest.get("event"), "Worker run")
+    origin_link = link(latest["run_url"], origin) if latest.get("run_url") else text(origin)
+    last = "Last attempt " + stamp(latest["checked_at"]) + " · " + origin_link
+    if latest["status"] == "editor_closed":
+        due = "Closed by editorial review."
+    elif latest.get("next_due"):
+        due = ("Next eligible scheduled run " + stamp(eligible_grant_slot(latest["next_due"]))
+               + ". Actual start depends on the cloud queue.")
+    else:
+        due = "Queued for the next eligible worker run."
+    return (f'<p><strong>{text(status)}.</strong> {checked} of {len(sources)} source results returned a document.</p>'
+            f'<p>{last}</p><p>{due}</p>')
+
+
+def update_grant_checks(site):
+    target = site / "grants/index.html"
+    if not target.is_file():
+        return
+    latest = {row["task_id"]: row for row in json.loads((site / "research/log.json").read_text())["attempts"]}
+    grants = json.loads((site / "research/grants.json").read_text())["records"]
+    expected = [row["task_id"] for row in grants]
+    pattern = r"(<!-- grant-check:([a-z0-9_-]+) -->).*?(<!-- /grant-check -->)"
+    page = target.read_text()
+    if sorted(re.findall(r"<!-- grant-check:([a-z0-9_-]+) -->", page)) != sorted(expected):
+        raise ValueError("The grants page must have a receipt display for every entry")
+    target.write_text(re.sub(pattern, lambda m: m[1] + grant_check_summary(latest.get(m[2])) + m[3], page, flags=re.S))
+
+
 def build(site):
     target = site / "activity/index.html"
     page = target.read_text()
@@ -137,6 +193,7 @@ def build(site):
     top, rest = page.split(START)
     _, bottom = rest.split(END)
     target.write_text(top + START + render(site) + END + bottom)
+    update_grant_checks(site)
 
 
 if __name__ == "__main__":

@@ -90,3 +90,20 @@ if (firmSearch) {
   }
   showMatches();
 }
+
+const siteMenu = document.querySelector('.site-menu');
+if (siteMenu) {
+  siteMenu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && siteMenu.open) {
+      siteMenu.open = false;
+      siteMenu.querySelector('summary').focus();
+      event.preventDefault();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (siteMenu.open && !siteMenu.contains(event.target)) siteMenu.open = false;
+  });
+  siteMenu.addEventListener('focusout', event => {
+    if (event.relatedTarget && !siteMenu.contains(event.relatedTarget)) siteMenu.open = false;
+  });
+}
