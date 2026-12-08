@@ -193,7 +193,38 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def probe(url):
+class ContactParagraphs(HTMLParser):
+    """Collect the visible text from paragraphs in a bounded official notice."""
+
+    def __init__(self):
+        super().__init__()
+        self.parts = None
+        self.paragraphs = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "p":
+            self.parts = []
+
+    def handle_endtag(self, tag):
+        if tag == "p" and self.parts is not None:
+            self.paragraphs.append(" ".join(self.parts))
+            self.parts = None
+
+    def handle_data(self, text):
+        if self.parts is not None:
+            self.parts.append(text)
+
+
+def matches_contact(html, office):
+    content = ContactParagraphs()
+    content.feed(html)
+    numbers = office["phone"].split("-")
+    phone = re.compile(r"(?<!\d)\(?" + r"\)?[\s.\-]*".join(map(re.escape, numbers)) + r"(?!\d)")
+    email = re.compile(r"(?<![\w.+-])" + re.escape(office["email"]) + r"(?![\w-]|\.\w)", re.I)
+    return any(email.search(row) and phone.search(row) for row in content.paragraphs)
+
+
+def probe(url, contact=None):
     """Only exact URLs from the editorial directory are ever passed here."""
     url = url.split("#", 1)[0]
     parsed = urlsplit(url)
@@ -201,24 +232,36 @@ def probe(url):
             parsed.netloc != parsed.hostname):
         return "outside probe allowlist"
     opener = build_opener(NoRedirect())
-    for attempt in range(2):
+    redirected = False
+    retried = False
+    while True:
         headers = {"User-Agent": "WarrenCountyWatchdog/1.0 (official contact route check)"}
         if urlsplit(url).path.lower().endswith(".pdf"):
             headers["Range"] = "bytes=0-1023"
         request = Request(url, headers=headers)
         try:
-            with opener.open(request, timeout=5) as response:
+            with opener.open(request, timeout=10 if contact else 5) as response:
+                if contact:
+                    body = response.read(128 * 1024).decode("utf-8", errors="replace")
+                    if matches_contact(body, contact):
+                        return f"HTTP {response.status} · published email and phone matched"
+                    return "contact details not confirmed in source"
                 response.read(1024)
                 return f"HTTP {response.status}"
         except HTTPError as exc:
             target = urljoin(url, exc.headers.get("Location", ""))
             dest = urlsplit(target)
-            if (attempt == 0 and exc.code in {301,302,303,307,308} and target != url
+            if (not redirected and exc.code in {301,302,303,307,308} and target != url
                     and dest.scheme == "https" and dest.netloc == parsed.netloc):
+                redirected = True
                 url = target
                 continue
             return f"HTTP {exc.code}"
-        except (ValueError, OSError, URLError):
+        except (OSError, URLError):
+            if contact and not retried:
+                retried = True
+                time.sleep(2)
+                continue
             return "connection unavailable"
 
 
@@ -345,7 +388,7 @@ def review(root, now, fetch=None, focus=()):
                 if field not in official or official[field] not in probes:
                     continue
                 status = probes[official[field]]
-                if status.startswith(("HTTP 3", "HTTP 4", "HTTP 5")) or status == "connection unavailable":
+                if status != "not probed this run" and not status.startswith("HTTP 2"):
                     reasons.append("Reopen the official contact source for " + official["name"] + " (" + status + ").")
         if card.get("collect") and not topic["task_ids"] and not topic["basis"]:
             proposal["collect"] = " ".join(card["collect"]).strip()
@@ -382,7 +425,11 @@ def main():
     parser.add_argument("--offices", default="", help="Limit an on-demand link check to comma-separated directory IDs")
     args = parser.parse_args()
     focus = [s.strip() for s in args.offices.split(",") if s.strip()]
-    report = review(args.site, datetime.now(timezone.utc), probe if args.check_links else None, focus)
+    expected = {office["url"]: office for office in load(args.site, "help-contacts")["offices"].values()
+                if office.get("verify_contact_text")}
+    def fetch(url):
+        return probe(url, expected.get(url))
+    report = review(args.site, datetime.now(timezone.utc), fetch if args.check_links else None, focus)
     args.output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     summary = (f"Reviewed **{report['topics']}** participation pathways. Found **{report['topics_with_cards']}** topic cards. "
                f"**{report['needs_card_review']}** pathways have editorial action items. "
@@ -390,6 +437,9 @@ def main():
                "The artifact lists the proposed request, record to collect, contact checks and topic-specific private return checks. "
                "A directory response confirms reachability only. Office ownership and material findings require editorial verification.")
     print(summary)
+    for url, status in report["directory_checks"].items():
+        if focus and status != "not probed this run":
+            print(f"{status}  {url}")
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
             print(summary, file=out)

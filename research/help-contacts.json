@@ -222,15 +222,16 @@
       "phone": "615-770-1089"
     },
     "fire-grants": {
-      "name": "Tennessee State Fire Marshal’s Office, Director of Grants",
+      "name": "Loren Haynes, Tennessee State Fire Marshal’s Office grants director",
       "url": "https://www.tn.gov/commerce/news/2026/1/21/tn-sfmo-announces-5million-grant-program-for-tn-rescue-squads.html",
       "purpose": "Ask the grant office to distinguish rescue squad recipients and identify an award letter or reimbursement.",
-      "locator": "Grant FAQ, If I have questions, who should I contact? The January 21, 2026 Rescue Squad grant announcement also gives Loren Haynes’s work number.",
+      "locator": "January 21, 2026 Rescue Squad Grant Program announcement, final “Questions?” paragraph. Names the grants director and gives the work email and phone together.",
       "checked_on": "2026-12-08",
-      "email": "sfmo.grants@tn.gov",
-      "email_source": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/vfeat-faq.html",
+      "email": "loren.haynes@tn.gov",
       "phone": "615-806-3725",
-      "call_for": "Ask for Loren Haynes about the Rescue Squad Grant Program."
+      "call_for": "The state lists office hours of 8 a.m. to 4:30 p.m. Central.",
+      "verify_contact_text": true,
+      "source_label": "See email and phone in the state’s rescue grant notice"
     },
     "tcat-contracts": {
       "name": "Katie Severson, TCAT McMinnville campus contract officer",
