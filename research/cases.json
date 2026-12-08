@@ -1133,7 +1133,12 @@
           "recipient": "Warren County Memorial Airport Pilots and Tech Corporation – EAA Chapter 1700",
           "authorized_cents": 500000,
           "pdf_page": 6,
-          "purpose": "High-school scholarships and flight training as printed. The June 22 vote redirected this $5,000 to the Warren County Emergency Food Bank. Actual payee unverified."
+          "purpose": "High-school scholarships and flight training as printed. The June 22 vote redirected this $5,000 to the Warren County Emergency Food Bank. Actual payee unverified.",
+          "amended_recipient": {
+            "name": "Warren County Emergency Food Bank",
+            "source": 2,
+            "purpose": "The commission redirected this line to the Food Bank. Its motion does not itemize the purchases."
+          }
         },
         {
           "section": 4,
@@ -1269,7 +1274,11 @@
           "purpose": "Health and general welfare. No specific expense is listed."
         }
       ],
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-08",
+      "funding_period": {
+        "start": "2026-07-01",
+        "end": "2027-06-30"
+      }
     }
   ],
   "lead_groups": [
