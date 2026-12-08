@@ -70,7 +70,7 @@ def meeting_section(runs):
 
 def task_routes(site):
     routes = {}
-    for directory in ("issues", "contractors", "purchasing", "research/assignments"):
+    for directory in ("issues", "contractors", "purchasing", "appointments", "county-commission", "research/assignments"):
         for page in sorted((site / directory).rglob("index.html")):
             ids = re.search(r'data-task-ids="([a-z0-9 -]+)"', page.read_text())
             if ids:

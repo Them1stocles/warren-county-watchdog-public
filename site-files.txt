@@ -1,6 +1,17 @@
 activity/index.html
+appointments/electric/index.html
+appointments/idb/index.html
+appointments/index.html
+appointments/planning/index.html
+appointments/utility/index.html
 assets/activity.css
 assets/activity.js
+assets/appointment-relationships.png
+assets/appointments.js
+assets/commission-card.png
+assets/commission-powers.png
+assets/commission-seat-comparison.png
+assets/governance.css
 assets/issues/applied-industrial.png
 assets/issues/axon-cameras.png
 assets/issues/baker-realty.png
@@ -62,6 +73,7 @@ contractors/swope-consulting/index.html
 contractors/volunteer-behavioral-health/index.html
 contractors/wascon-pump/index.html
 contractors/wholesalers-property/index.html
+county-commission/index.html
 guide/index.html
 index.html
 issues/camera-procurement/index.html
@@ -79,9 +91,11 @@ issues/school-contract-approvals/index.html
 issues/school-time-records/index.html
 participate/index.html
 purchasing/index.html
+research/appointments.json
 research/assignments/index.html
 research/calendar.json
 research/cases.json
+research/commission.json
 research/dossier.css
 research/dossier.js
 research/index.html

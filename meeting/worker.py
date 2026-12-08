@@ -33,6 +33,14 @@ BUSINESS = re.compile(
     r"\b(?:contract|ordinance|resolution|purchase|lease|bid|procurement|appropriat\w*|amendment|change order|payment|invoice|refund|disbursement|sale of|budget transfer|expenditure|agreement|quote|check and ach|audit finding|reconciliation|order form|grant award|recusal|recused|public hearing|appointment|annexation|variance|zoning|ordinance|policy revision|material weakness|schedule of findings|receiving report|acceptance certificate|credit memo|warrant number|ach payment|ledger entry|disbursed|invoice paid|purchase order)s?\b",
     re.I,
 )
+SEAT_ACTION = re.compile(r"\b(?:(?:re)?appoint(?:ed|ing|ment|ments)?|nominat(?:e|ed|ion|ions)|nominees?|fill(?:ing)? (?:a |the )?vacanc(?:y|ies)|term expir\w*)\b", re.I)
+PUBLIC_BODY = re.compile(r"\b(?:planning commission|industrial development board|public utilities board|board of public utilities|utility district|board of zoning appeals|MES board|IDB)\b", re.I)
+
+
+def appointment_passage(text):
+    return bool(SEAT_ACTION.search(text) and PUBLIC_BODY.search(text))
+
+
 FORMAL = re.compile(
     r"\b(resolution|ordinance|purchase order|contract|project)\s*(?:no\.?\s*|number\s*|#\s*)?([A-Z]{0,4}\d{2,4}[-–/]\d{1,6})\b",
     re.I,
@@ -511,7 +519,7 @@ def segments(text, meeting=False):
         if PO.search(line):
             yield line[:480]
             continue
-        if not BUSINESS.search(line) and not COMMIT.search(line):
+        if not BUSINESS.search(line) and not COMMIT.search(line) and not appointment_passage(line):
             if not (
                 meeting
                 and ITEM.match(line)
@@ -579,6 +587,9 @@ def case_identity(doc_id, locator, line, src):
     heading = ITEM.match(line)
     if heading and len(words(line)) >= 2:
         return doc_id + "|" + locator + "|" + heading[0].strip().lower(), []
+    if src["role"] in ("meeting", "county_years") and appointment_passage(line):
+        description = re.sub(r"\s+", " ", line.casefold()).strip()
+        return doc_id + "|" + locator + "|seat|" + digest(description), []
     if AMOUNT.search(line) and re.search(
         r"\b(purchase order|disbursed|invoice paid|credit memo|award(?:ed)?|acceptance certificate)\b",
         line,
@@ -684,6 +695,9 @@ def follow(st, now):
         case["next_record"] = (
             "Match the legal award, signed instrument, ledger disbursement or credit, and receiving or inspection record by identifier, date and scope."
         )
+        seat_check = appointment_passage(case["headline"])
+        if seat_check:
+            case["next_record"] = "Identify the seat, dated rule, vacancy notice, nominee list, formal action and term record. Compare the agenda with the adopted minutes."
         if matched:
             # The evidence can support an editor revisiting a case, never a machine finding.
             case["status"] = "ready_for_comparison"
@@ -692,6 +706,8 @@ def follow(st, now):
                 if "disposition" in stages
                 else "Do the matching records describe the same transaction and stage?"
             )
+            if seat_check:
+                case["review_question"] = "Do these dated records identify the same seat, term, action and appointing authority?"
         event(
             st,
             horizon,
@@ -2121,10 +2137,13 @@ def decision_review(st, now, net, parser, archive):
             or set(trace["stages"]) - {"decision"}
             else ["decision"]
         )
+        seat_check = appointment_passage(case["headline"])
+        if seat_check:
+            stages = ["seat_authority", "notice_and_nomination", "decision", "term_and_roster"]
         trace["next_records"] = [
             {
                 "stage": stage,
-                "likely_custodian": custodian(case["jurisdiction"], stage),
+                "likely_custodian": custodian(case["jurisdiction"], "decision" if seat_check else stage),
                 "next_due": case["due"],
                 "reason": (
                     "verify the underlying record and resolve conflicting descriptions"

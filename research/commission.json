@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-07",
+  "history": {
+    "milestones": [
+      {
+        "year": "1807",
+        "label": "Warren County starts with a quarterly court",
+        "detail": "On November 26 the legislature created Warren County. Justices of the peace were to hold court four times a year. The founding act gives no total number of justices.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/private-acts/acts-1807-chapter-28-0",
+        "locator": "Acts of 1807, chapter 28, sections 2–4 and passage date"
+      },
+      {
+        "year": "1836–1838",
+        "label": "Early tax rolls show changing districts",
+        "detail": "Transcriptions of Warren tax lists identify 13 civil districts in 1836 and 12 in 1838. A district on a tax roll tells us where residents were counted. To count the people governing, we need the justices’ roster.",
+        "seats": null,
+        "url": "https://www.tngenweb.org/warrentn/civil.html",
+        "locator": "TNGenWeb, Militia & Civil Districts, Warren County Tennessee, paragraphs linking the 1836 and 1838 tax lists"
+      },
+      {
+        "year": "1857–1858",
+        "label": "A new district elects two magistrates",
+        "detail": "The legislature made a new civil district from parts of districts 8, 10 and 16. It directed the sheriff to hold an election for two magistrates and one constable in that district. The act does not give the countywide membership.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/private-acts/elections-historical-notes-28",
+        "locator": "UT CTAS, Districts – Reapportionment, item 1, Acts of 1857–58, chapter 83"
+      },
+      {
+        "year": "1867–1870",
+        "label": "A three-member board briefly takes over the court’s work",
+        "detail": "An 1867–68 act transferred the quarterly court’s work to three commissioners. The governor would appoint the first members pending an election. A Warren-specific repeal followed in 1868–69, and the legislature restored the county courts statewide in 1869–70. The three seats belonged to that short-lived board.",
+        "seats": 3,
+        "url": "https://www.ctas.tennessee.edu/private-acts/administration-historical-notes-29",
+        "locator": "UT CTAS, County Legislative Body, items 11–14, Acts of 1867–68 ch. 19 §11, 1868–69 ch. 24 §3, 1869–70 ch. 49"
+      },
+      {
+        "year": "1889–1899",
+        "label": "Records identify the 16th district",
+        "detail": "A historical district transcription dates the return of a 16th district to 1889. An 1899 act documents its boundaries, sets voting at Dibrell, and calls for two justices of the peace and a constable there. The countywide number of seats remains open.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/private-acts/elections-historical-notes-28",
+        "locator": "UT CTAS, Districts – Reapportionment, item 2, Acts of 1899 ch. 244. For 1889 see TNGenWeb, Militia & Civil Districts, linked in the 1836–1838 entry."
+      },
+      {
+        "year": "1915–1917",
+        "label": "Warren briefly had a 17th civil district",
+        "detail": "A 1915 act formed a 17th civil district from part of the 10th. A 1917 repeal restored the boundaries of the previous 16. Neither act supplies a full court roster.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/private-acts/elections-historical-notes-28",
+        "locator": "UT CTAS, Districts – Reapportionment, items 3–5, Private Acts of 1915 ch. 598 and 1917 ch. 331"
+      },
+      {
+        "year": "1941",
+        "label": "A law groups 16 civil districts into five",
+        "detail": "The act assigned each of the 16 existing districts to one of five civil districts. Sitting justices and constables kept their terms. The act alone cannot tell us the number of justices who sat together.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/private-acts/elections-historical-notes-28",
+        "locator": "UT CTAS, Districts – Reapportionment, item 6, Private Acts of 1941, chapter 51"
+      },
+      {
+        "year": "1949–1951",
+        "label": "A separate board runs three county departments",
+        "detail": "The county had a three-member administrative board alongside its quarterly court. Sitting court members were ineligible for that board. Its enabling acts were repealed in 1951. This three-person figure measures a different body.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/private-acts/administration-historical-notes-29",
+        "locator": "UT CTAS, County Legislative Body, items 17–21, Private Acts of 1949 chs. 124 and 491, 1951 chs. 13 and 14"
+      },
+      {
+        "year": "1978",
+        "label": "Tennessee creates the modern elected county legislature",
+        "detail": "A state constitutional amendment established an elected legislative body and a county executive. The statewide framework capped the legislative body at 25 members. Warren’s initial local seat count still needs its district plan or certified election returns.",
+        "seats": null,
+        "url": "https://www.ctas.tennessee.edu/eli/article-vii-section-1-elected-officials-and-governmental-form",
+        "locator": "UT CTAS, Article VII, Section 1: Elected Officials and Governmental Form, paragraphs 1–3"
+      },
+      {
+        "year": "2010",
+        "label": "State audit names 24 commissioners",
+        "detail": "The June 30, 2010 roster lists 24 commissioners plus County Executive John Pelham as chair. This is the earliest modern 24-member roster verified in this review. It does not give the date the county chose 24.",
+        "seats": 24,
+        "url": "https://apps.cot.tn.gov/repository/CA/2010/Warren.pdf#page=9",
+        "locator": "Tennessee Comptroller, Warren County Annual Financial Report, year ended June 30, 2010, printed and PDF p. 9, Board of County Commissioners roster"
+      },
+      {
+        "year": "2020",
+        "label": "County records explain the 24-seat arrangement",
+        "detail": "A county packet describes 12 commission districts electing two members each. This gives the district breakdown behind the seat count.",
+        "seats": 24,
+        "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/5f491b76-2d9b-11ea-a240-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1605209480.pdf#page=59",
+        "locator": "November 2020 commission packet, PDF p. 59, Warren County Hazard Mitigation Plan, printed p. 16, section 2, Local Government"
+      },
+      {
+        "year": "2021",
+        "label": "Commissioners amend and adopt a district plan",
+        "detail": "On November 15 the commission took up Resolution 17-2021. An amendment kept 44 Lowery Lane residents in District 6. After a recess, the minutes record passage of the amended county commission plan. The school board map was a separate vote.",
+        "seats": null,
+        "url": "https://warrencountytn.granicus.com/DocumentViewer.php?file=warrencountytn_8108562466ba5bbaace8545a64618bd9.pdf&view=1#page=2",
+        "locator": "Warren County Commission minutes, November 15, 2021, PDF p. 2, New Business items 3–4"
+      },
+      {
+        "year": "2026",
+        "label": "The county describes 24 elected seats today",
+        "detail": "Warren County’s commission page lists two elected commissioners per district across 12 districts. It lists the county executive separately. The University of Tennessee’s county directory independently reports 24 commissioners.",
+        "seats": 24,
+        "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+        "locator": "Warren County Commission, What We Do, paragraphs 1–3, checked December 7, 2026"
+      }
+    ],
+    "process": [
+      {
+        "label": "Model a specific number of seats",
+        "detail": "State law generally allows 9 to 25 commissioners, with at most three in any one district. A 12-seat model with one commissioner in each of Warren’s 12 districts is an example residents can ask the county to evaluate. Confirm population balance, representation, precincts and any county-class requirements before proposing a map.",
+        "url": "https://law.justia.com/codes/tennessee/title-5/chapter-5/part-1/section-5-5-102/",
+        "locator": "Tennessee Code §5-5-102(a), (d), membership and district limits"
+      },
+      {
+        "label": "Check the legal route for lowering the count",
+        "detail": "The Tennessee attorney general concluded that a county using the standard non-charter form can reduce its commission as part of a reapportionment plan. County-specific private acts can change the process. Ask the county attorney to identify any Warren-specific act before setting a vote.",
+        "url": "https://www.tn.gov/content/dam/tn/attorneygeneral/documents/ops/2009/op09-117.pdf#page=1",
+        "locator": "Tennessee Attorney General Opinion 09-117, June 12, 2009, pp. 1–2, Reducing Number of Members of County Commission"
+      },
+      {
+        "label": "Have the County Commission consider the plan",
+        "detail": "The County Commission draws the districts. The University of Tennessee explains that adoption of a reapportionment plan takes a majority of the membership. With 24 seats that is 13 commissioners. Residents can ask their commissioners to put a proposed map, population figures and seat count on the public agenda.",
+        "url": "https://www.ctas.tennessee.edu/eli/requirements-reapportionment",
+        "locator": "UT CTAS, Requirements for Reapportionment, CTAS-882, paragraphs 1–4"
+      },
+      {
+        "label": "Test when redistricting is lawful",
+        "detail": "Review is required at least every ten years. Between cycles the commission may reapportion when it deems this necessary to maintain substantially equal representation by population. It must use the latest federal census. Districts must be reasonably compact, contiguous and nonoverlapping. State law also limits splitting precincts. Have county counsel determine how these requirements apply to the specific proposal.",
+        "url": "https://law.justia.com/codes/tennessee/title-5/chapter-1/part-1/section-5-1-111/",
+        "locator": "Tennessee Code §5-1-111(a)–(f), County legislative bodies — Reapportionment"
+      },
+      {
+        "label": "File the adopted district map",
+        "detail": "The county must have a map of commission districts. The clerk, secretary of state and comptroller receive copies. Revised maps are due within 90 days of revision.",
+        "url": "https://law.justia.com/codes/tennessee/title-5/chapter-1/part-1/section-5-1-110/",
+        "locator": "Tennessee Code §5-1-110(a)–(c), District maps and boundaries"
+      },
+      {
+        "label": "Confirm the election and start date",
+        "detail": "Commissioners serve four-year terms. The next regular commission election after August 2026 is August 2030 under the statutory cycle. Regular terms begin the following September 1. Ask the county election administrator and county attorney for the first lawful ballot, candidate deadlines and effects on incumbents for any actual proposal.",
+        "url": "https://law.justia.com/codes/tennessee/title-5/chapter-5/part-1/section-5-5-102/",
+        "locator": "Tennessee Code §5-5-102(e), (g), regular August election and September start"
+      }
+    ],
+    "gaps": [
+      "When did Warren first choose 24? Look for the 1978 election returns, original district order and subsequent apportionment resolutions in County Clerk and Election Commission records. The 2010 roster establishes a latest possible date for the change.",
+      "For the earliest years, obtain county court attendance rolls, election returns and orders that establish offices. A tax or census district count cannot establish how many people served.",
+      "The State Library and Archives finding aid for Governor Phil Bredesen’s papers lists Warren County’s 2006 election returns in box 14, folder 9. The finding aid identifies a place to check. The returns themselves still need inspection.",
+      "A proposed change needs a dated map, population and representation analysis, election timetable and cost calculation. A reduction in seats alone does not establish the savings."
+    ]
+  },
+  "peers": {
+    "method": "Start with Warren County, Tennessee, and its April 1, 2020 Census count. In the Census 2020 county layer, take counties in the 50 states with names ending in “ County” and 32,000 to 50,000 residents. Within each of the four U.S. Census regions, exclude Warren, rank by absolute difference from Warren’s population, break ties by five-digit county code and take the two closest. Also include the closest Wisconsin county as a separately selected comparison with a northern board of supervisors. Count seats on each county’s general governing body using its public roster or description, checked December 7, 2026.",
+    "rows": [
+      {
+        "county": "Warren County",
+        "state": "Tennessee",
+        "region": "South",
+        "population": 40953,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2747177%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 47177, POP100 (resident population on April 1, 2020)",
+        "seats": 24,
+        "body": "County Commission",
+        "seat_url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+        "seat_locator": "County Commission, composition and commissioners by district",
+        "structure": "Two commissioners represent each of 12 districts."
+      },
+      {
+        "county": "Tioga County",
+        "state": "Pennsylvania",
+        "region": "Northeast",
+        "population": 41045,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2742117%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 42117, POP100 (resident population on April 1, 2020)",
+        "seats": 3,
+        "body": "Board of Commissioners",
+        "seat_url": "https://www.tiogacountypa.us/departments/commissioners",
+        "seat_locator": "Commissioners roster",
+        "structure": "Three commissioners serve on the board."
+      },
+      {
+        "county": "Knox County",
+        "state": "Maine",
+        "region": "Northeast",
+        "population": 40607,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2723013%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 23013, POP100 (resident population on April 1, 2020)",
+        "seats": 3,
+        "body": "County Commissioners",
+        "seat_url": "https://www.knoxcountymaine.gov/government/county_commissioners/index.php",
+        "seat_locator": "County Commissioners, Districts 1–3",
+        "structure": "Each of three districts elects one commissioner."
+      },
+      {
+        "county": "Williams County",
+        "state": "North Dakota",
+        "region": "Midwest",
+        "population": 40950,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2738105%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 38105, POP100 (resident population on April 1, 2020)",
+        "seats": 5,
+        "body": "Board of County Commissioners",
+        "seat_url": "https://williamsnd.civicweb.net/Portal/MeetingInformation.aspx?Id=1933",
+        "seat_locator": "Board of County Commissioners, overview of the board and districts",
+        "structure": "Five commissioners represent five districts."
+      },
+      {
+        "county": "Preble County",
+        "state": "Ohio",
+        "region": "Midwest",
+        "population": 40999,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2739135%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 39135, POP100 (resident population on April 1, 2020)",
+        "seats": 3,
+        "body": "Board of County Commissioners",
+        "seat_url": "https://www.prebco.org/254/Board-of-County-Commissioners",
+        "seat_locator": "Board of County Commissioners, 2026 commissioners roster",
+        "structure": "Three commissioners serve on the board."
+      },
+      {
+        "county": "Upshur County",
+        "state": "Texas",
+        "region": "South",
+        "population": 40892,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2748459%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 48459, POP100 (resident population on April 1, 2020)",
+        "seats": 5,
+        "body": "Commissioners Court",
+        "seat_url": "https://www.countyofupshur.com/page/commissioners_court",
+        "seat_locator": "Commissioners Court, composition",
+        "structure": "Four precinct commissioners and the county judge sit on the court. The judge is included in the five."
+      },
+      {
+        "county": "Cheatham County",
+        "state": "Tennessee",
+        "region": "South",
+        "population": 41072,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2747021%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 47021, POP100 (resident population on April 1, 2020)",
+        "seats": 12,
+        "body": "County Commission",
+        "seat_url": "https://cheathamcountytn.gov/commission.html",
+        "seat_locator": "Commission by District, Districts 1–6",
+        "structure": "Two commissioners represent each of six districts."
+      },
+      {
+        "county": "Clatsop County",
+        "state": "Oregon",
+        "region": "West",
+        "population": 41072,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2741007%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 41007, POP100 (resident population on April 1, 2020)",
+        "seats": 5,
+        "body": "Board of Commissioners",
+        "seat_url": "https://clatsopcounty.gov/849/Board-of-Commissioners",
+        "seat_locator": "Board of Commissioners, composition and commissioner districts",
+        "structure": "Five commissioners represent five districts."
+      },
+      {
+        "county": "Amador County",
+        "state": "California",
+        "region": "West",
+        "population": 40474,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2706005%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 06005, POP100 (resident population on April 1, 2020)",
+        "seats": 5,
+        "body": "Board of Supervisors",
+        "seat_url": "https://www.amadorcounty.gov/government/board-of-supervisors",
+        "seat_locator": "Board of Supervisors, five supervisor districts",
+        "structure": "Five supervisors represent five districts."
+      },
+      {
+        "county": "Shawano County",
+        "state": "Wisconsin",
+        "region": "Midwest",
+        "population": 40881,
+        "census_year": 2020,
+        "pop_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/82/query?where=GEOID%3D%2755115%27&outFields=NAME%2CGEOID%2CPOP100&returnGeometry=false&f=pjson",
+        "pop_locator": "2020 Census county 55115, POP100 (resident population on April 1, 2020)",
+        "seats": 27,
+        "body": "County Board of Supervisors",
+        "seat_url": "https://www.co.shawano.wi.us/county_board/",
+        "seat_locator": "County Board, supervisory districts 1–27",
+        "structure": "Each of 27 supervisory districts has one seat."
+      }
+    ],
+    "limits": [
+      "The eight regional peers and the additional Wisconsin example illustrate variation. They cannot establish a national average or rank.",
+      "Population is from the 2020 Census for every row. Board sizes describe the governing bodies documented by the linked county sources at review time.",
+      "Districts, duties and voting rules differ across states. A seat count alone cannot establish cost, service quality or how well a resident is represented."
+    ]
+  },
+  "authority": {
+    "powers": [
+      {
+        "from": "Warren County Commission",
+        "relation": "votes on spending authority for",
+        "to": "County departments",
+        "detail": "Commissioners acting together adopt the county budget and authorize spending for purposes allowed by state law. A budget vote alone cannot identify the payee, the amount actually paid or who accepted delivery.",
+        "url": "https://www.ctas.tennessee.edu/eli/budgeting-and-levying-taxes-clb",
+        "locator": "UT County Technical Assistance Service, CTAS-19; T.C.A. §§ 5-1-103, 5-9-401, 5-9-404."
+      },
+      {
+        "from": "Warren County Commission",
+        "relation": "sets the county property tax levy for",
+        "to": "County funds",
+        "detail": "On June 22, 2026 the commission set the county levy at $1.2091 per $100 of taxable property for FY2027 and specified the portion for each fund.",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=9",
+        "locator": "Certified FY2027 budget, PDF p. 9, Resolution 6-2026, § 1."
+      },
+      {
+        "from": "Warren County Board of Education",
+        "relation": "must also approve certain school budget transfers with",
+        "to": "Warren County Commission",
+        "detail": "The director of schools needs school board approval to move an appropriation within a major category. Moving it between major categories needs both the school board and county commission. The resolution restricts this procedure to transfers within one fund.",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=7",
+        "locator": "FY2027 appropriation resolution, PDF p. 7, § 3; cites T.C.A. § 5-9-407 for other county amendments."
+      },
+      {
+        "from": "Warren County Finance",
+        "relation": "presents financial reports to",
+        "to": "Warren County Commission",
+        "detail": "On August 17, 2026 the commission approved the Finance report by voice vote. The minutes do not give a named vote for each commissioner.",
+        "url": "https://drive.google.com/file/d/1HU20vmcz9CswGkA-loeWgpH6koeMFPQL/view#page=1",
+        "locator": "August 17, 2026 regular meeting minutes, PDF p. 1, elected officials/departmental reports."
+      },
+      {
+        "from": "Standing committees",
+        "relation": "study issues and recommend action to",
+        "to": "Warren County Commission",
+        "detail": "County Rule 19 describes internal standing committees reporting findings and recommendations to the full body. A recommendation and a later commission vote each need their own record.",
+        "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/0f3df095-590f-11ec-85e3-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1655502158.pdf#page=92",
+        "locator": "Rules regulating the county legislative body, Rule 19, PDF pp. 92–93; text marked adopted November 16, 2020 and amended June 27, 2022."
+      },
+      {
+        "from": "Warren County Commission",
+        "relation": "authorizes changes to the budget for",
+        "to": "Warren County EMS",
+        "detail": "On August 17, 2026 the commission reappropriated $35,500 for ambulance radios by a recorded vote of 24 ayes. The minutes establish authority to buy. Invoices, disbursements and receiving records would establish what happened next.",
+        "url": "https://drive.google.com/file/d/1HU20vmcz9CswGkA-loeWgpH6koeMFPQL/view#page=2",
+        "locator": "August 17, 2026 minutes, PDF p. 2, new business item 3, AF-FY 26/27-1."
+      },
+      {
+        "from": "Warren County Trustee",
+        "relation": "receives and disburses most funds for",
+        "to": "County departments",
+        "detail": "The county audit identifies the trustee as treasurer. The trustee receives, disburses and invests most county funds. This distinguishes treasury work from the commission’s budget votes.",
+        "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=49",
+        "locator": "FY2025 county audit, PDF p. 49, note IV.A, Deposits and Investments."
+      },
+      {
+        "from": "County department heads",
+        "relation": "manage daily operations within",
+        "to": "County departments",
+        "detail": "Commission authority comes from statutes. UT’s county legal guidance explains why budgeting and legislative oversight do not generally give commissioners authority to run day-to-day operations. Check the statute for the particular office.",
+        "url": "https://www.ctas.tennessee.edu/eli/authority-county-commission-manage-day-day-operations-county-department",
+        "locator": "CTAS-2493, sections 1–2; cites Tennessee Attorney General opinion 03-096 and Tennessee decisions."
+      }
+    ],
+    "compensation": [
+      {
+        "label": "Monthly base pay in the county rules",
+        "detail": "The county rules record a monthly base for each commissioner under Resolution 38-08. The regular monthly meeting is covered by the base.",
+        "amount": 260,
+        "unit": "dollars per commissioner per month",
+        "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/0f3df095-590f-11ec-85e3-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1655502158.pdf#page=92",
+        "locator": "County legislative rules, PDF p. 92, Rule 17 (June 27, 2022 packet)."
+      },
+      {
+        "label": "Special full-commission meeting",
+        "detail": "The rules allow additional pay for attending a specially called commission session.",
+        "amount": 30,
+        "unit": "dollars per qualifying session attended",
+        "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/0f3df095-590f-11ec-85e3-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1655502158.pdf#page=92",
+        "locator": "County legislative rules, PDF p. 92, Rule 17 (June 27, 2022 packet)."
+      },
+      {
+        "label": "Standing or special committee meeting",
+        "detail": "Resolution 22-2019 applies to appointed members of the committee who attend and appear on the sign-in sheet.",
+        "amount": 30,
+        "unit": "dollars per qualifying meeting attended",
+        "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/0f3df095-590f-11ec-85e3-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1655502158.pdf#page=92",
+        "locator": "County legislative rules, PDF p. 92, Rule 17 (June 27, 2022 packet)."
+      },
+      {
+        "label": "Future change approved August 17, 2026",
+        "detail": "The minutes record 24 ayes for Resolution 10-2026 establishing new base pay beginning September 1, 2030. The minutes give the start date and vote without stating the new rate.",
+        "amount": null,
+        "unit": "effective September 1, 2030",
+        "url": "https://drive.google.com/file/d/1HU20vmcz9CswGkA-loeWgpH6koeMFPQL/view#page=2",
+        "locator": "August 17, 2026 minutes, PDF p. 2, new business item 2."
+      },
+      {
+        "label": "FY2025 fees paid for board and committee service",
+        "detail": "Paid across the County Commission function for the year ended June 30, 2025. The audit lists all members together.",
+        "amount": 89820,
+        "unit": "dollars, all members combined",
+        "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=148",
+        "locator": "FY2025 state county audit, PDF p. 148, Exhibit K-6, County Commission, Board and Committee Members Fees."
+      },
+      {
+        "label": "FY2025 commission travel expense",
+        "detail": "The county reports zero on this travel line for the year ended June 30, 2025. Travel booked elsewhere would require separate records.",
+        "amount": 0,
+        "unit": "dollars charged to commission travel",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2025 actual, account 355."
+      },
+      {
+        "label": "FY2025 pension expense",
+        "detail": "Pension charges for the commission as a whole. The schedule does not identify participants or a benefit amount for any individual.",
+        "amount": 10068.88,
+        "unit": "dollars, commission total",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2025 actual, account 204."
+      },
+      {
+        "label": "FY2025 Social Security expense",
+        "detail": "The commission’s employer-side charge, reported apart from member fees.",
+        "amount": 5389.65,
+        "unit": "dollars, commission total",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2025 actual, account 201."
+      },
+      {
+        "label": "FY2025 total commission expense",
+        "detail": "Includes $89,820 in fees plus Social Security, pensions, audit services, dues and memberships. The state audit reports the same total rounded to $152,664.",
+        "amount": 152663.59,
+        "unit": "dollars, whole commission function",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2025 actual, Total County Commission. State audit, Exhibit K-6, p. 148."
+      },
+      {
+        "label": "FY2027 board and committee fee budget",
+        "detail": "Spending authorized for fees for the fiscal year ending June 30, 2027. Actual payments still need a ledger.",
+        "amount": 100000,
+        "unit": "dollars budgeted, all members combined",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2027 adopted budget, account 191."
+      },
+      {
+        "label": "FY2027 commission travel budget",
+        "detail": "The commission may spend up to the amount budgeted on this line, subject to applicable rules and amendments.",
+        "amount": 15000,
+        "unit": "dollars budgeted, commission travel",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2027 adopted budget, account 355."
+      },
+      {
+        "label": "FY2027 total commission budget",
+        "detail": "Includes $100,000 for fees, $7,300 for Social Security, $11,800 for pensions, $21,000 for audit services, $37,000 for dues and memberships, $15,000 for travel and $500 in other charges.",
+        "amount": 192600,
+        "unit": "dollars budgeted, whole commission function",
+        "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=15",
+        "locator": "FY2027 certified budget, PDF p. 15, General Fund, function 51100, FY2027 adopted budget, Total County Commission."
+      }
+    ],
+    "gaps": [
+      "Checked December 7, 2026. The county clerk maintains the master rules under Rule 22. Obtain the current certified Rule 17 and signed Resolution 10-2026 to verify all amendments, the future compensation formula and whether meeting fees change in 2030.",
+      "County Finance payroll or fee warrants and dated committee sign-in sheets would identify actual gross base pay and meeting fees by commissioner and period. The aggregate expenditure line cannot establish any individual payment.",
+      "The commission budget shows a travel appropriation. Verify the applicable reimbursement policy, rate schedule, approved travel and paid expense totals before reporting mileage, per diem or travel by officeholder.",
+      "The published schedule gives aggregate pension and Social Security charges. Obtain the public eligibility policy and aggregate county contributions to establish whether commissioners qualify for health insurance or other benefits. The absence of a commission-line insurance charge does not establish eligibility or coverage.",
+      "No verified cost model separates per-seat costs from fixed costs such as audit services. Changes in staffing, committee attendance, travel, pension participation and retained overhead would affect any savings estimate."
+    ]
+  },
+  "task_ids": [
+    "commission-seat-history",
+    "commission-compensation"
+  ]
+}
