@@ -3626,7 +3626,7 @@
       "question": "How much lodging tax reached Fund 153, what deductions were taken, and did any hotel receive a payment or subsidy?",
       "owner": "City community funding investigator",
       "custodian": "McMinnville City Finance and City Recorder; Tennessee Department of Tourist Development for the filed annual report",
-      "evidence_standard": "Obtain the FY2025–26 filed municipal hotel/motel tax report, monthly aggregate tax collections and deductions, both sides of fund postings, and the Fund 153 year-end ledger. Match payees, purposes, payments, invoices, reimbursements and remaining restricted funds. Distinguish collection allowances, vendor payments and subsidies. Exclude private tax returns and guest details.",
+      "evidence_standard": "Obtain the FY2025–26 filed municipal hotel/motel tax report, monthly aggregate tax collections and deductions, both sides of fund postings, and the Fund 153 year-end ledger. Match payees, purposes, payments, invoices, reimbursements and remaining restricted funds. Distinguish collection allowances, vendor payments and subsidies. Exclude private tax returns and guest details. For accounts 259 and 917, reconcile the May amendment to the June projections and final ledger. Distinguish project designs from built work and match each payee to dated disbursements, deliverables and any documented source split. Reconcile final carryforward and interfund returns.",
       "cadence_days": 7,
       "sources": [
         {
@@ -3654,7 +3654,17 @@
             "Hotel Motel Tax",
             "Hotel/Motel Tax",
             "Occupancy Tax",
-            "Fund 153"
+            "Fund 153",
+            "CT Consultants",
+            "Verdantas",
+            "Jones Lang LaSalle",
+            "JLL",
+            "Designsensory",
+            "Advance Travel and Tourism",
+            "Tripadvisor",
+            "Main Street Lot",
+            "Lot Main Street",
+            "Other Professional Services"
           ],
           "dynamic_index": true,
           "index_gap": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
@@ -3678,7 +3688,17 @@
             "Hotel Motel Tax",
             "Hotel/Motel Tax",
             "Occupancy Tax",
-            "Fund 153"
+            "Fund 153",
+            "CT Consultants",
+            "Verdantas",
+            "Jones Lang LaSalle",
+            "JLL",
+            "Designsensory",
+            "Advance Travel and Tourism",
+            "Tripadvisor",
+            "Main Street Lot",
+            "Lot Main Street",
+            "Other Professional Services"
           ],
           "dynamic_index": true,
           "index_gap": "No eligible new city meeting file appeared on the checked index.",
@@ -3725,6 +3745,62 @@
           "observation": "The FY26 column contains projections across the whole fund, including professional services and the Main Street lot.",
           "date": "2026-12-08",
           "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        },
+        {
+          "title": "May 26 city packet · ordinance 2026-04",
+          "url": "https://cms2.revize.com/revize/mcminnville/05%2026%202026%20BoMA%20Packet.pdf?t=202605221747410#page=7",
+          "locator": "PDF page 7, amended budget column",
+          "observation": "Fund 153 accounts 31921, 31923, 259 and 917.",
+          "date": "2026-12-08",
+          "sha256": "18cdda576838afd3ffd5a7a370fc4dda23640296d1746729337555bf98337b45"
+        },
+        {
+          "title": "June 9 city packet · Tourism Fund balance",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=81",
+          "locator": "PDF page 81, FY2026 estimated actual and FY2027 budget columns",
+          "observation": "The estimated closing fund balance carries forward into the following budget.",
+          "date": "2026-12-08",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        },
+        {
+          "title": "April 22, 2025 city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2004%2022%202025.docx?t=202505121253180",
+          "locator": "Amendment to resolution 2024-26",
+          "observation": "Board raised CT Consultants’ total design fee from $28,500 to $34,500.",
+          "date": "2026-12-08",
+          "sha256": "c199fd5ce24a0b2b7b98d930e3d681f8362f05ef22455bec0b84afed721e8b42"
+        },
+        {
+          "title": "City project page for The Lot",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/the-lot",
+          "locator": "June 5 conceptual design presentation and supporting documents",
+          "observation": "The city identifies the Verdantas design team and links the concepts.",
+          "date": "2026-12-08",
+          "sha256": "5035e52f4c4281c4b388bd631af1733a2c88dae27d5b6c6d04ded4e8bff1661b"
+        },
+        {
+          "title": "May 13, 2025 city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2005%2013%202025.docx?t=202505281611580",
+          "locator": "Resolution 2025-18, roll call",
+          "observation": "Board approved the tourism planning agreement.",
+          "date": "2026-12-08",
+          "sha256": "bc4e8c7a7a00fb921aff415b1b62a7d8fd7338f70961a3614ab1cf27b8689499"
+        },
+        {
+          "title": "August 26, 2025 city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2008%2026%202025.docx?t=202509151127420",
+          "locator": "Resolutions 2025-38 and 2025-39",
+          "observation": "Board authorized two separate marketing contracts.",
+          "date": "2026-12-08",
+          "sha256": "336aab14c331e5cca1c142586c1135fdbf6904fdb91b4b33240b88d74268235c"
+        },
+        {
+          "title": "August 12, 2025 city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2008%2012%202025.docx?t=202508271303150",
+          "locator": "Resolution 2025-27",
+          "observation": "Tripadvisor agreement for $25,000 authorized.",
+          "date": "2026-12-08",
+          "sha256": "0046b48c5a4b290a7bc920b9e8be75bd67aff5a4c7404bbef3077644c4a5c859"
         }
       ]
     },

@@ -1369,6 +1369,110 @@
             "observation": "The FY26 column contains projections across the whole fund, including professional services and the Main Street lot.",
             "date": "2026-12-08",
             "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+          },
+          {
+            "title": "May 26 city packet · ordinance 2026-04",
+            "url": "https://cms2.revize.com/revize/mcminnville/05%2026%202026%20BoMA%20Packet.pdf?t=202605221747410#page=7",
+            "locator": "PDF page 7, amended budget column",
+            "observation": "Fund 153 accounts 31921, 31923, 259 and 917.",
+            "date": "2026-12-08",
+            "sha256": "18cdda576838afd3ffd5a7a370fc4dda23640296d1746729337555bf98337b45"
+          },
+          {
+            "title": "May 26 meeting minutes in the June 9 packet",
+            "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=3",
+            "locator": "PDF page 3, consent agenda",
+            "observation": "Final reading of tourism budget amendment approved.",
+            "date": "2026-12-08",
+            "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+          },
+          {
+            "title": "June 9 city packet · Tourism Fund balance",
+            "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=81",
+            "locator": "PDF page 81, FY2026 estimated actual and FY2027 budget columns",
+            "observation": "The estimated closing fund balance carries forward into the following budget.",
+            "date": "2026-12-08",
+            "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+          },
+          {
+            "title": "May 13, 2025 city minutes",
+            "url": "https://www.mcminnvilletn.gov/Minutes%2005%2013%202025.docx?t=202505281611580",
+            "locator": "Resolution 2025-18, roll call",
+            "observation": "Board approved the tourism planning agreement.",
+            "date": "2026-12-08",
+            "sha256": "bc4e8c7a7a00fb921aff415b1b62a7d8fd7338f70961a3614ab1cf27b8689499"
+          },
+          {
+            "title": "Tourism plan payment terms",
+            "url": "https://cms2.revize.com/revize/mcminnville/20250513%20BoMA%20Packet%20-%20Reduced.pdf#page=44",
+            "locator": "PDF page 44, resolution paragraph 3",
+            "observation": "Payment schedule conditions the last payment on submission and acceptance.",
+            "date": "2026-12-08",
+            "sha256": "139f863dc86de596631ae3ed41018f14a2475561d97144cc3690a78239fa50e4"
+          },
+          {
+            "title": "April 22, 2025 city minutes",
+            "url": "https://www.mcminnvilletn.gov/Minutes%2004%2022%202025.docx?t=202505121253180",
+            "locator": "Amendment to resolution 2024-26",
+            "observation": "Board raised CT Consultants’ total design fee from $28,500 to $34,500.",
+            "date": "2026-12-08",
+            "sha256": "c199fd5ce24a0b2b7b98d930e3d681f8362f05ef22455bec0b84afed721e8b42"
+          },
+          {
+            "title": "City’s Downtown Park Improvement Plan",
+            "url": "https://media-assets-eng.zencity.io/builder-documents/2d42e2cb-b82b-4d72-bf67-c6e6b139be59-1773965432181-Conceptual_Design_Presented_6-5-25.pdf",
+            "locator": "PDF pages 3–15, site concepts and building views",
+            "observation": "Concepts presented June 5, 2025, linked by the city project page.",
+            "date": "2026-12-08",
+            "sha256": "b309216cb5568a25605f81daf6c8269d4db2b35b5ff756ab936e08c2b8f9dc9b"
+          },
+          {
+            "title": "City project page for The Lot",
+            "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/the-lot",
+            "locator": "June 5 conceptual design presentation and supporting documents",
+            "observation": "The city identifies the Verdantas design team and links the concepts.",
+            "date": "2026-12-08",
+            "sha256": "5035e52f4c4281c4b388bd631af1733a2c88dae27d5b6c6d04ded4e8bff1661b"
+          },
+          {
+            "title": "August 26, 2025 city minutes",
+            "url": "https://www.mcminnvilletn.gov/Minutes%2008%2026%202025.docx?t=202509151127420",
+            "locator": "Resolutions 2025-38 and 2025-39",
+            "observation": "Board authorized two separate marketing contracts.",
+            "date": "2026-12-08",
+            "sha256": "336aab14c331e5cca1c142586c1135fdbf6904fdb91b4b33240b88d74268235c"
+          },
+          {
+            "title": "August 12, 2025 city minutes",
+            "url": "https://www.mcminnvilletn.gov/Minutes%2008%2012%202025.docx?t=202508271303150",
+            "locator": "Resolution 2025-27",
+            "observation": "Tripadvisor agreement for $25,000 authorized.",
+            "date": "2026-12-08",
+            "sha256": "0046b48c5a4b290a7bc920b9e8be75bd67aff5a4c7404bbef3077644c4a5c859"
+          },
+          {
+            "title": "City Finance reports",
+            "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+            "locator": "Financial reporting dashboard links, checked December 8, 2026",
+            "observation": "The public listing checked did not yield the FY2026 Fund 153 transaction ledger or invoices.",
+            "date": "2026-12-08",
+            "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e"
+          },
+          {
+            "title": "City tourism marketing scope",
+            "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260728.pdf?t=202607231631300#page=20",
+            "locator": "July 28 packet, PDF page 20",
+            "observation": "The city acknowledged receipt of new brand guidelines and described implementation as pending.",
+            "date": "2026-12-08",
+            "sha256": "e6829b4945dbf0d3ccce6d1fa57dbe1e731148e3569c9363ceb3e44a1203f8df"
+          },
+          {
+            "title": "Designsensory proposal, prior campaign results",
+            "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260728.pdf?t=202607231631300#page=144",
+            "locator": "July 28 packet, PDF page 144",
+            "observation": "The vendor reported fall 2025 digital impressions. No independent verification or resulting room-night count established.",
+            "date": "2026-12-08",
+            "sha256": "e6829b4945dbf0d3ccce6d1fa57dbe1e731148e3569c9363ceb3e44a1203f8df"
           }
         ],
         "appropriation_lines": [
@@ -1512,12 +1616,72 @@
                 "source": 8
               },
               {
-                "title": "What was it spent on?",
-                "text": "The June budget lists professional services and the Main Street lot among projected tourism costs. The fund also takes in grants and other revenue. To identify who was paid with lodging-tax dollars, we need the year-end ledger, named payees, invoices and any grant reimbursements.",
-                "source": 9
+                "title": "What did the city budget for these two items?",
+                "text": "The May 26 amendment put $220,765 in Other Professional Services (account 259) and $9,280.20 in Lot–Main Street (917). The June 9 schedule projected $235,500 and $100,000 for the same fiscal year. The June schedule also lists advertising separately under 237. None of these three accounts names the vendors paid.",
+                "source": 10,
+                "also_cite": [
+                  11,
+                  9
+                ]
+              },
+              {
+                "title": "Who did the city hire for professional work?",
+                "text": "On May 13, 2025, the board authorized $110,000 for Jones Lang LaSalle Americas (JLL) to prepare a tourism strategy. The payment terms tie the last installment to acceptance of the findings. We found the scope and vote. We still need the accepted plan, invoices and dated payments to identify how much fell in FY2025–26 or in account 259.",
+                "source": 13,
+                "also_cite": [
+                  14
+                ]
+              },
+              {
+                "title": "Which other contracts could appear in the ledger?",
+                "text": "The board authorized Designsensory for $139,000 in marketing and creative services, Advance Travel & Tourism for $50,000 in marketing, and Tripadvisor for $25,000. A contract can span fiscal years or charge advertising and other accounts. Adding the contract prices would give a misleading spending total. Ask for the city’s campaign delivery reports and account codes.",
+                "source": 18,
+                "also_cite": [
+                  19
+                ]
+              },
+              {
+                "title": "What evidence is there of marketing work?",
+                "text": "In July 2026 the city said it had received new brand guidelines. Designsensory reported 1.47 million ad impressions for the fall 2025 campaign. Impressions count times ads were shown. They do not establish how many people booked a room, how much business came to town, or what the city paid.",
+                "source": 21,
+                "also_cite": [
+                  22
+                ]
+              },
+              {
+                "title": "What did residents get at the Main Street lot?",
+                "text": "The city identifies CT Consultants, a Verdantas company, as the design firm. On April 22, 2025 the board added $6,000 for another design, raising the fee from $28,500 to $34,500. Residents can open the drawings presented June 5, before FY2025–26 began. They show site options and building views. The amount paid to the designer, later construction and any acceptance of built work remain unverified.",
+                "source": 15,
+                "also_cite": [
+                  17,
+                  16
+                ]
+              },
+              {
+                "title": "How much lodging tax paid each bill?",
+                "text": "The May amendment budgeted $147,000 from the two lodging taxes. The June estimate was $154,000. Fund 153 also had grants, interest and an opening balance. The Finance reports and meeting records we reviewed do not identify a lodging-tax share for either account or any vendor. The year-end ledger, reimbursements and any existing allocation worksheet would settle how far the money can be traced.",
+                "source": 10,
+                "also_cite": [
+                  8,
+                  20
+                ]
+              },
+              {
+                "title": "Should leftover money go back to the General Fund?",
+                "text": "The city approved $203,395, the amount it originally expected in lodging taxes. A lower collection creates no cash to return. Money actually collected for tourism can remain in the city’s tourism fund. The June budget carried an estimated $280,088 from the end of FY2026 into the beginning of FY2027. That is the whole fund, including other sources. We still need the final closing balance, commitments, refunds and both entries for any transfer back.",
+                "source": 12,
+                "also_cite": [
+                  3,
+                  6
+                ]
               }
             ],
-            "followup": "city-tourism-tax"
+            "followup": "city-tourism-tax",
+            "records_request": {
+              "subject": "FY2025–26 McMinnville Tourism Fund 153 — professional services and Main Street lot",
+              "message": "Dear Ms. Rutledge,\n\nPlease provide the following existing City Finance and Tourism records for July 1, 2025 through June 30, 2026. Electronic copies or public links are welcome.\n\n1. The final Fund 153 ledger and payables detail for Other Professional Services (259) and Lot–Main Street (917), with vendor, date, amount, invoice and payment reference, account and funding source where recorded. Please include related credits, voids and grant reimbursements.\n\n2. The related contracts, amendments, paid invoices and records of delivery or acceptance, including the tourism strategy, campaign reports, lot designs and any completed construction. Please include any existing record showing which account paid each bill if a related charge was booked elsewhere.\n\n3. The filed FY2025–26 hotel/motel tax report and year-end reconciliation showing opening and closing balances, aggregate lodging taxes collected, grant receipts, commitments and carryforward. For any refund or transfer back to the General Fund, please include the authority and both funds’ entries. An existing funding-source breakdown is welcome even if it only covers the fund as a whole.\n\nPlease send the ledger first if that is easiest. Please omit guest details, private taxpayer returns and bank account numbers, and let me know before incurring any fees. Thank you.",
+              "collect": "Share the dated ledger, invoices or project acceptance records and any written explanation of funds carried forward or returned. A partial response is useful."
+            }
           },
           {
             "section": 13,

@@ -165,6 +165,12 @@ def inventory(root):
             add(city["id"], f"/issues/{row['id']}/", {"office":city["custodian"],
                 "message":city["question"], "collect":city["evidence_standard"],
                 "basis":row["city_funding"]["evidence"][0]["url"], "task_ids":[city["id"]]}, "city-funding")
+            for line in row["city_funding"]["appropriation_lines"]:
+                if request := line.get("records_request"):
+                    task = tasks[line["followup"]]
+                    add(task["id"], f"/issues/{row['id']}/", {"office":task["custodian"],
+                        "message":request["message"], "collect":request["collect"],
+                        "basis":task["evidence"][0]["url"], "task_ids":[task["id"]]}, f"city-funding-line-{line['section']}")
     for row in load(root,"grants")["records"]:
         proposal = grant_proposal(row)
         add(proposal["task_ids"][0], "/grants/", proposal, row["id"])

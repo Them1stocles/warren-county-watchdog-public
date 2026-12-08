@@ -117,3 +117,5 @@ main .resident-help blockquote {font: inherit; margin: .45rem 0 .6rem; padding: 
 .resident-help .help-status {padding-left:.45rem}
 .resident-help .help-steps p {margin: .4rem 0 .65rem; max-width: 70ch}
 .resident-help :is(a,button):focus-visible {outline:3px solid #1c6178;outline-offset:3px}
+
+#city-tourism-tax-help blockquote { white-space: pre-line; }
