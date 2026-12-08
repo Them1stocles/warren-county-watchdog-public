@@ -53,6 +53,8 @@ assets/issues/volunteer-behavioral-health.png
 assets/issues/wascon-pump.png
 assets/issues/wholesalers-property.png
 assets/public-desk.png
+assets/replay.css
+assets/replay.js
 assets/site.css
 assets/site.js
 assets/watchdog-rider-small.png
@@ -79,6 +81,7 @@ contractors/volunteer-behavioral-health/index.html
 contractors/wascon-pump/index.html
 contractors/wholesalers-property/index.html
 county-commission/index.html
+electricity/day.json
 electricity/index.html
 guide/index.html
 index.html

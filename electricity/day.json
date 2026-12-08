@@ -1,0 +1,721 @@
+{
+  "date": "2025-12-09",
+  "timezone": "America/Chicago",
+  "area": "TVA",
+  "source": {
+    "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv",
+    "sha256": "1146158b972439db7c7f4cc7d0491e07644ddbf244d03b8ecb44cb2c833d10f1",
+    "documentation": "https://www.eia.gov/electricity/930-content/about.html",
+    "locator": "Form EIA-930, TVA, Data Date 12/09/2025, hours 1–24, reported columns",
+    "retrieved_at": "2026-12-08T15:10:21+00:00"
+  },
+  "definitions": {
+    "mix_mw": "Average regional net generation during the hour in MW. Negative values represent net consumption; null means no complete reading. Solar and wind each combine paired-storage and standalone categories.",
+    "shares": "Use reported regional net generation as the denominator. Rounded fuel readings can differ slightly from reported total generation.",
+    "net_interchange_mw": "Positive is net export; negative is net import. Interchange and demand are separately reported regional measurements."
+  },
+  "fuels": [
+    {
+      "id": "nuclear",
+      "label": "Nuclear",
+      "columns": [
+        "Net Generation (MW) from Nuclear"
+      ]
+    },
+    {
+      "id": "gas",
+      "label": "Natural gas",
+      "columns": [
+        "Net Generation (MW) from Natural Gas"
+      ]
+    },
+    {
+      "id": "coal",
+      "label": "Coal",
+      "columns": [
+        "Net Generation (MW) from Coal"
+      ]
+    },
+    {
+      "id": "hydro",
+      "label": "Hydropower",
+      "columns": [
+        "Net Generation (MW) from Hydropower Excluding Pumped Storage"
+      ]
+    },
+    {
+      "id": "solar",
+      "label": "Solar including paired batteries",
+      "columns": [
+        "Net Generation (MW) from Solar without Integrated Battery Storage",
+        "Net Generation (MW) from Solar with Integrated Battery Storage"
+      ]
+    },
+    {
+      "id": "oil",
+      "label": "Petroleum",
+      "columns": [
+        "Net Generation (MW) from All Petroleum Products"
+      ]
+    },
+    {
+      "id": "wind",
+      "label": "Wind including paired batteries",
+      "columns": [
+        "Net Generation (MW) from Wind without Integrated Battery Storage",
+        "Net Generation (MW) from Wind with Integrated Battery Storage"
+      ]
+    },
+    {
+      "id": "pumped_storage",
+      "label": "Pumped storage",
+      "columns": [
+        "Net Generation (MW) from Pumped Storage"
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "Battery storage",
+      "columns": [
+        "Net Generation (MW) from Battery Storage"
+      ]
+    },
+    {
+      "id": "other_storage",
+      "label": "Other storage",
+      "columns": [
+        "Net Generation (MW) from Other Energy Storage"
+      ]
+    },
+    {
+      "id": "unknown_storage",
+      "label": "Unspecified storage",
+      "columns": [
+        "Net Generation (MW) from Unknown Energy Storage"
+      ]
+    },
+    {
+      "id": "geothermal",
+      "label": "Geothermal",
+      "columns": [
+        "Net Generation (MW) from Geothermal"
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other fuels",
+      "columns": [
+        "Net Generation (MW) from Other Fuel Sources"
+      ]
+    },
+    {
+      "id": "unknown_fuel",
+      "label": "Unspecified fuels",
+      "columns": [
+        "Net Generation (MW) from Unknown Fuel Sources"
+      ]
+    }
+  ],
+  "hours": [
+    {
+      "hour": 0,
+      "start_utc": "2025-12-09T06:00Z",
+      "end_utc": "2025-12-09T07:00Z",
+      "source_row": 246794,
+      "total_mw": 20376,
+      "demand_mw": 21720,
+      "net_interchange_mw": -1350,
+      "mix_mw": {
+        "nuclear": 8464,
+        "gas": 7550,
+        "coal": 3091,
+        "hydro": 1219,
+        "solar": -2,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -3,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 57,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 1,
+      "start_utc": "2025-12-09T07:00Z",
+      "end_utc": "2025-12-09T08:00Z",
+      "source_row": 246795,
+      "total_mw": 20372,
+      "demand_mw": 21712,
+      "net_interchange_mw": -1342,
+      "mix_mw": {
+        "nuclear": 8485,
+        "gas": 7509,
+        "coal": 3106,
+        "hydro": 1224,
+        "solar": -3,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 53,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 2,
+      "start_utc": "2025-12-09T08:00Z",
+      "end_utc": "2025-12-09T09:00Z",
+      "source_row": 246796,
+      "total_mw": 20485,
+      "demand_mw": 21825,
+      "net_interchange_mw": -1341,
+      "mix_mw": {
+        "nuclear": 8460,
+        "gas": 7680,
+        "coal": 3102,
+        "hydro": 1196,
+        "solar": -9,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 3,
+      "start_utc": "2025-12-09T09:00Z",
+      "end_utc": "2025-12-09T10:00Z",
+      "source_row": 246797,
+      "total_mw": 21062,
+      "demand_mw": 22316,
+      "net_interchange_mw": -1258,
+      "mix_mw": {
+        "nuclear": 8477,
+        "gas": 7879,
+        "coal": 3102,
+        "hydro": 1552,
+        "solar": -4,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 57,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 4,
+      "start_utc": "2025-12-09T10:00Z",
+      "end_utc": "2025-12-09T11:00Z",
+      "source_row": 246798,
+      "total_mw": 22034,
+      "demand_mw": 23178,
+      "net_interchange_mw": -1147,
+      "mix_mw": {
+        "nuclear": 8457,
+        "gas": 8106,
+        "coal": 3097,
+        "hydro": 2155,
+        "solar": 14,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 149,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 55,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 5,
+      "start_utc": "2025-12-09T11:00Z",
+      "end_utc": "2025-12-09T12:00Z",
+      "source_row": 246799,
+      "total_mw": 23447,
+      "demand_mw": 24702,
+      "net_interchange_mw": -1262,
+      "mix_mw": {
+        "nuclear": 8478,
+        "gas": 8423,
+        "coal": 3088,
+        "hydro": 2687,
+        "solar": 55,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 661,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 6,
+      "start_utc": "2025-12-09T12:00Z",
+      "end_utc": "2025-12-09T13:00Z",
+      "source_row": 246800,
+      "total_mw": 24771,
+      "demand_mw": 26023,
+      "net_interchange_mw": -1253,
+      "mix_mw": {
+        "nuclear": 8452,
+        "gas": 8806,
+        "coal": 3160,
+        "hydro": 2854,
+        "solar": -3,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 1445,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 7,
+      "start_utc": "2025-12-09T13:00Z",
+      "end_utc": "2025-12-09T14:00Z",
+      "source_row": 246801,
+      "total_mw": 24850,
+      "demand_mw": 26097,
+      "net_interchange_mw": -1247,
+      "mix_mw": {
+        "nuclear": 8480,
+        "gas": 8779,
+        "coal": 3204,
+        "hydro": 2841,
+        "solar": 84,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 1405,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 8,
+      "start_utc": "2025-12-09T14:00Z",
+      "end_utc": "2025-12-09T15:00Z",
+      "source_row": 246802,
+      "total_mw": 23615,
+      "demand_mw": 24997,
+      "net_interchange_mw": -1376,
+      "mix_mw": {
+        "nuclear": 8470,
+        "gas": 8129,
+        "coal": 3109,
+        "hydro": 2847,
+        "solar": 242,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 763,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 9,
+      "start_utc": "2025-12-09T15:00Z",
+      "end_utc": "2025-12-09T16:00Z",
+      "source_row": 246803,
+      "total_mw": 22411,
+      "demand_mw": 23776,
+      "net_interchange_mw": -1347,
+      "mix_mw": {
+        "nuclear": 8484,
+        "gas": 7448,
+        "coal": 3067,
+        "hydro": 2553,
+        "solar": 436,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 366,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 10,
+      "start_utc": "2025-12-09T16:00Z",
+      "end_utc": "2025-12-09T17:00Z",
+      "source_row": 246804,
+      "total_mw": 21491,
+      "demand_mw": 22859,
+      "net_interchange_mw": -1339,
+      "mix_mw": {
+        "nuclear": 8474,
+        "gas": 7195,
+        "coal": 3062,
+        "hydro": 2146,
+        "solar": 544,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 15,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 54,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 11,
+      "start_utc": "2025-12-09T17:00Z",
+      "end_utc": "2025-12-09T18:00Z",
+      "source_row": 246805,
+      "total_mw": 20194,
+      "demand_mw": 21591,
+      "net_interchange_mw": -1335,
+      "mix_mw": {
+        "nuclear": 8457,
+        "gas": 6531,
+        "coal": 3046,
+        "hydro": 1831,
+        "solar": 697,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -423,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 57,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 12,
+      "start_utc": "2025-12-09T18:00Z",
+      "end_utc": "2025-12-09T19:00Z",
+      "source_row": 246806,
+      "total_mw": 19355,
+      "demand_mw": 20818,
+      "net_interchange_mw": -1358,
+      "mix_mw": {
+        "nuclear": 8464,
+        "gas": 6615,
+        "coal": 3038,
+        "hydro": 1501,
+        "solar": 922,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1243,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 56,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 13,
+      "start_utc": "2025-12-09T19:00Z",
+      "end_utc": "2025-12-09T20:00Z",
+      "source_row": 246807,
+      "total_mw": 18719,
+      "demand_mw": 20259,
+      "net_interchange_mw": -1425,
+      "mix_mw": {
+        "nuclear": 8461,
+        "gas": 6267,
+        "coal": 3052,
+        "hydro": 1481,
+        "solar": 990,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1589,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 57,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 14,
+      "start_utc": "2025-12-09T20:00Z",
+      "end_utc": "2025-12-09T21:00Z",
+      "source_row": 246808,
+      "total_mw": 18327,
+      "demand_mw": 19808,
+      "net_interchange_mw": -1384,
+      "mix_mw": {
+        "nuclear": 8465,
+        "gas": 5813,
+        "coal": 3029,
+        "hydro": 1573,
+        "solar": 973,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1582,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 57,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 15,
+      "start_utc": "2025-12-09T21:00Z",
+      "end_utc": "2025-12-09T22:00Z",
+      "source_row": 246809,
+      "total_mw": 18536,
+      "demand_mw": 20018,
+      "net_interchange_mw": -1409,
+      "mix_mw": {
+        "nuclear": 8455,
+        "gas": 6170,
+        "coal": 3005,
+        "hydro": 1816,
+        "solar": 605,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -1567,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 52,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 16,
+      "start_utc": "2025-12-09T22:00Z",
+      "end_utc": "2025-12-09T23:00Z",
+      "source_row": 246810,
+      "total_mw": 20676,
+      "demand_mw": 21075,
+      "net_interchange_mw": -394,
+      "mix_mw": {
+        "nuclear": 8473,
+        "gas": 7202,
+        "coal": 3072,
+        "hydro": 2127,
+        "solar": 30,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -280,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 52,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 17,
+      "start_utc": "2025-12-09T23:00Z",
+      "end_utc": "2025-12-10T00:00Z",
+      "source_row": 246811,
+      "total_mw": 21842,
+      "demand_mw": 22241,
+      "net_interchange_mw": -403,
+      "mix_mw": {
+        "nuclear": 8461,
+        "gas": 7663,
+        "coal": 3092,
+        "hydro": 2429,
+        "solar": -23,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 166,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 54,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 18,
+      "start_utc": "2025-12-10T00:00Z",
+      "end_utc": "2025-12-10T01:00Z",
+      "source_row": 246812,
+      "total_mw": 22204,
+      "demand_mw": 22694,
+      "net_interchange_mw": -492,
+      "mix_mw": {
+        "nuclear": 8460,
+        "gas": 7769,
+        "coal": 3087,
+        "hydro": 2487,
+        "solar": -27,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 379,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 50,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 19,
+      "start_utc": "2025-12-10T01:00Z",
+      "end_utc": "2025-12-10T02:00Z",
+      "source_row": 246813,
+      "total_mw": 22146,
+      "demand_mw": 22786,
+      "net_interchange_mw": -643,
+      "mix_mw": {
+        "nuclear": 8454,
+        "gas": 7717,
+        "coal": 3077,
+        "hydro": 2493,
+        "solar": -22,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 375,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 52,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 20,
+      "start_utc": "2025-12-10T02:00Z",
+      "end_utc": "2025-12-10T03:00Z",
+      "source_row": 246814,
+      "total_mw": 21905,
+      "demand_mw": 22494,
+      "net_interchange_mw": -596,
+      "mix_mw": {
+        "nuclear": 8455,
+        "gas": 7828,
+        "coal": 3083,
+        "hydro": 2130,
+        "solar": -23,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 380,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 52,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 21,
+      "start_utc": "2025-12-10T03:00Z",
+      "end_utc": "2025-12-10T04:00Z",
+      "source_row": 246815,
+      "total_mw": 21294,
+      "demand_mw": 21878,
+      "net_interchange_mw": -584,
+      "mix_mw": {
+        "nuclear": 8382,
+        "gas": 7646,
+        "coal": 3154,
+        "hydro": 1707,
+        "solar": -26,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 378,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 53,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 22,
+      "start_utc": "2025-12-10T04:00Z",
+      "end_utc": "2025-12-10T05:00Z",
+      "source_row": 246816,
+      "total_mw": 20477,
+      "demand_mw": 20854,
+      "net_interchange_mw": -379,
+      "mix_mw": {
+        "nuclear": 8415,
+        "gas": 7395,
+        "coal": 3169,
+        "hydro": 1257,
+        "solar": -26,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": 214,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 53,
+        "unknown_fuel": 0
+      }
+    },
+    {
+      "hour": 23,
+      "start_utc": "2025-12-10T05:00Z",
+      "end_utc": "2025-12-10T06:00Z",
+      "source_row": 246817,
+      "total_mw": 19548,
+      "demand_mw": 20343,
+      "net_interchange_mw": -799,
+      "mix_mw": {
+        "nuclear": 8478,
+        "gas": 6658,
+        "coal": 3241,
+        "hydro": 1142,
+        "solar": -18,
+        "oil": 0,
+        "wind": 0,
+        "pumped_storage": -4,
+        "battery": 0,
+        "other_storage": 0,
+        "unknown_storage": null,
+        "geothermal": 0,
+        "other": 52,
+        "unknown_fuel": 0
+      }
+    }
+  ]
+}
