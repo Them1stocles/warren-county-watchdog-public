@@ -81,6 +81,7 @@ def official(url):
     if url.split("#", 1)[0] in {
         "https://wwvud.nexbillpayonline.com/notices-alerts/",
         "https://www.mesystem.net/about-us/board/",
+        "https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf",
         "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
         "https://webinq.lgccloud.com/webin/sites/42901/dashboard",
         "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",

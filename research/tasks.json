@@ -2692,6 +2692,15 @@
           "terms": [
             "reapportion"
           ]
+        },
+        {
+          "id": "minute-book-inventory",
+          "title": "State archive inventory for Warren County Clerk minute books",
+          "url": "https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf",
+          "terms": [
+            "reapportionment",
+            "commissioners"
+          ]
         }
       ],
       "evidence": [
@@ -2740,6 +2749,15 @@
             "minutes",
             "resolution",
             "agenda"
+          ]
+        },
+        {
+          "id": "certified-budget",
+          "title": "Warren County certified budget, commission expense schedule",
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410",
+          "terms": [
+            "county commission",
+            "board and committee members fees"
           ]
         }
       ],
