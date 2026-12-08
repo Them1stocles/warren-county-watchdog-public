@@ -1,0 +1,84 @@
+name: Refresh request inbox
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 13 * * *'
+permissions: {}
+concurrency:
+  group: watchdog-request-inbox
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      status: ${{ steps.inbox.outputs.status }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Confirm the operations store is inaccessible to a public reader
+        run: |
+          test "$(curl -sS --max-time 15 -o /dev/null -w '%{http_code}' https://api.github.com/repos/Them1stocles/warren-county-watchdog-operations)" = 404
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Them1stocles/warren-county-watchdog-operations
+          ref: main
+          path: private-store
+          sparse-checkout: outreach
+          ssh-key: ${{ secrets.WATCHDOG_MEETING_LEDGER_KEY }}
+      - name: Refresh private drafts and export dated milestones
+        id: inbox
+        env:
+          WATCHDOG_MAIL_SYNC: ${{ vars.WATCHDOG_MAIL_SYNC }}
+          MAIL_HOST: ${{ vars.WATCHDOG_IMAP_HOST }}
+          MAIL_ACCOUNT: ${{ secrets.WATCHDOG_MAIL_ACCOUNT }}
+          MAIL_APP_PASSWORD: ${{ secrets.WATCHDOG_MAIL_APP_PASSWORD }}
+          MAIL_SENT_FOLDER: ${{ vars.WATCHDOG_MAIL_SENT_FOLDER }}
+        run: |
+          set -eu
+          umask 077
+          for attempt in 1 2 3; do
+            git -C private-store fetch -q origin main
+            git -C private-store reset -q --hard FETCH_HEAD
+            git -C private-store clean -qfd -- outreach/drafts
+            if ! python3 -B outreach/mail_receipts.py private-store/outreach 2>"$RUNNER_TEMP/private-mail-error"; then
+              echo '::warning::Mailbox sync unavailable. Check the dedicated mailbox manually.'
+            fi
+            python3 -B outreach/inbox.py research private-store/outreach "$RUNNER_TEMP/outreach.json" 2>"$RUNNER_TEMP/private-error" || { echo 'Review the private approvals and receipt format.'; exit 1; }
+            git -C private-store add -- outreach/DECISIONS.md outreach/INBOX.md outreach/confirmed.json outreach/drafts
+            if git -C private-store diff --cached --quiet; then break; fi
+            git -C private-store -c user.name='Watchdog records desk' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Refresh private request inbox'
+            if git -C private-store push -q origin HEAD:main; then break; fi
+            test "$attempt" -lt 3
+          done
+          printf 'status=%s\n' "$(cat "$RUNNER_TEMP/outreach.json")" >> "$GITHUB_OUTPUT"
+  publish-status:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - name: Preserve public milestones
+        env:
+          PUBLIC_STATUS: ${{ needs.prepare.outputs.status }}
+        run: |
+          set -eu
+          for attempt in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard FETCH_HEAD
+            printf '%s\n' "$PUBLIC_STATUS" > research/request-status.json
+            git add -- research/request-status.json
+            if git diff --cached --quiet; then exit 0; fi
+            git -c user.name='Watchdog records desk' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Refresh public request milestones'
+            if git push -q origin HEAD:main; then exit 0; fi
+          done
+          exit 1

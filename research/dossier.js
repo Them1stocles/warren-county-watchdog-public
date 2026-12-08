@@ -263,6 +263,13 @@ async function display() {
     if (Date.parse(entry.date) < Date.now()) item.append(element('small','Recheck due · awaiting the next run'));
     calendar.append(item);
   }
+  const requestDue = document.getElementById('request-due');
+  if (requestDue && due.length) {
+    const next = due[0];
+    const nextLink = element('a', next.task.title);
+    nextLink.href = '#' + encodeURIComponent(next.task.id);
+    requestDue.replaceChildren('Next scheduled record check · ', time(next.date, true), ' · ', nextLink);
+  }
   if (due.length) calendar.after(calendarDownload(due, logAvailable ? log.value.as_of : null));
   if (!due.length) {
     const message = tasks.length && closed === tasks.length ? 'All assigned checks are closed with cited evidence.' : 'Recheck dates appear after the first attempt.';
@@ -276,3 +283,31 @@ async function display() {
   if (target?.classList.contains('task')) target.scrollIntoView();
 }
 display().catch(() => { document.getElementById('update').textContent = 'The research log could not be displayed. Its JSON files can be opened directly.'; });
+
+async function showRequestStatus() {
+  const section = document.getElementById('request-progress');
+  if (!section) return;
+  const target = document.getElementById('request-status');
+  const register = await load('request-status.json');
+  const labels = {sent:'Request sent', acknowledged:'Receipt acknowledged', referred:'Referred to another office',
+    mail_reply:'Matching email reply observed · review pending', reply:'Reply reviewed', partial:'Some records received', fee:'Fee estimate received', agenda:'Listed on a meeting agenda',
+    discussed:'Discussed at a meeting', decision:'Decision recorded', verified:'Supporting evidence reviewed for this request'};
+  const events = register.cases[section.dataset.case] || [];
+  if (!events.length) {
+    target.textContent = 'No confirmed Watchdog request on file as of ' + formatDate(register.checked) + '.';
+    return;
+  }
+  const list = element('ul');
+  for (const event of [...events].sort((a,b) => a.date.localeCompare(b.date))) {
+    if (!Object.hasOwn(labels, event.stage)) continue;
+    const row = element('li',formatDate(event.date) + ' · ' + labels[event.stage] + ' · ');
+    const link = element('a', 'Research task');
+    link.href = '#' + encodeURIComponent(event.task);
+    row.append(link);
+    if (event.next_review) row.append(' · Follow-up review ' + formatDate(event.next_review));
+    list.append(row);
+  }
+  target.textContent = 'Confirmed Watchdog outreach through ' + formatDate(register.checked);
+  target.after(list);
+}
+showRequestStatus().catch(() => {});

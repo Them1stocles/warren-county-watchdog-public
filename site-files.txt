@@ -118,6 +118,7 @@ research/lead-assignments.json
 research/log.json
 research/meeting-log.json
 research/purchasing-rules.json
+research/request-status.json
 research/tasks.json
 sample/library-repair/index.html
 water/index.html
