@@ -95,3 +95,38 @@ jobs:
           persist-credentials: false
       - name: Recalculate the dated TVA-area nuclear share
         run: python3 energy_desk/generation.py
+  board-records:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Read the previous electricity board receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=electricity-board-records&per_page=20" \
+            --jq '[.artifacts[] | select(.expired == false and .workflow_run.head_branch == "main")] | sort_by(.created_at) | last | .workflow_run.id // empty' > "$RUNNER_TEMP/prior-board-id"
+          prior=$(cat "$RUNNER_TEMP/prior-board-id")
+          if [ -n "$prior" ]; then
+            gh run download "$prior" --name electricity-board-records --dir previous
+          fi
+      - name: Look for rate decisions, contracts, credits and alternative supply records
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          if [ -f previous/decisions.json ]; then
+            python3 energy_desk/decisions.py --out decisions.json --previous previous/decisions.json
+          else
+            python3 energy_desk/decisions.py --out decisions.json
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always() && hashFiles('decisions.json') != ''
+        with:
+          name: electricity-board-records
+          path: decisions.json
+          overwrite: true
+          retention-days: 90

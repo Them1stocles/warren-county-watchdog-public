@@ -39,6 +39,26 @@
     const date = new Intl.DateTimeFormat('en-US', {dateStyle:'medium', timeStyle:'short',timeZone:'America/Chicago'}).format(new Date(run.created_at));
     const state = run.conclusion || run.status;
     status.replaceChildren(document.createTextNode((triggers[run.event] || 'Workflow run') + ' · ' + date + ' Central · ' + state + ' · attempt ' + run.run_attempt + '. '), link);
+    const jobs = await fetch(base + 'runs/' + run.id + '/attempts/' + run.run_attempt + '/jobs', {credentials:'omit', referrerPolicy:'no-referrer',signal:AbortSignal.timeout(6500)});
+    if (!jobs.ok) return;
+    const names = {
+      'annual-sales':'Annual residential prices',
+      'audit-costs':'Utility costs and transfers',
+      'regional-generation':'Regional nuclear generation',
+      'collect-tariff':'Published tariff listing',
+      'verify-tariff':'Independent tariff check and access limits',
+      'board-records':'Board decisions and supply records'
+    };
+    const list = document.querySelector('#energy-jobs');
+    for (const job of (await jobs.json()).jobs) {
+      if (!Object.hasOwn(names,job.name) || !Number.isSafeInteger(job.id)) continue;
+      const row = document.createElement('li'), a = document.createElement('a');
+      a.href = 'https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/' + run.id + '/job/' + job.id;
+      a.textContent = names[job.name];
+      row.append(a, document.createTextNode(' · ' + (job.conclusion || job.status)));
+      list.append(row);
+    }
+    list.hidden = !list.children.length;
   } catch {
     status.textContent = 'Live status could not be loaded. Use the run history below to check the latest receipt.';
   }
