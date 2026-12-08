@@ -1,6 +1,11 @@
 name: Review resident help paths
 on:
   workflow_dispatch:
+    inputs:
+      offices:
+        description: "Office IDs to recheck, comma-separated (blank runs the rotating check)"
+        required: false
+        type: string
   workflow_run:
     workflows: ["Research checks"]
     branches: [main]
@@ -39,11 +44,14 @@ jobs:
           persist-credentials: false
       - name: Review open topics and official contact paths
         shell: bash
+        env:
+          CONTACT_OFFICES: ${{ inputs.offices }}
         run: |
           options=()
           case "$GITHUB_EVENT_NAME" in
             schedule|workflow_dispatch) options+=(--check-links) ;;
           esac
+          if [[ -n "$CONTACT_OFFICES" ]]; then options+=(--offices "$CONTACT_OFFICES"); fi
           python3 -B research/participation_review.py "${options[@]}" --output "$RUNNER_TEMP/resident-help-review.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

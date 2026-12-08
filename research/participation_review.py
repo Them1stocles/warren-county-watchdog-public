@@ -26,7 +26,8 @@ DIRECTORIES = {
     "warrencountytn.granicus.com", "comptroller.tn.gov", "www.comptroller.tn.gov",
     "www.mtas.tennessee.edu", "www.ctas.tennessee.edu", "www.tntech.edu", "warrencountyecd.com",
     "tcatmcminnville.edu", "www.mainstreetmcminnville.org", "tennessee.edu",
-    "about.ascension.org", "tntrafficsafety.org", "comptroller.extglb.tn.gov",
+    "about.ascension.org", "tntrafficsafety.org", "www.tbr.edu", "tdepublicschools.ondemand.sas.com",
+    "cms2.revize.com",
 }
 CONTACT_TTL_DAYS = 90
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
@@ -201,7 +202,10 @@ def probe(url):
         return "outside probe allowlist"
     opener = build_opener(NoRedirect())
     for attempt in range(2):
-        request = Request(url, headers={"Range":"bytes=0-1023", "User-Agent":"WarrenCountyWatchdog/1.0 (official contact route check)"})
+        headers = {"User-Agent": "WarrenCountyWatchdog/1.0 (official contact route check)"}
+        if urlsplit(url).path.lower().endswith(".pdf"):
+            headers["Range"] = "bytes=0-1023"
+        request = Request(url, headers=headers)
         try:
             with opener.open(request, timeout=5) as response:
                 response.read(1024)
@@ -218,14 +222,22 @@ def probe(url):
             return "connection unavailable"
 
 
-def check_directories(offices, day, fetch=None):
+def check_directories(offices, day, fetch=None, focus=()):
     urls = sorted({o[k] for o in offices.values() for k in ("url","form_url","email_source") if o.get(k)})
     receipts = dict.fromkeys(urls, "not probed this run")
+    if set(focus) - offices.keys():
+        raise ValueError("Unrecognized office ID in contact recheck")
     if urls and fetch:
         documents = sorted({u.split("#", 1)[0] for u in urls})
         first = ((day.toordinal() // 7) * MAX_PROBES) % len(documents)
+        selection = (documents[first:] + documents[:first])[:MAX_PROBES]
+        if focus:
+            selection = sorted({offices[key][field].split("#", 1)[0] for key in focus
+                                for field in ("url", "form_url", "email_source") if offices[key].get(field)})
+            if len(selection) > MAX_PROBES:
+                raise ValueError("Requested offices exceed one bounded contact recheck")
         checked = {}
-        for i, url in enumerate((documents[first:] + documents[:first])[:MAX_PROBES]):
+        for i, url in enumerate(selection):
             if i:
                 time.sleep(.65)
             checked[url] = fetch(url)
@@ -268,11 +280,11 @@ def valid_return(href, proposal):
             and origin.fragment == proposal["anchor"])
 
 
-def review(root, now, fetch=None):
+def review(root, now, fetch=None, focus=()):
     expected, cards = inventory(root)
     directory = load(root, "help-contacts")
     offices = directory["offices"]
-    probes = check_directories(offices, now.date(), fetch)
+    probes = check_directories(offices, now.date(), fetch, focus)
     attempts = {a["task_id"]:a for a in load(root, "log")["attempts"]}
     request_records = load(root, "request-status")["cases"]
     latest_request = {r["task"]:r for events in request_records.values() for r in events}
@@ -367,8 +379,10 @@ def main():
     parser.add_argument("--site", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--check-links", action="store_true")
+    parser.add_argument("--offices", default="", help="Limit an on-demand link check to comma-separated directory IDs")
     args = parser.parse_args()
-    report = review(args.site, datetime.now(timezone.utc), probe if args.check_links else None)
+    focus = [s.strip() for s in args.offices.split(",") if s.strip()]
+    report = review(args.site, datetime.now(timezone.utc), probe if args.check_links else None, focus)
     args.output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     summary = (f"Reviewed **{report['topics']}** participation pathways. Found **{report['topics_with_cards']}** topic cards. "
                f"**{report['needs_card_review']}** pathways have editorial action items. "

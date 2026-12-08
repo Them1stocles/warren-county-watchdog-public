@@ -3,15 +3,16 @@
   "checked_on": "2026-12-08",
   "offices": {
     "city-records": {
-      "name": "City of McMinnville public records coordinator",
+      "name": "Libby Rutledge, McMinnville public records coordinator",
       "url": "https://www.mcminnvilletn.gov/departments/administration/freedom_of_information_act_%28open_records_request%29.php",
       "purpose": "Route an existing city record request to the custodian. For formal copies, follow the instructions on the city’s current form.",
-      "locator": "Open Records Request form, page 1, To field",
+      "locator": "City request form, page 1, To field. UT Municipal Technical Advisory Service, Libby Rutledge, work phone and email.",
       "checked_on": "2026-12-08",
       "email": "lrutledge@mcminnvilletn.gov",
-      "phone": "931-473-1200",
-      "email_source": "https://www.mcminnvilletn.gov/Public_Records_Request_SF1565%20_LRutledge.pdf#page=1",
-      "form_url": "https://www.mcminnvilletn.gov/Public_Records_Request_SF1565%20_LRutledge.pdf"
+      "phone": "931-473-1209",
+      "email_source": "https://www.mtas.tennessee.edu/official/libby-rutledge",
+      "form_url": "https://cms2.revize.com/revize/mcminnville/Public_Records_Request_SF1565%20_LRutledge.pdf",
+      "call_for": "Ask for the public records coordinator."
     },
     "city-finance": {
       "name": "McMinnville Finance Department",
@@ -91,14 +92,15 @@
       "phone": "931-473-2926"
     },
     "schools": {
-      "name": "Warren County Schools, Director’s Office",
-      "url": "https://www.warrenschools.com/district-departmentsandservices/director-of-schools-office",
+      "name": "Dr. Grant Swallows, Warren County Director of Schools",
+      "url": "https://tdepublicschools.ondemand.sas.com/district/00890",
       "purpose": "Route requests for district contracts, board actions and aggregate grant or service records.",
-      "locator": "Director’s Office, Grant Swallows; signed 2026–27 partnership, page 1, LEA contact",
+      "locator": "Tennessee School Report Cards, Warren County, About This District, Superintendent. Signed 2026–27 partnership, page 1, LEA Contact/Designee.",
       "checked_on": "2026-12-08",
       "email": "swallowsg@warrenschools.com",
-      "phone": "931-668-4022 ext. 11103",
-      "email_source": "https://www.tntech.edu/education/pdf/teachered/tep_schoolpartnerships/2026_27_Signed_Warren_Co.pdf#page=1"
+      "phone": "931-668-4022",
+      "email_source": "https://www.tntech.edu/education/pdf/teachered/tep_schoolpartnerships/2026_27_Signed_Warren_Co.pdf#page=1",
+      "call_for": "Ask the district office for the Director of Schools."
     },
     "county-utility": {
       "name": "Warren County Utility District office",
@@ -160,13 +162,14 @@
       "checked_on": "2026-12-08"
     },
     "tcat-workforce": {
-      "name": "TCAT McMinnville Workforce Development",
-      "url": "https://tcatmcminnville.edu/about/contact-us",
+      "name": "TCAT McMinnville campus office",
+      "url": "https://www.tbr.edu/institutions/tcat-mcminnville",
       "purpose": "Request the workforce training grant agreement, budget or aggregate program results from the college.",
-      "locator": "Contact Us, Quick Contacts, Workforce Development",
+      "locator": "Tennessee Board of Regents institution profile, McMinnville campus phone and general email.",
       "checked_on": "2026-12-08",
-      "email": "workforce@tcatmcminnville.edu",
-      "phone": "931-473-5587"
+      "email": "info@tcatmcminnville.edu",
+      "phone": "931-473-5587",
+      "call_for": "Ask for Workforce Development for training results or the Business Office for grant spending."
     },
     "main-street": {
       "name": "Main Street McMinnville",
@@ -219,13 +222,25 @@
       "phone": "615-770-1089"
     },
     "fire-grants": {
-      "name": "Tennessee State Fire Marshal’s Office, grants team",
-      "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities.html",
+      "name": "Tennessee State Fire Marshal’s Office, Director of Grants",
+      "url": "https://www.tn.gov/commerce/news/2026/1/21/tn-sfmo-announces-5million-grant-program-for-tn-rescue-squads.html",
       "purpose": "Ask the grant office to distinguish rescue squad recipients and identify an award letter or reimbursement.",
-      "locator": "Grant Opportunities, Rescue Squad Grant Program; grant FAQ, contact Director of Grants",
+      "locator": "Grant FAQ, If I have questions, who should I contact? The January 21, 2026 Rescue Squad grant announcement also gives Loren Haynes’s work number.",
       "checked_on": "2026-12-08",
       "email": "sfmo.grants@tn.gov",
-      "email_source": "https://comptroller.extglb.tn.gov/commerce/fire/departments/grant-opportunities/vfeat-faq.html"
+      "email_source": "https://www.tn.gov/commerce/fire/departments/grant-opportunities/vfeat-faq.html",
+      "phone": "615-806-3725",
+      "call_for": "Ask for Loren Haynes about the Rescue Squad Grant Program."
+    },
+    "tcat-contracts": {
+      "name": "Katie Severson, TCAT McMinnville campus contract officer",
+      "url": "https://www.tbr.edu/node/48459",
+      "email": "katherine.severson@tcatmcminnville.edu",
+      "phone": "931-473-5587",
+      "call_for": "Ask for the campus contract officer about the signed grant agreement.",
+      "purpose": "Locate signed agreements for TCAT workforce grants or identify the campus office holding them.",
+      "locator": "Tennessee Board of Regents, Campus Contract Officers, TCAT - McMinnville row.",
+      "checked_on": "2026-12-08"
     }
   }
 }
