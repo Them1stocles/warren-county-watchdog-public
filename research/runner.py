@@ -82,6 +82,7 @@ def official(url):
         return bool(re.fullmatch(r"https://meeting\.boeconnect\.net/Public/(?:Organization/3213|(?:Agenda|Minutes)/3213\?meeting=[0-9]{1,9})", url))
     if url.split("#", 1)[0] in {
         "https://wwvud.nexbillpayonline.com/notices-alerts/",
+        "https://wwvudtn.com/news/",
         "https://www.mesystem.net/about-us/board/",
         "https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf",
         "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",

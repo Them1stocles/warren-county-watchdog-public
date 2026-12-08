@@ -1,0 +1,1120 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-07",
+  "boards": {
+    "electric": {
+      "as_of": "2026-12-07",
+      "roster_basis": "Five seats listed by the electric system on December 7, 2026. The June 30, 2025 financial report independently names the same five. The directory lists management, counsel and the secretary separately by role.",
+      "members": [
+        {
+          "name": "Dr. Jeffrey McKinley",
+          "role": "Chair",
+          "term_or_period": "Listed June 30, 2025 and on the directory checked December 7, 2026. Individual term dates unverified.",
+          "source": {
+            "title": "McMinnville Electric System board directory",
+            "url": "https://www.mesystem.net/about-us/board/",
+            "locator": "Board Members section and appointment-term introduction, retrieved December 7, 2026",
+            "sha256": "30d796601cabf0eb6f59143a87f75555a5d3be9f03b15ee606b06765ea22d363"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Sally Brock",
+          "role": "Vice-chair",
+          "term_or_period": "Listed June 30, 2025 and on the directory checked December 7, 2026. Individual term dates unverified.",
+          "source": {
+            "title": "McMinnville Electric System board directory",
+            "url": "https://www.mesystem.net/about-us/board/",
+            "locator": "Board Members section and appointment-term introduction, retrieved December 7, 2026",
+            "sha256": "30d796601cabf0eb6f59143a87f75555a5d3be9f03b15ee606b06765ea22d363"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "William (Bill) Locke",
+          "role": "Board member",
+          "term_or_period": "Listed June 30, 2025 and on the directory checked December 7, 2026. Individual term dates unverified.",
+          "source": {
+            "title": "McMinnville Electric System board directory",
+            "url": "https://www.mesystem.net/about-us/board/",
+            "locator": "Board Members section and appointment-term introduction, retrieved December 7, 2026",
+            "sha256": "30d796601cabf0eb6f59143a87f75555a5d3be9f03b15ee606b06765ea22d363"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Deitra Dunlap",
+          "role": "Aldermanic representative",
+          "term_or_period": "Listed June 30, 2025 and on the directory checked December 7, 2026. Individual term dates unverified.",
+          "source": {
+            "title": "McMinnville Electric System board directory",
+            "url": "https://www.mesystem.net/about-us/board/",
+            "locator": "Board Members section and appointment-term introduction, retrieved December 7, 2026",
+            "sha256": "30d796601cabf0eb6f59143a87f75555a5d3be9f03b15ee606b06765ea22d363"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Michael Griffith",
+          "role": "Board member",
+          "term_or_period": "Listed June 30, 2025 and on the directory checked December 7, 2026. Individual term dates unverified.",
+          "source": {
+            "title": "McMinnville Electric System board directory",
+            "url": "https://www.mesystem.net/about-us/board/",
+            "locator": "Board Members section and appointment-term introduction, retrieved December 7, 2026",
+            "sha256": "30d796601cabf0eb6f59143a87f75555a5d3be9f03b15ee606b06765ea22d363"
+          },
+          "actual_status": "Individual payments have not been verified."
+        }
+      ],
+      "pay": [
+        {
+          "finding": "The June 30, 2025 list of officials reports $300 for each meeting attended by the chair and each of the four other members. It gives a rate, but contains no payment dates or totals for any individual.",
+          "source": {
+            "title": "McMinnville Electric System FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/3037-2025-c-mcminnvilleele-rpt-cpa437-12-23-25.pdf#page=3",
+            "locator": "PDF page 3 · List of Officials, June 30, 2025, note below the roster",
+            "sha256": "4ae17846b432e632bd47cd7587cbf4b21bf0e16e2f00fe6cbfc891a36c92de4d"
+          }
+        },
+        {
+          "finding": "The city code published in September 2025 sets a monthly allowance ceiling of $25 and permits necessary board travel and other expenses. It charges these costs to the utility. The report and code use different amounts and units.",
+          "source": {
+            "title": "McMinnville Municipal Code, September 2025 edition",
+            "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=38",
+            "locator": "PDF page 38 · §2-104, allowance and expenses",
+            "sha256": "4850aff7f9135b34188dbfd532b4f2ebd57fdfc9d4bf643bc713fa9090ee8d0a"
+          }
+        },
+        {
+          "finding": "In the September 23, 2025 city meeting packet, both versions in the code comparison show the $25 monthly limit. The comparison identifies the wording before the board. The adopted local pay action, its effective date and the per-member register are still needed.",
+          "source": {
+            "title": "McMinnville Board of Mayor and Aldermen packet, September 23, 2025",
+            "url": "https://cms2.revize.com/revize/mcminnville/BoMA%20Packet%209-23-25.pdf?t=202509191654090#page=129",
+            "locator": "PDF page 129, §2-104, allowance and expenses"
+          }
+        },
+        {
+          "finding": "Tennessee law permits an increase to a $300 monthly ceiling for attendance. A local action setting the actual rate, its effective date, and any later amendment would help reconcile the two local records.",
+          "source": {
+            "title": "Tennessee General Assembly Fiscal Memorandum, SB 2102 / HB 2592, April 14, 2026",
+            "url": "https://capitol.tn.gov/Bills/114/Fiscal/FM3299.pdf#page=2",
+            "locator": "PDF page 2 · Additional Board Members – Municipal Electric Utilities, summary of Tenn. Code §7-52-110"
+          }
+        },
+        {
+          "finding": "Separate from the five board seats, the FY2025 report names Thomas Bratcher as secretary and treasurer at $300 per meeting and Robert Newman as general counsel at a minimum of $1,000 per month. It lists Brittany Davis as general manager without an individual pay figure.",
+          "source": {
+            "title": "McMinnville Electric System FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/3037-2025-c-mcminnvilleele-rpt-cpa437-12-23-25.pdf#page=3",
+            "locator": "PDF page 3 · List of Officials, June 30, 2025, note below the roster",
+            "sha256": "4ae17846b432e632bd47cd7587cbf4b21bf0e16e2f00fe6cbfc891a36c92de4d"
+          }
+        }
+      ],
+      "process": [
+        {
+          "finding": "The municipal code reserves one seat for a city alderman designated by the mayor with board approval. Holding both public roles is built into the selection process.",
+          "source": {
+            "title": "McMinnville Municipal Code",
+            "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=37",
+            "locator": "PDF pages 37–38 · §§2-102 and 2-103",
+            "sha256": "4850aff7f9135b34188dbfd532b4f2ebd57fdfc9d4bf643bc713fa9090ee8d0a"
+          }
+        },
+        {
+          "finding": "On July 14, 2026, Kara Youngblood moved to reappoint Sally Brock and Rachel Kirby seconded. The minutes record all voting aye and the motion carrying, without an individual roll call. They do not identify the seat category or how alternative candidates were considered.",
+          "source": {
+            "title": "July 14 city board minutes",
+            "url": "https://www.mcminnvilletn.gov/Minutes%2007%2014%202026.pdf?t=202608061110010#page=1",
+            "locator": "PDF page 1 · item 5(b)(i)–(ii)",
+            "sha256": "7860448c8a2fd61e73a10ee1d7d206f1e7e1c99c6712beba07e6fa7c3733a25f"
+          }
+        },
+        {
+          "finding": "The directory checked December 7 lists Sally Brock as vice-chair and Deitra Dunlap as aldermanic representative. A dated appointment order or seat register would settle the seat designation at the time of July’s vote.",
+          "source": {
+            "title": "McMinnville Electric System board directory",
+            "url": "https://www.mesystem.net/about-us/board/",
+            "locator": "Board Members section and appointment-term introduction, retrieved December 7, 2026",
+            "sha256": "30d796601cabf0eb6f59143a87f75555a5d3be9f03b15ee606b06765ea22d363"
+          }
+        }
+      ],
+      "next_record": "A dated, adopted allowance resolution or ordinance, amendments, attendance sheets, payee-level fee disbursements and separately itemized expense reimbursements. For July’s reappointment, obtain the seat designation, nominating materials and meeting record showing any disclosures or recusals.",
+      "custodian": "McMinnville Electric System board secretary and finance office for payments and meetings. McMinnville City Recorder for ordinances, designations and city votes.",
+      "label": "McMinnville Board of Public Utilities (electric)",
+      "seat_rate": "Report: $300 per meeting attended. Posted code: up to $25 per month.",
+      "member_note": "The FY2025 financial report and the published code describe different rates and units. The governing pay action and actual payee ledger are still needed."
+    },
+    "utility": {
+      "as_of": "2026-12-07",
+      "roster_basis": "Full seven-member roster in the December 31, 2025 financial report. Two listed terms ended in May 2026. The subsequent appointments or extensions for those seats remain unverified.",
+      "members": [
+        {
+          "name": "Lowell Haston",
+          "role": "Chair",
+          "term_or_period": "At December 31, 2025. Listed term through May 2026.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Mike Elam",
+          "role": "Vice-chair",
+          "term_or_period": "At December 31, 2025. Listed term through May 2026.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Steve Stubblefield",
+          "role": "Treasurer",
+          "term_or_period": "At December 31, 2025. Listed term through May 2028.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Connie Sissom",
+          "role": "Secretary",
+          "term_or_period": "At December 31, 2025. Listed term through May 2029.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Jameson Bouldin",
+          "role": "Board member",
+          "term_or_period": "At December 31, 2025. Listed term through May 2029.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Lowell Duke",
+          "role": "Board member",
+          "term_or_period": "At December 31, 2025. Listed term through May 2028.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        },
+        {
+          "name": "Katrina Wood",
+          "role": "Board member",
+          "term_or_period": "At December 31, 2025. Listed term through May 2027.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          },
+          "actual_status": "Individual payments have not been verified."
+        }
+      ],
+      "pay": [
+        {
+          "finding": "The district reported $24,000 in commissioner fee expense for the year ended December 31, 2025 and $23,700 for 2024. These are board totals. The financial statement does not allocate the expense to individual commissioners.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=41",
+            "locator": "PDF page 41 · comparative operating expenses, Commissioners fees, 2025 and 2024",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          }
+        },
+        {
+          "finding": "The district recorded $8,572.20 separately for commissioner training in 2025. The expense line gives no payee or individual reimbursement amount.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=22",
+            "locator": "PDF page 22 · Statement of Revenues, Expenses and Changes in Net Position, Commissioner training",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          }
+        },
+        {
+          "finding": "The general state provision allows a district board to adopt a per-meeting payment by resolution, up to $300 per meeting for up to 12 meetings per calendar year. The district’s adopted rate, any applicable exception and its effective date still need verification.",
+          "source": {
+            "title": "Tennessee Code Bill, volume 1, §7-82-308(a)(1)",
+            "url": "https://capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2024/TNCodeBill_Volume1_2024.pdf#page=166",
+            "locator": "PDF pp. 166–167 · general per diem rule and exceptions"
+          }
+        }
+      ],
+      "process": [
+        {
+          "finding": "The May 20, 2024 county minutes record County Executive Terry Bell announcing appointments for Steve Stubblefield and Lowell Duke. The financial report for the preceding year had listed both as incumbents.",
+          "source": {
+            "title": "Warren County Commission May 20, 2024 minutes",
+            "url": "https://warrencountytn.granicus.com/MinutesViewer.php?clip_id=82&doc_id=f1d3165b-60ae-11ef-bafe-005056a89546&view_id=1#page=3",
+            "locator": "PDF page 3 · Announcements, immediately before adjournment",
+            "sha256": "56914be08e002b16577e35b5b46c4f5f0d41323f15a1eb70fcf5ee90dfafe083"
+          }
+        },
+        {
+          "finding": "The subsequent December 2025 district roster corroborates that Stubblefield and Duke held the seats with terms through May 2028. It also shows different people holding two offices than in December 2023. A roster reveals the result but cannot tell who else applied or why finalists were selected.",
+          "source": {
+            "title": "West Warren–Viola Utility District FY2025 financial report",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=4",
+            "locator": "PDF page 4 · Directory of District Officials, December 31, 2025",
+            "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc"
+          }
+        },
+        {
+          "finding": "The multi-county procedure calls for advance written customer notice inviting suggestions before commissioners select a list of three nominees. The customer notice, nomination minutes, certified lists and appointment orders would show how the district filled these particular seats.",
+          "source": {
+            "title": "Tennessee General Assembly · 2024 Tennessee Code Bill, volume 1",
+            "url": "https://capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2024/TNCodeBill_Volume1_2024.pdf#page=158",
+            "locator": "PDF pages 158–159 · Tenn. Code Ann. § 7-82-307(a)(3)–(5), (8)",
+            "sha256": "af00054036b61954306a26c9d680511119d8057d1f907dc42d4aa099820e7e3e"
+          }
+        }
+      ],
+      "next_record": "Obtain the local fee resolution, meeting attendance, member-by-member fee warrants and itemized reimbursements. Find the May 2026 seat records, customer notices, alternatives, certified nominations and appointment orders from Warren or Coffee County for the seats they appoint.",
+      "custodian": "West Warren–Viola Utility District board secretary and finance office. The Warren County Executive and Coffee County Mayor for their respective appointment records.",
+      "label": "West Warren–Viola Utility District",
+      "seat_rate": "Individual rate unverified",
+      "member_note": "The district reports fees for all commissioners together. Its annual total cannot identify what each person took home."
+    },
+    "planning": {
+      "as_of": "2026-12-07",
+      "roster_basis": "Seven names appear in the city directory checked December 7. The May 5 roll call independently lists all seven seats. Term dates below come from the directory unless a disagreement is shown. The dates are listed expirations; appointment orders establish the actual term.",
+      "members": [
+        {
+          "name": "Jerry Williamson",
+          "role": "Chair",
+          "term_or_period": "December 2028",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Jim Brock",
+          "role": "Secretary",
+          "term_or_period": "December 2027",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Ryle Chastain",
+          "role": "Mayor’s seat",
+          "term_or_period": "November 2028",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Kara Youngblood",
+          "role": "City board member",
+          "term_or_period": "November 2028",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Ben Myers",
+          "role": "Member",
+          "term_or_period": "December 2026 in the directory; October 2027 in the 2024 manual",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Jason Nunley",
+          "role": "Regional member",
+          "term_or_period": "December 2027",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Michael Weeter",
+          "role": "Regional member",
+          "term_or_period": "Listed through December 2027 under “Michael Wetter” in the online directory",
+          "source": {
+            "title": "McMinnville Regional Planning Commission, June 2026 packet",
+            "url": "https://cms2.revize.com/revize/mcminnville/June%20PC%20Packet.pdf#page=2",
+            "locator": "PDF page 2, May 5 roll call"
+          }
+        }
+      ],
+      "pay": [
+        {
+          "finding": "City Code §14-104 sets compensation for planning commission service at $0 for every member. The code does not document any individual’s actual reimbursements or pay for another public office.",
+          "source": {
+            "title": "McMinnville Municipal Code",
+            "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=207",
+            "locator": "PDF page 207, §14-104"
+          }
+        }
+      ],
+      "process": [
+        {
+          "finding": "Jerry Williamson is listed as chair and Jim Brock as secretary on both the planning and zoning appeals boards. The zoning code requires at least one member to sit on both boards. The two shared offices are documented.",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Planning Commission table, read December 7, 2026"
+          }
+        },
+        {
+          "finding": "At least one zoning appeals member must be a planning commissioner. The mayor appoints zoning appeals members, subject to confirmation by a majority of the city board.",
+          "source": {
+            "title": "City of McMinnville Official Zoning Code",
+            "url": "https://www.mcminnvilletn.gov/McMinnville%20Zoning%20Code_Current.pdf#page=143",
+            "locator": "PDF page 143, §14-707.1, establishment and appointment"
+          }
+        },
+        {
+          "finding": "On December 13, 2022, Rachel Kirby moved and Steve Harvey seconded a five-year reappointment of Jim Brock to both boards. The minutes say the motion carried.",
+          "source": {
+            "title": "McMinnville city board minutes, December 13, 2022",
+            "url": "https://www.mcminnvilletn.gov/minutes_doc/Minutes%2012-13-2022.pdf?t=202301061600340#page=2",
+            "locator": "PDF page 2, New Business, reappointment to both boards"
+          }
+        },
+        {
+          "finding": "The online directory spells a regional member’s name Michael Wetter. The May 2026 roll and the January 2023 appointment record use Michael Weeter. One regional seat is listed here under the spelling in the appointment record.",
+          "source": {
+            "title": "McMinnville city board, January 24, 2023 packet",
+            "url": "https://www.mcminnvilletn.gov/BOMA%20Agenda%2001%2024%202023.pdf#page=4",
+            "locator": "PDF page 4, January 10 minutes, fourth item"
+          }
+        },
+        {
+          "finding": "The 2024 manual listed Ben Myers’s term through October 2027. The directory now lists December 2026. The appointment order or an intervening change could explain the difference.",
+          "source": {
+            "title": "City of McMinnville Elected Officials Training Manual, December 2024",
+            "url": "https://cms2.revize.com/revize/mcminnville/City%20of%20McMinnville%20Elected%20Officials%20Manual%2012-2024.pdf#page=38",
+            "locator": "PDF page 38, Board of Zoning Appeals and Planning Commission tables"
+          }
+        },
+        {
+          "finding": "Residents can send a board interest form to the mayor via the city directory. The invitation does not identify the applicants considered for a particular seat.",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Board interest form invitation, immediately after the board tables"
+          }
+        }
+      ],
+      "custodian": "McMinnville City Recorder and Community Development for appointments and minutes; City Finance for payments and reimbursements.",
+      "next_record": "Find the appointment orders for the regional seats, reconcile the end date for Ben Myers and get itemized meeting-fee and reimbursement entries for FY2025 and FY2026. For any vacancy, compare the notice, interest forms received, selection criteria and appointment minute.",
+      "label": "McMinnville Regional Planning Commission",
+      "seat_rate": "$0 for planning service",
+      "member_note": "The planning code applies to all seven seats. Separate offices and expense reimbursements are outside this rate."
+    },
+    "zoning": {
+      "as_of": "2026-12-07",
+      "roster_basis": "The directory lists five people. The February 20, 2026 roll in the April packet independently names all five, including absentees. The December 2024 manual and current directory disagree on three term dates; the appointing orders are needed.",
+      "members": [
+        {
+          "name": "Jerry Williamson",
+          "role": "Chair",
+          "term_or_period": "December 2028",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "The Board of Appeals (Zoning and Others) table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Jim Brock",
+          "role": "Secretary",
+          "term_or_period": "December 2027",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "The Board of Appeals (Zoning and Others) table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Emily Stefanick",
+          "role": "Member",
+          "term_or_period": "January 2028 in directory; January 2027 in 2024 manual",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "The Board of Appeals (Zoning and Others) table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Joey Haston",
+          "role": "Member",
+          "term_or_period": "December 2028 in directory; December 2027 in 2024 manual",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "The Board of Appeals (Zoning and Others) table, read December 7, 2026"
+          }
+        },
+        {
+          "name": "Dan Sellers",
+          "role": "Member",
+          "term_or_period": "December 2026 in directory; October 2027 in 2024 manual",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "The Board of Appeals (Zoning and Others) table, read December 7, 2026"
+          }
+        }
+      ],
+      "pay": [
+        {
+          "finding": "The municipal code directs the city’s legislative body to set zoning appeals member compensation. The provision gives no dollar figure. A board-specific rate, individual disbursements and reimbursements remain unverified for all five people.",
+          "source": {
+            "title": "McMinnville Municipal Code",
+            "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=229",
+            "locator": "PDF page 229, §14-306(1)(b), floodplain variance procedures"
+          }
+        }
+      ],
+      "process": [
+        {
+          "finding": "Jerry Williamson and Jim Brock hold offices on both boards. The zoning code expressly requires at least one planning member on this board.",
+          "source": {
+            "title": "City of McMinnville Official Zoning Code",
+            "url": "https://www.mcminnvilletn.gov/McMinnville%20Zoning%20Code_Current.pdf#page=143",
+            "locator": "PDF page 143, §14-707.1, establishment and appointment"
+          }
+        },
+        {
+          "finding": "The city’s 2024 manual and its online directory list different expiration dates for Emily Stefanick, Joey Haston and Dan Sellers. A dated renewal, correction or appointment order could explain the changes.",
+          "source": {
+            "title": "City of McMinnville Elected Officials Training Manual, December 2024",
+            "url": "https://cms2.revize.com/revize/mcminnville/City%20of%20McMinnville%20Elected%20Officials%20Manual%2012-2024.pdf#page=38",
+            "locator": "PDF page 38, Board of Zoning Appeals and Planning Commission tables"
+          }
+        },
+        {
+          "finding": "A member with a direct or indirect interest in property affected by a zoning decision must disclose it and must not participate. The code also calls for minutes recording each member’s vote, absence or failure to vote.",
+          "source": {
+            "title": "City of McMinnville Official Zoning Code",
+            "url": "https://www.mcminnvilletn.gov/McMinnville%20Zoning%20Code_Current.pdf#page=144",
+            "locator": "PDF page 144, §§14-707.2 and 14-707.3B"
+          }
+        },
+        {
+          "finding": "The February 20, 2026 record names Williamson, Brock and Stefanick as present and voting yes. It lists Haston and Sellers absent. The absence entries give no reason to label either member recused.",
+          "source": {
+            "title": "McMinnville Board of Zoning Appeals, April 7, 2026 packet",
+            "url": "https://cms2.revize.com/revize/mcminnville/4-7-26%20BZA%20Packet.pdf?t=202604021341340#page=2",
+            "locator": "PDF page 2, February 20 meeting record, attendees and final vote"
+          }
+        },
+        {
+          "finding": "The published board interest form goes to the mayor. A dated vacancy notice and the candidate list would show how residents could apply for a particular opening.",
+          "source": {
+            "title": "McMinnville City Boards & Commissions",
+            "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+            "locator": "Board interest form invitation, immediately after the board tables"
+          }
+        }
+      ],
+      "custodian": "McMinnville City Recorder for the pay-setting ordinance or resolution, term records and minutes; City Finance for the disbursement and expense ledger.",
+      "next_record": "Locate the adopted board compensation schedule and its effective dates; match any per-meeting payment to the attendance record, warrant and expense claim. Reconcile the three conflicting term dates against signed appointment actions. Obtain any disclosures or recusals for the particular zoning decision under review.",
+      "label": "McMinnville Board of Zoning Appeals",
+      "seat_rate": "Rate order still needed",
+      "member_note": "The city can set compensation for this board. The amount for the listed period still needs a local pay order."
+    },
+    "idb": {
+      "as_of": "2026-12-07",
+      "roster_basis": "The county directory lists nine people and one vacancy across ten places. Three displayed terms have ended. The FY2025 county audit describes a nine-member board. The board’s March 2024 minutes name one additional director. The charter, subsequent appointment votes and dated roster would establish the seats actually occupied today.",
+      "members": [
+        {
+          "name": "Andy Knowles",
+          "role": "County-listed director",
+          "term_or_period": "Directory term Nov. 19, 2018–Nov. 18, 2024. Successor or continued service needs confirmation.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Andy Knowles"
+          }
+        },
+        {
+          "name": "Jenny Nafrada",
+          "role": "County-listed director",
+          "term_or_period": "Directory term Oct. 22, 2019–Oct. 22, 2025. Successor or continued service needs confirmation.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Jenny Nafrada"
+          }
+        },
+        {
+          "name": "Jeff Golden",
+          "role": "County-listed director",
+          "term_or_period": "Directory term Oct. 21, 2019–Oct. 27, 2025. Successor or continued service needs confirmation.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Jeff Golden"
+          }
+        },
+        {
+          "name": "Terry Hines",
+          "role": "County-listed director",
+          "term_or_period": "Directory term July 17, 2023–July 17, 2027. The original county vote specified November 2024 as the end date.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Terry Hines"
+          }
+        },
+        {
+          "name": "Ryan E Lorance",
+          "role": "City-listed director",
+          "term_or_period": "Directory term Aug. 1, 2021–Aug. 1, 2027.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Ryan E Lorance"
+          }
+        },
+        {
+          "name": "Greg Smartt",
+          "role": "City-listed director",
+          "term_or_period": "Directory term Aug. 2, 2021–Aug. 2, 2027.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Greg Smartt"
+          }
+        },
+        {
+          "name": "Justin Walling",
+          "role": "City-listed director",
+          "term_or_period": "Directory term Aug. 2, 2021–Aug. 2, 2027.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Justin Walling"
+          }
+        },
+        {
+          "name": "Scott MacDonald",
+          "role": "City-listed director",
+          "term_or_period": "Directory term Aug. 2, 2023–Aug. 2, 2029.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Scott MacDonald"
+          }
+        },
+        {
+          "name": "Daniel Owens",
+          "role": "City-listed director",
+          "term_or_period": "Directory term Aug. 2, 2023–Aug. 2, 2029.",
+          "source": {
+            "title": "Warren County’s board roster",
+            "url": "https://warrencountytn.granicus.com/boards/w/40969574011c34c0/boards/28837",
+            "locator": "Member Roster, Daniel Owens"
+          }
+        },
+        {
+          "name": "Melody Edmonds",
+          "role": "Director documented in board minutes",
+          "term_or_period": "Welcomed and listed present March 12, 2024. The county directory omits her name. Her current seat and term need confirmation.",
+          "source": {
+            "title": "Industrial board minutes, March 12, 2024",
+            "url": "https://cms2.revize.com/revize/mcminnville/20240312%20Minutes.pdf#page=1",
+            "locator": "PDF page 1, Directors Present and welcome to incoming director"
+          }
+        }
+      ],
+      "pay": [
+        {
+          "finding": "Tennessee’s default for director service is unpaid. Actual duty-related expenses are reimbursable. A local ordinance or resolution may authorize different terms. The records examined here establish no local director pay rate or individual reimbursement amounts.",
+          "source": {
+            "title": "Tennessee Public Chapter 125 (2001)",
+            "url": "https://capitol.tn.gov/Bills/102/Chapter/PC0125.pdf#page=1",
+            "locator": "Section 1, amending Tenn. Code § 7-53-301(a)"
+          }
+        },
+        {
+          "finding": "For April–June 2026 the board reported $43,479.91 in salaries and $2,056.07 in travel, lodging, meals and mileage. The statement gives organization totals without payee names. It cannot establish how much any appointed director received.",
+          "source": {
+            "title": "City packet, July 14, 2026",
+            "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%2020260714.pdf?t=202607101736480#page=7",
+            "locator": "PDF page 7, IDB fourth-quarter income statement, FY2025–26, expense rows"
+          }
+        },
+        {
+          "finding": "The county audit records no county contribution to the industrial board in FY2025. The board has separate accounts. Its complete statements are available from its administrative office.",
+          "source": {
+            "title": "Tennessee Comptroller, Warren County FY2025 audit",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=61",
+            "locator": "PDF page 61, Joint Ventures, industrial development board"
+          }
+        }
+      ],
+      "process": [
+        {
+          "finding": "The July 11, 2023 city minutes record a delay so board members could bring additional names for the two seats. That gave the board a second meeting to consider candidates. The public posting date and any candidate-submission record remain open.",
+          "source": {
+            "title": "McMinnville regular meeting minutes, July 11, 2023",
+            "url": "https://cms2.revize.com/revize/mcminnville/minutes_doc/Minutes%207%2011%202023.docx?t=202307261815420",
+            "locator": "New Business, second item, IDB seats"
+          }
+        },
+        {
+          "finding": "On July 25 the mayor put forward Daniel Owens, John Wilson and Everett Brock. The board reappointed Scott McDonald on Keri Morton’s motion, seconded by Stacey Harvey. Mayor Chastain moved to appoint Owens, citing his background. Deitra Dunlap seconded and the motion passed unanimously. The minutes give no ranking or individual votes on the other names.",
+          "source": {
+            "title": "McMinnville regular meeting minutes, July 25, 2023",
+            "url": "https://cms2.revize.com/revize/mcminnville/minutes_doc/Minutes%207%2025%202023.docx?t=202308241640190",
+            "locator": "Unfinished Business, IDB selections"
+          }
+        },
+        {
+          "finding": "The county directory lists Justin Walling in a city-appointed seat. The chamber’s 2025–2026 directory also names him as chair, and lists the county executive and city mayor as ex officio members. These records establish overlapping public roles. They do not establish that the chamber selected Walling or influenced an appointment.",
+          "source": {
+            "title": "McMinnville–Warren County Chamber of Commerce, board directory",
+            "url": "https://www.warrentn.com/board",
+            "locator": "Executive Committee, 2025–2026 Chair and Ex Officio entries"
+          }
+        },
+        {
+          "finding": "Tennessee’s usual selection rule draws directors from local civic or business organizations when a suitable and available member can serve. That provides an institutional reason some names may appear on both rosters.",
+          "source": {
+            "title": "UT County Technical Assistance Service, Industrial Development Corporation Board of Directors",
+            "url": "https://www.ctas.tennessee.edu/eli/industrial-development-corporation-board-directors",
+            "locator": "Membership and selection under Tenn. Code § 7-53-301"
+          }
+        },
+        {
+          "finding": "Directors must acknowledge receiving the conflict statute and understanding the rules on abstaining for a direct interest and disclosing an indirect interest before voting. The next check is the signed acknowledgments and disclosures or minutes for a specific decision.",
+          "source": {
+            "title": "Tennessee General Assembly, enacted HB 831 (Public Chapter 228, 2021)",
+            "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0831&ga=112",
+            "locator": "Enacted summary and link to Public Chapter 228, section 1, adding Tenn. Code § 7-53-301(b)."
+          }
+        }
+      ],
+      "next_record": "Obtain the dated certified roster and charter amendments, nomination submissions and recorded selection criteria. For FY2025 and FY2026, check any adopted director compensation resolution, payment register by payee and capacity, and itemized expense reimbursements. Compare signed conflict acknowledgments and transaction-specific disclosures with adopted minutes and recorded recusals.",
+      "custodian": "Industrial Development Board administrative office for its roster, disbursements, expense vouchers, bylaws and acknowledgments. McMinnville City Recorder and Warren County Clerk for their governments’ appointment votes and any compensation resolutions.",
+      "label": "Industrial Development Board of McMinnville–Warren County",
+      "seat_rate": "Unpaid by default; local authorization unverified",
+      "member_note": "The default applies to director service. A director may receive expense reimbursement. Separate paid staff positions are outside this roster."
+    },
+    "commission": {
+      "as_of": "2026-12-07",
+      "roster_basis": "The county directory lists two representatives in each district. This list reflects the directory on December 7, 2026. It does not identify who served throughout the earlier fiscal year.",
+      "members": [
+        {
+          "name": "Ron Lee",
+          "role": "District 1",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Christy Ross",
+          "role": "District 1",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Charles Dotson",
+          "role": "District 2",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Cam Montgomery",
+          "role": "District 2",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Ken Martin",
+          "role": "District 3",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Chris Rippy",
+          "role": "District 3",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "James Zahn",
+          "role": "District 4",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Blaine Wilcher",
+          "role": "District 4",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Brad Hillis",
+          "role": "District 5",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Scott Kelly",
+          "role": "District 5",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Traye Cope",
+          "role": "District 6",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Phillip Stout",
+          "role": "District 6",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Caleb Graves",
+          "role": "District 7",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Tommy Savage",
+          "role": "District 7",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Randy England",
+          "role": "District 8",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Scott Rubley",
+          "role": "District 8",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Carlene Brown",
+          "role": "District 9",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Stephen Potter",
+          "role": "District 9",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Gary Prater",
+          "role": "District 10",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Cole Taylor",
+          "role": "District 10",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Michael Bell",
+          "role": "District 11",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Steve M. Glenn",
+          "role": "District 11",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Carl D. Bouldin",
+          "role": "District 12",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        },
+        {
+          "name": "Kenny Moffitt",
+          "role": "District 12",
+          "term_or_period": "County directory checked December 7, 2026",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        }
+      ],
+      "pay": [
+        {
+          "finding": "The published county rules set $260 monthly base pay and $30 for qualifying special or committee meetings attended.",
+          "source": {
+            "title": "Monthly base pay in the county rules",
+            "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/0f3df095-590f-11ec-85e3-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1655502158.pdf#page=92",
+            "locator": "County legislative rules, PDF p. 92, Rule 17 (June 27, 2022 packet)."
+          }
+        },
+        {
+          "finding": "The FY2025 audit reports $89,820 in fees for all members combined. It does not name the recipients of individual payments.",
+          "source": {
+            "title": "FY2025 fees paid for board and committee service",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=148",
+            "locator": "FY2025 state county audit, PDF p. 148, Exhibit K-6, County Commission, Board and Committee Members Fees."
+          }
+        }
+      ],
+      "process": [
+        {
+          "finding": "Residents elect two commissioners in each of 12 districts. The county executive is listed separately.",
+          "source": {
+            "title": "Warren County Commission",
+            "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+            "locator": "Commissioners by district, observed December 7, 2026"
+          }
+        }
+      ],
+      "next_record": "Obtain the fee and reimbursement register, the period each person served and the dated sign-in records. Match each fee to a specific member and meeting.",
+      "custodian": "Warren County Finance for payments and the County Clerk for meeting and committee records.",
+      "label": "Warren County Commission",
+      "seat_rate": "$260 monthly plus $30 per qualifying meeting in the published rules",
+      "member_note": "The rules describe what a member can receive. Actual gross fees and expenses require a dated payee register."
+    }
+  },
+  "selection": [
+    {
+      "finding": "The county documented an open application route for an industrial board vacancy. Its April 3, 2019 memo invited any resident to apply online by April 10 for an April 15 vote. The memo does not tell us how many applied or when it was posted.",
+      "source": {
+        "title": "County Executive’s April 3, 2019 memo",
+        "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/ede50ded-39ea-11e9-b021-0050569183fa-a0aa5e84-8ac3-40d7-86f3-ed9a1480e10d-1554764242.pdf#page=44",
+        "locator": "April 2019 county packet, PDF page 44"
+      }
+    },
+    {
+      "finding": "On July 25 the mayor put forward Daniel Owens, John Wilson and Everett Brock. The board reappointed Scott McDonald on Keri Morton’s motion, seconded by Stacey Harvey. Mayor Chastain moved to appoint Owens, citing his background. Deitra Dunlap seconded and the motion passed unanimously. The minutes give no ranking or individual votes on the other names.",
+      "source": {
+        "title": "McMinnville regular meeting minutes, July 25, 2023",
+        "url": "https://cms2.revize.com/revize/mcminnville/minutes_doc/Minutes%207%2025%202023.docx?t=202308241640190",
+        "locator": "Unfinished Business, IDB selections"
+      }
+    },
+    {
+      "finding": "Jerry Williamson and Jim Brock hold offices on both boards. The zoning code expressly requires at least one planning member on this board.",
+      "source": {
+        "title": "City of McMinnville Official Zoning Code",
+        "url": "https://www.mcminnvilletn.gov/McMinnville%20Zoning%20Code_Current.pdf#page=143",
+        "locator": "PDF page 143, §14-707.1, establishment and appointment"
+      }
+    },
+    {
+      "finding": "For the May 2024 water district appointments, the county recorded the executive announcing two names. The district notice, certified nominee lists and appointment orders would show how customers’ suggestions reached the decision-maker.",
+      "source": {
+        "title": "Warren County Commission May 20, 2024 minutes",
+        "url": "https://warrencountytn.granicus.com/MinutesViewer.php?clip_id=82&doc_id=f1d3165b-60ae-11ef-bafe-005056a89546&view_id=1#page=3",
+        "locator": "PDF page 3 · Announcements, immediately before adjournment"
+      }
+    },
+    {
+      "finding": "The city’s ethics code calls for a qualifying personal interest to be disclosed before the vote and recorded in the minutes. Check the rule for the particular government, the interest at the time and the actual vote.",
+      "source": {
+        "title": "McMinnville elected officials training manual",
+        "url": "https://cms2.revize.com/revize/mcminnville/City%20of%20McMinnville%20Elected%20Officials%20Manual%2012-2024.pdf#page=43",
+        "locator": "PDF page 43, Ordinance 1539, §§1–3"
+      }
+    }
+  ],
+  "task_ids": [
+    "pay-electric",
+    "pay-utility",
+    "pay-planning",
+    "pay-zoning",
+    "pay-idb",
+    "appointment-selection-review"
+  ],
+  "appointing_offices": [
+    {
+      "office": "County executive",
+      "names": "Terry Bell",
+      "finding": "The FY2025 audit names Bell as county executive and reports $113,940 base salary and total compensation for that office for the year ended June 30, 2025. This is compensation for his county office.",
+      "sources": [
+        {
+          "title": "FY2025 county audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=8",
+          "locator": "PDF page 8, Directory"
+        },
+        {
+          "title": "Salary schedule",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=124",
+          "locator": "PDF page 124, Exhibit K-3, County Executive"
+        }
+      ]
+    },
+    {
+      "office": "Mayor of McMinnville",
+      "names": "Ryle Chastain",
+      "finding": "The December 2024 city manual gives the mayor’s rate as $900 per month. The individual amount paid for any given year still requires city payroll records.",
+      "sources": [
+        {
+          "title": "City elected officials manual",
+          "url": "https://cms2.revize.com/revize/mcminnville/City%20of%20McMinnville%20Elected%20Officials%20Manual%2012-2024.pdf#page=18",
+          "locator": "PDF page 18, Compensation and Benefits"
+        }
+      ]
+    },
+    {
+      "office": "McMinnville aldermen named in appointment records",
+      "names": "Rachel Kirby, Kara Youngblood, Sally Brock, Deitra Dunlap, Steve Harvey, Stacey Harvey and Keri Morton",
+      "finding": "The December 2024 manual gives $400 per month for aldermen, subject to attendance rules. These officials appear in records from different years. A rate schedule alone cannot establish an individual’s tenure or actual pay.",
+      "sources": [
+        {
+          "title": "City elected officials manual",
+          "url": "https://cms2.revize.com/revize/mcminnville/City%20of%20McMinnville%20Elected%20Officials%20Manual%2012-2024.pdf#page=18",
+          "locator": "PDF page 18, Compensation and Benefits"
+        }
+      ]
+    },
+    {
+      "office": "County commissioners recorded making or seconding the industrial board nomination",
+      "names": "Carl Bouldin and Tommy Savage",
+      "finding": "The county’s published Rule 17 gives $260 per month plus $30 per qualifying meeting attended. Individual annual totals still need warrants and attendance records.",
+      "sources": [
+        {
+          "title": "Monthly base pay in the county rules",
+          "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/0f3df095-590f-11ec-85e3-0050569183fa-022bac13-24f1-4bb9-8a24-61a0150835ca-1655502158.pdf#page=92",
+          "locator": "County legislative rules, PDF p. 92, Rule 17 (June 27, 2022 packet)."
+        }
+      ]
+    }
+  ]
+}

@@ -371,7 +371,7 @@
     {
       "board": "McMinnville Board of Public Utilities",
       "jurisdiction": "City of McMinnville · electric system",
-      "rule": "The mayor appoints four members subject to board confirmation. For the fifth seat, the mayor designates a member of the Board of Mayor and Aldermen and the board approves. The mayor fixes that term within the member’s elected term. The electric system describes its aldermanic appointment as yearly and lists Sally Brock as its aldermanic representative.",
+      "rule": "The mayor appoints four members subject to board confirmation. For the fifth seat, the mayor designates a member of the Board of Mayor and Aldermen and the board approves. The mayor fixes that term within the member’s elected term.",
       "rule_sources": [
         {
           "title": "McMinnville Municipal Code",
@@ -381,11 +381,9 @@
           "checked_on": "2026-12-08"
         },
         {
-          "title": "McMinnville Electric System board directory",
+          "title": "McMinnville Electric System · Board Members",
           "url": "https://www.mesystem.net/about-us/board/",
-          "locator": "Appointment terms and list of board members",
-          "sha256": "d21227e3ae2eaca13c993531aaa6ad9d9ff12b2c88c194fedf1e3dc1b7f02b90",
-          "checked_on": "2026-12-08"
+          "locator": "Board Members, checked December 7, 2026"
         }
       ],
       "events": [
@@ -438,11 +436,12 @@
           "checked_on": "2026-12-08"
         }
       ],
-      "question": "Which mayoral designation and term dates go with the July 14 reappointment?",
+      "question": "Which term did the city approve in July, and which action set the electric board’s pay?",
       "custodian": "McMinnville City Recorder and McMinnville Electric System board secretary",
-      "next_record": "Look for the designation, term register and oath for that seat, and the date the meeting notice and named agenda became available.",
+      "next_record": "Match the July action to the seat’s term register, then locate the board compensation resolution or ordinance, effective date, attendance and payments.",
       "slug": "electric",
-      "task_id": "board-seat-electric"
+      "task_id": "board-seat-electric",
+      "correction": "An earlier version identified Sally Brock as the aldermanic representative. The electric system directory lists Brock as vice-chair and Deitra Dunlap as aldermanic representative. The city directory lists a November 2026 expiration for that representative seat. The July minutes establish Brock’s reappointment. A subsequent designation would establish who held the representative seat after that term."
     }
   ]
 }

@@ -2,12 +2,14 @@ activity/index.html
 appointments/electric/index.html
 appointments/idb/index.html
 appointments/index.html
+appointments/pay/index.html
 appointments/planning/index.html
 appointments/utility/index.html
 assets/activity.css
 assets/activity.js
 assets/appointment-relationships.png
 assets/appointments.js
+assets/board-pay.js
 assets/commission-card.png
 assets/commission-powers.png
 assets/commission-seat-comparison.png
@@ -93,6 +95,7 @@ participate/index.html
 purchasing/index.html
 research/appointments.json
 research/assignments/index.html
+research/board-pay.json
 research/calendar.json
 research/cases.json
 research/commission.json

@@ -2492,7 +2492,7 @@
         {
           "id": "district",
           "title": "District notices and alerts",
-          "url": "https://wwvud.nexbillpayonline.com/notices-alerts/",
+          "url": "https://wwvudtn.com/news/",
           "terms": [
             "nominees"
           ]
@@ -2773,6 +2773,275 @@
           "observation": "Paid across the County Commission function for the year ended June 30, 2025. The audit lists all members together.",
           "limitation": "This total does not show what an individual member received.",
           "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911"
+        }
+      ]
+    },
+    {
+      "id": "pay-electric",
+      "title": "Trace member payments · McMinnville Board of Public Utilities (electric)",
+      "owner": "Board compensation investigator",
+      "question": "Which local action set the electric board pay rate and what did each member actually receive?",
+      "custodian": "McMinnville Electric System board secretary and finance office for payments and meetings. McMinnville City Recorder for ordinances, designations and city votes.",
+      "evidence_standard": "A dated, adopted allowance resolution or ordinance, amendments, attendance sheets, payee-level fee disbursements and separately itemized expense reimbursements. For July’s reappointment, obtain the seat designation, nominating materials and meeting record showing any disclosures or recusals.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "primary",
+          "title": "McMinnville Electric System FY2025 financial report",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/3037-2025-c-mcminnvilleele-rpt-cpa437-12-23-25.pdf",
+          "terms": [
+            "per meeting",
+            "chairman"
+          ]
+        },
+        {
+          "id": "new-records",
+          "title": "City meeting archive",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "compensation",
+            "board"
+          ],
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "McMinnville Electric System FY2025 financial report",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/3037-2025-c-mcminnvilleele-rpt-cpa437-12-23-25.pdf#page=3",
+          "locator": "PDF page 3 · List of Officials, June 30, 2025, note below the roster",
+          "observation": "The June 30, 2025 list of officials reports $300 for each meeting attended by the chair and each of the four other members. It gives a rate, but contains no payment dates or totals for any individual.",
+          "date": "2026-12-08T00:48:14.455619+00:00",
+          "sha256": "4ae17846b432e632bd47cd7587cbf4b21bf0e16e2f00fe6cbfc891a36c92de4d",
+          "limitation": "This source alone cannot establish individual disbursements or reimbursements."
+        }
+      ]
+    },
+    {
+      "id": "pay-utility",
+      "title": "Trace member payments · West Warren–Viola Utility District",
+      "owner": "Board compensation investigator",
+      "question": "How was the 2025 water district commissioner fee total paid out by member and meeting?",
+      "custodian": "West Warren–Viola Utility District board secretary and finance office. The Warren County Executive and Coffee County Mayor for their respective appointment records.",
+      "evidence_standard": "Obtain the local fee resolution, meeting attendance, member-by-member fee warrants and itemized reimbursements. Find the May 2026 seat records, customer notices, alternatives, certified nominations and appointment orders from Warren or Coffee County for the seats they appoint.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "primary",
+          "title": "West Warren–Viola Utility District FY2025 financial report",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf",
+          "terms": [
+            "commissioners fees"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "District notices and alerts",
+          "url": "https://wwvudtn.com/news/",
+          "terms": [
+            "commissioner",
+            "fee"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "West Warren–Viola Utility District FY2025 financial report",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf#page=41",
+          "locator": "PDF page 41 · comparative operating expenses, Commissioners fees, 2025 and 2024",
+          "observation": "The district reported $24,000 in commissioner fee expense for the year ended December 31, 2025 and $23,700 for 2024. These are board totals. The financial statement does not allocate the expense to individual commissioners.",
+          "date": "2026-12-08T00:48:14.503811+00:00",
+          "sha256": "fc6a3ceaf835a510b23edca6109da7a6e2b13a43a19d34a02e0ae17487e9afcc",
+          "limitation": "This source alone cannot establish individual disbursements or reimbursements."
+        }
+      ]
+    },
+    {
+      "id": "pay-planning",
+      "title": "Trace member payments · McMinnville Regional Planning Commission",
+      "owner": "Board compensation investigator",
+      "question": "Did any member claim expenses for planning service, and what did city finance actually reimburse?",
+      "custodian": "McMinnville City Recorder and Community Development for appointments and minutes; City Finance for payments and reimbursements.",
+      "evidence_standard": "Find the appointment orders for the regional seats, reconcile the end date for Ben Myers and get itemized meeting-fee and reimbursement entries for FY2025 and FY2026. For any vacancy, compare the notice, interest forms received, selection criteria and appointment minute.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "primary",
+          "title": "McMinnville Municipal Code",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
+          "terms": [
+            "without compensation"
+          ]
+        },
+        {
+          "id": "new-records",
+          "title": "City meeting archive",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "compensation",
+            "board"
+          ],
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "McMinnville Municipal Code",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=207",
+          "locator": "PDF page 207, §14-104",
+          "observation": "City Code §14-104 sets compensation for planning commission service at $0 for every member. The code does not document any individual’s actual reimbursements or pay for another public office.",
+          "date": "2026-12-08T00:48:18.337869+00:00",
+          "sha256": "4850aff7f9135b34188dbfd532b4f2ebd57fdfc9d4bf643bc713fa9090ee8d0a",
+          "limitation": "This source alone cannot establish individual disbursements or reimbursements."
+        }
+      ]
+    },
+    {
+      "id": "pay-zoning",
+      "title": "Trace member payments · McMinnville Board of Zoning Appeals",
+      "owner": "Board compensation investigator",
+      "question": "What pay rate did the city adopt for zoning appeals members and what amounts did it actually pay?",
+      "custodian": "McMinnville City Recorder for the pay-setting ordinance or resolution, term records and minutes; City Finance for the disbursement and expense ledger.",
+      "evidence_standard": "Locate the adopted board compensation schedule and its effective dates; match any per-meeting payment to the attendance record, warrant and expense claim. Reconcile the three conflicting term dates against signed appointment actions. Obtain any disclosures or recusals for the particular zoning decision under review.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "primary",
+          "title": "McMinnville Municipal Code",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
+          "terms": [
+            "compensation"
+          ]
+        },
+        {
+          "id": "new-records",
+          "title": "City meeting archive",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "compensation",
+            "board"
+          ],
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "McMinnville Municipal Code",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=229",
+          "locator": "PDF page 229, §14-306(1)(b), floodplain variance procedures",
+          "observation": "The municipal code directs the city’s legislative body to set zoning appeals member compensation. The provision gives no dollar figure. A board-specific rate, individual disbursements and reimbursements remain unverified for all five people.",
+          "date": "2026-12-08T00:48:18.337869+00:00",
+          "sha256": "4850aff7f9135b34188dbfd532b4f2ebd57fdfc9d4bf643bc713fa9090ee8d0a",
+          "limitation": "This source alone cannot establish individual disbursements or reimbursements."
+        }
+      ]
+    },
+    {
+      "id": "pay-idb",
+      "title": "Trace member payments · Industrial Development Board of McMinnville–Warren County",
+      "owner": "Board compensation investigator",
+      "question": "Is there a local director compensation measure, and which director expenses or fees were actually paid?",
+      "custodian": "Industrial Development Board administrative office for its roster, disbursements, expense vouchers, bylaws and acknowledgments. McMinnville City Recorder and Warren County Clerk for their governments’ appointment votes and any compensation resolutions.",
+      "evidence_standard": "Obtain the dated certified roster and charter amendments, nomination submissions and recorded selection criteria. For FY2025 and FY2026, check any adopted director compensation resolution, payment register by payee and capacity, and itemized expense reimbursements. Compare signed conflict acknowledgments and transaction-specific disclosures with adopted minutes and recorded recusals.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "primary",
+          "title": "City packet, July 14, 2026",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%2020260714.pdf?t=202607101736480",
+          "terms": [
+            "industrial development",
+            "director"
+          ]
+        },
+        {
+          "id": "new-records",
+          "title": "City meeting packets and IDB reports",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "industrial development",
+            "salaries"
+          ],
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "City packet, July 14, 2026",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%2020260714.pdf?t=202607101736480#page=7",
+          "locator": "PDF page 7, IDB fourth-quarter income statement, FY2025–26, expense rows",
+          "observation": "For April–June 2026 the board reported $43,479.91 in salaries and $2,056.07 in travel, lodging, meals and mileage. The statement gives organization totals without payee names. It cannot establish how much any appointed director received.",
+          "date": "2026-12-08T00:48:16.086413+00:00",
+          "sha256": "37282794bba6d6a8399b935c0c8ad696b9648a460cb294dec3d837c84a444a0d",
+          "limitation": "This source alone cannot establish individual disbursements or reimbursements."
+        }
+      ]
+    },
+    {
+      "id": "appointment-selection-review",
+      "title": "Compare vacancy notices, candidate choices and recorded decisions",
+      "owner": "Appointment process investigator",
+      "question": "For the same vacancy, what notice, eligible candidate pool, formal disclosures and decision can residents verify?",
+      "custodian": "McMinnville City Recorder, Warren County Clerk, and the secretary of the appointing board",
+      "evidence_standard": "Match the vacancy, dates and authority. Locate notice, eligibility, criteria, named official action, disclosures and exceptions. Preserve competing explanations. Escalate any personally adverse interpretation to an independent editor.",
+      "cadence_days": 3,
+      "sources": [
+        {
+          "id": "city",
+          "title": "City meeting minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "appoint",
+            "nomina"
+          ],
+          "link_terms": [
+            "minutes",
+            "packet"
+          ]
+        },
+        {
+          "id": "county",
+          "title": "County commission meeting index",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "terms": [
+            "vacancy",
+            "appoint"
+          ],
+          "link_terms": [
+            "minutes",
+            "agenda"
+          ]
+        },
+        {
+          "id": "interest",
+          "title": "McMinnville board interest process",
+          "url": "https://www.mcminnvilletn.gov/city_government/city_boards_and_commissions.php",
+          "terms": [
+            "interest form"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "title": "County Executive’s April 3, 2019 memo",
+          "url": "https://d3n9y02raazwpg.cloudfront.net/warrencountytn/ede50ded-39ea-11e9-b021-0050569183fa-a0aa5e84-8ac3-40d7-86f3-ed9a1480e10d-1554764242.pdf#page=44",
+          "locator": "April 2019 county packet, PDF page 44",
+          "observation": "The county documented an open application route for an industrial board vacancy. Its April 3, 2019 memo invited any resident to apply online by April 10 for an April 15 vote. The memo does not tell us how many applied or when it was posted.",
+          "date": "2026-12-08T00:48:15.175030+00:00",
+          "sha256": "8a2a048b4fba982f532b55ce010180153fe700e9f492842104721a26113876ae",
+          "limitation": "This dated invitation established the process for one 2019 seat."
         }
       ]
     }
