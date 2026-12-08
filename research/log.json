@@ -14608,7 +14608,115 @@
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48178489143/attempts/1",
       "event": "workflow_dispatch"
+    },
+    {
+      "id": "city-community-payments-0001",
+      "sequence": 1,
+      "task_id": "city-community-payments",
+      "checked_at": "2026-12-08T23:25:17Z",
+      "owner": "City community funding investigator",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "aed3078b9fa08d569978414d8873342f9226099ebc5f5a8b267126d7d5a4ab2f",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-09T05:25:17Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-08T23:25:17Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48186468034/attempts/1",
+      "event": "workflow_dispatch"
+    },
+    {
+      "id": "city-tourism-tax-0001",
+      "sequence": 1,
+      "task_id": "city-tourism-tax",
+      "checked_at": "2026-12-08T23:25:17Z",
+      "owner": "City community funding investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "2118734f8813f466ac00c79d56cd3db556600542f3e8bfe3b32042783bf861cc",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-09T05:25:17Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-08T23:25:18Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-08T23:25:18Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "77bd90cb5fbf53ffdcf84bbb497f48f12f756a08bb40219e42de2e7f0fc3f49b",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-08T23:25:20Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-08T23:25:21Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-08T23:25:26Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48186468034/attempts/1",
+      "event": "workflow_dispatch"
     }
   ],
-  "as_of": "2026-12-08T22:38:33Z"
+  "as_of": "2026-12-08T23:25:17Z"
 }
