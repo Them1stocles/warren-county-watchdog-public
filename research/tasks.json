@@ -2792,7 +2792,8 @@
           "terms": [
             "per meeting",
             "chairman"
-          ]
+          ],
+          "text_page": 3
         },
         {
           "id": "new-records",
@@ -2835,7 +2836,8 @@
           "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/utilities/827-2025-u-westwarud-rpt-cpa879-5-20-26.pdf",
           "terms": [
             "commissioners fees"
-          ]
+          ],
+          "text_page": 41
         },
         {
           "id": "district",
@@ -2874,7 +2876,8 @@
           "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
           "terms": [
             "without compensation"
-          ]
+          ],
+          "text_page": 207
         },
         {
           "id": "new-records",
@@ -2917,7 +2920,8 @@
           "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf",
           "terms": [
             "compensation"
-          ]
+          ],
+          "text_page": 229
         },
         {
           "id": "new-records",
@@ -2959,9 +2963,10 @@
           "title": "City packet, July 14, 2026",
           "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%2020260714.pdf?t=202607101736480",
           "terms": [
-            "industrial development",
-            "director"
-          ]
+            "salaries",
+            "43,479.91"
+          ],
+          "text_page": 7
         },
         {
           "id": "new-records",

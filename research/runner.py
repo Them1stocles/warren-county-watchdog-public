@@ -230,13 +230,13 @@ def linked_docs(index, origin, terms, minimum_meeting=None, posted_since=None):
     return sorted(matches, key=lambda url: -matches[url])
 
 
-def pdf_pages(body):
+def pdf_pages(body, only_page=None):
     with NamedTemporaryFile(suffix=".pdf") as source, NamedTemporaryFile() as extracted:
         source.write(body)
         source.flush()
         try:
-            run = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-f", "1", "-l",
-                                  str(MAX_PAGES), source.name, extracted.name],
+            run = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-f", str(only_page or 1), "-l",
+                                  str(only_page or MAX_PAGES), source.name, extracted.name],
                                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=18)
         except (FileNotFoundError, subprocess.TimeoutExpired) as exc:
             raise CheckFailure("unreadable", "PDF text extraction was unavailable or timed out.") from exc
@@ -322,6 +322,20 @@ def check_source(fetcher, source, checked, registered, sequence):
                     raise CheckFailure("unreadable", "The advertised PDF did not contain a PDF header.")
                 if not linked and source.get("ocr_page"):
                     row.update(reviewed_scan(body, source["ocr_page"], source["terms"]))
+                    rows.append(row)
+                    continue
+                target_page = source.get("text_page") if not linked else None
+                if target_page:
+                    # Keep each assigned page separate from the full document cache.
+                    key = (row["sha256"], target_page)
+                    if key not in fetcher.pdf_cache:
+                        fetcher.pdf_cache[key] = pdf_pages(body, target_page)
+                    passage = normalized(" ".join(fetcher.pdf_cache[key]))
+                    matched_terms = all(normalized(t) in passage for t in source["terms"])
+                    row.update(method="PDF text on the assigned page", locator=f"PDF page {target_page}",
+                               status="candidate" if matched_terms else "checked",
+                               detail="The assigned page matches the terms. Check the figures and period in the original."
+                                      if matched_terms else "The assigned page was read. The terms did not all match.")
                     rows.append(row)
                     continue
                 if row["sha256"] not in fetcher.pdf_cache:
@@ -434,6 +448,9 @@ def validate_registry(registry):
             if not KEY.fullmatch(s.get("id", "")) or s["id"] in source_ids or not official(s.get("url","")):
                 raise ValueError("Invalid or repeated registered source")
             source_ids.add(s["id"])
+            if "text_page" in s and (type(s["text_page"]) is not int or not 1 <= s["text_page"] <= 2500
+                    or "ocr_page" in s or not urlsplit(s["url"]).path.lower().endswith(".pdf")):
+                raise ValueError("Targeted text extraction requires one registered PDF page")
             if "ocr_page" in s and (type(s["ocr_page"]) is not int or not 1 <= s["ocr_page"] <= MAX_PAGES
                     or not urlsplit(s["url"]).path.lower().endswith(".pdf")):
                 raise ValueError("Targeted OCR requires one bounded page in a registered PDF")
