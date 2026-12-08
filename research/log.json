@@ -3931,7 +3931,144 @@
       "extractor_version": "2026-12-07.2",
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47953894865/attempts/1"
+    },
+    {
+      "id": "commission-seat-history-0002",
+      "sequence": 2,
+      "task_id": "commission-seat-history",
+      "checked_at": "2026-12-08T00:29:48Z",
+      "owner": "County governance investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "16597d32e59a44c0f32c3355d892db75186361e0a70b00053fb92deae9b9f15e",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T06:29:48Z",
+      "sources": [
+        {
+          "source_id": "commission",
+          "title": "County commission and adopted records",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-08T00:29:49Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "commission",
+          "title": "County commission and adopted records",
+          "url": "https://www.warrencountytn.gov/June%2023,%202025%20-%20Agenda.pdf",
+          "checked_at": "2026-12-08T00:29:48Z",
+          "status": "restricted",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources."
+        },
+        {
+          "source_id": "meetings",
+          "title": "County commission meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "checked_at": "2026-12-08T00:29:50Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Read HTML text · check registered search terms",
+          "sha256": "e1f6c9be20cc35ffc09deb6c22c3c664889876162dff64d6dc9d2edce8d96b2e",
+          "detail": "The required terms did not occur together on the registered web page."
+        },
+        {
+          "source_id": "minute-book-inventory",
+          "title": "State archive inventory for Warren County Clerk minute books",
+          "url": "https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf",
+          "checked_at": "2026-12-08T00:29:51Z",
+          "status": "checked",
+          "locator": "PDF pages 1–20",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "080d63c96d05dbdfe13f5ad80223dbcf9293dd7821933c38e57164af36fb464b",
+          "detail": "The specified terms did not occur together in the checked pages."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47954127424/attempts/1"
+    },
+    {
+      "id": "commission-compensation-0002",
+      "sequence": 2,
+      "task_id": "commission-compensation",
+      "checked_at": "2026-12-08T00:29:48Z",
+      "owner": "County fiscal investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "f987651a25bb14cd5e4a9a19bf604286e2ef37d50d37d4b48ff3fd0259566d82",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-08T06:29:48Z",
+      "sources": [
+        {
+          "source_id": "finance",
+          "title": "County Finance budget and disbursement records",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-08T00:29:52Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "finance",
+          "title": "County Finance budget and disbursement records",
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410",
+          "checked_at": "2026-12-08T00:29:48Z",
+          "status": "restricted",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources."
+        },
+        {
+          "source_id": "minutes",
+          "title": "County commission resolutions and minutes",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-08T00:29:49Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "minutes",
+          "title": "County commission resolutions and minutes",
+          "url": "https://www.warrencountytn.gov/June%2023,%202025%20-%20Agenda.pdf",
+          "checked_at": "2026-12-08T00:29:48Z",
+          "status": "restricted",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources."
+        },
+        {
+          "source_id": "certified-budget",
+          "title": "Warren County certified budget, commission expense schedule",
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410",
+          "checked_at": "2026-12-08T00:29:48Z",
+          "status": "restricted",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "The response pointed outside the registered official sources."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/47954127424/attempts/1"
     }
   ],
-  "as_of": "2026-12-08T00:27:49Z"
+  "as_of": "2026-12-08T00:29:48Z"
 }
