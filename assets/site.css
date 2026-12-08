@@ -90,3 +90,30 @@ body{font-size:1.125rem;line-height:1.58}a{text-decoration-thickness:.085em;colo
   .mast nav[aria-label="Main navigation"] { width: 100%; }
   .menu-columns { grid-template-columns: 1fr; gap: 1rem; }
 }
+
+/* Resident participation, distinct from severity and research status. */
+main .resident-help {
+  --help-ink: #352b1b;
+  margin: 1.6rem 0; padding: clamp(1rem, 3vw, 1.8rem);
+  border: 1px solid #e8ce89; border-left: .36rem solid #ab7717; border-radius: .5rem;
+  background: #fff6db; color: var(--help-ink); max-width: 63rem; scroll-margin-top: 1rem;
+}
+main .resident-help h2 {font: 650 clamp(1.6rem, 3vw, 2.1rem)/1.15 var(--serif); margin: 0 0 .8rem; color: var(--help-ink)}
+.resident-help .help-intro {max-width: 65ch; margin: .4rem 0 1rem}
+.resident-help .help-steps {list-style: decimal; margin: 0; padding-left: 1.45rem}
+.resident-help .help-steps > li {padding: .5rem 0 .65rem .2rem}
+.resident-help .help-steps > li::marker {font-weight: 750; color: #735013}
+main .resident-help h3 {font: 700 1.12rem/1.4 var(--sans);margin: 0 0 .35rem; color: var(--help-ink)}
+.resident-help .help-steps ul {list-style: none; padding: 0; margin: 0}
+.resident-help .help-steps ul li {padding: .15rem 0; overflow-wrap: anywhere}
+.resident-help a {color: #414219; text-decoration: underline; text-underline-offset: .15em}
+.resident-help .help-subject {margin:.4rem 0; font-weight:600; color: #574829}
+main .resident-help blockquote {font: inherit; margin: .45rem 0 .6rem; padding: .75rem 1rem; background: #fffbed; border: 1px solid #e4d3a9; border-radius: .25rem; color: var(--help-ink); max-width: 70ch}
+.resident-help .help-copy, .resident-help .help-return {font:650 1rem/1.35 var(--sans);min-height:44px;align-items:center; padding:.55rem .9rem; border-radius:.35rem; cursor:pointer}
+.resident-help .help-copy {color:#514324;border:1px solid #987640;background:transparent}
+.resident-help .help-return {display:inline-flex;background:#4e411f;color:white;text-decoration:none}
+.resident-help .help-copy:hover {background:#f3e2af}
+.resident-help .help-return:hover {background:#372b13;color:white}
+.resident-help .help-status {padding-left:.45rem}
+.resident-help .help-steps p {margin: .4rem 0 .65rem; max-width: 70ch}
+.resident-help :is(a,button):focus-visible {outline:3px solid #1c6178;outline-offset:3px}

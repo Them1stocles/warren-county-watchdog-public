@@ -132,7 +132,12 @@ def render(site):
             'what they tell us, and when we’ll look again.</p></header><p id="fresh-edition" hidden>'
             '<a href="">New receipts are available. Read the latest checks.</a></p>'
             '<nav class="activity-jumps" aria-label="On this page"><a href="#meeting-checks">Meeting checks</a>'
-            '<a href="#lead-checks">Follow a lead</a></nav>' + meeting_section(meetings)
+            '<a href="#lead-checks">Follow a lead</a><a href="#resident-help-review">Resident participation review</a></nav>'
+            + '<section id="resident-help-review"><h2>Resident participation review</h2>'
+              '<p>A separate worker checks the public office, draft message and private return link for each topic. '
+              'Its dated report flags contact routes and requests that need an editor’s attention. '
+              '<a href="https://github.com/Them1stocles/warren-county-watchdog-public/actions/workflows/participation-review.yml">See review runs and results</a>.</p></section>'
+            + meeting_section(meetings)
             + f'<section id="lead-checks"><h2>Follow a lead</h2><p>{len(tasks)} assignments, ordered by their next check. '
             'All dates use Central time. A due check can wait for the next worker run.</p>'
             '<div id="activity-filter" hidden><label for="activity-search">Find a topic, office or record</label>'

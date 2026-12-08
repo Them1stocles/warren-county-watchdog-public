@@ -107,3 +107,23 @@ if (siteMenu) {
     if (event.relatedTarget && !siteMenu.contains(event.relatedTarget)) siteMenu.open = false;
   });
 }
+
+for (const button of document.querySelectorAll('.help-copy')) {
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    const card = button.closest('[data-help-key]');
+    const message = card.querySelector('[data-help-message]');
+    const status = card.querySelector('.help-status');
+    try {
+      await navigator.clipboard.writeText(card.querySelector('.help-subject').textContent + '\n\n' + message.textContent);
+      status.textContent = 'Message copied.';
+    } catch {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(message);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Message selected. Use your device’s Copy command.';
+    }
+  });
+}

@@ -57,6 +57,7 @@ assets/issues/volunteer-behavioral-health.png
 assets/issues/wascon-pump.png
 assets/issues/water-desk.png
 assets/issues/wholesalers-property.png
+assets/participation.js
 assets/public-desk.png
 assets/replay.css
 assets/replay.js
@@ -118,6 +119,7 @@ research/commission.json
 research/dossier.css
 research/dossier.js
 research/grants.json
+research/help-contacts.json
 research/index.html
 research/lead-assignments.json
 research/log.json

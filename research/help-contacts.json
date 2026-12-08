@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-08",
+  "offices": {
+    "city-records": {
+      "name": "City of McMinnville public records coordinator",
+      "url": "https://www.mcminnvilletn.gov/departments/administration/freedom_of_information_act_%28open_records_request%29.php",
+      "purpose": "Route an existing city record request to the custodian. For formal copies, follow the instructions on the city’s current form.",
+      "locator": "Open Records Request form, page 1, To field",
+      "checked_on": "2026-12-08",
+      "email": "lrutledge@mcminnvilletn.gov",
+      "phone": "931-473-1200",
+      "email_source": "https://www.mcminnvilletn.gov/Public_Records_Request_SF1565%20_LRutledge.pdf#page=1",
+      "form_url": "https://www.mcminnvilletn.gov/Public_Records_Request_SF1565%20_LRutledge.pdf"
+    },
+    "city-finance": {
+      "name": "McMinnville Finance Department",
+      "url": "https://www.mcminnvilletn.gov/departments/administration/finance/index.php",
+      "purpose": "Find city deposits, vouchers, purchase orders, credits and project accounts.",
+      "locator": "Finance Staff Directory, director; UT MTAS, Samantha Moore",
+      "checked_on": "2026-12-08",
+      "email": "smoore@mcminnvilletn.gov",
+      "phone": "931-473-1200",
+      "email_source": "https://www.mtas.tennessee.edu/directories/cities/mcminnville"
+    },
+    "city-water": {
+      "name": "McMinnville Water and Wastewater Department",
+      "url": "https://www.mcminnvilletn.gov/departments/water/index.php",
+      "purpose": "Ask the city water department to identify engineering plans, service boundaries, pay estimates and inspections for city projects.",
+      "locator": "Water & Wastewater Department, director and office phone; UT MTAS directory, Ricky Morton",
+      "checked_on": "2026-12-08",
+      "email": "rmorton@mcminnvilletn.gov",
+      "phone": "931-473-2593",
+      "email_source": "https://www.mtas.tennessee.edu/directories/cities/mcminnville"
+    },
+    "city-planning": {
+      "name": "McMinnville Community Development Department",
+      "url": "https://www.mcminnvilletn.gov/departments/community_development/index.php",
+      "purpose": "Locate city planning commission minutes, appointment records and the city zoning or planning staff responsible for a case.",
+      "locator": "Community Development, staff directory and Planning; UT MTAS, Sean Garrett",
+      "checked_on": "2026-12-08",
+      "email": "sgarrett@mcminnvilletn.gov",
+      "phone": "931-473-1204",
+      "email_source": "https://www.mtas.tennessee.edu/directories/cities/mcminnville"
+    },
+    "county-commission": {
+      "name": "Your Warren County district commissioners",
+      "url": "https://www.warrencountytn.gov/government/county_commission/commissioners.php",
+      "purpose": "Choose your district and use the Email link beside a commissioner’s name to suggest a representation study, ask for a public discussion or request the relevant committee.",
+      "locator": "Commissioners 2026–2029, district and Email beside each member",
+      "checked_on": "2026-12-08"
+    },
+    "county-executive": {
+      "name": "Warren County Executive’s Office",
+      "url": "https://www.warrencountytn.gov/government/county_executive/index.php",
+      "purpose": "Ask about the agenda process, which board handles a county matter, or the named custodian of county records. The county records request form is addressed to this office.",
+      "locator": "County Executive Terry Bell, Contact Us; UT CTAS Warren directory",
+      "checked_on": "2026-12-08",
+      "email": "tbell@warrencountytn.gov",
+      "phone": "931-473-2505",
+      "email_source": "https://www.ctas.tennessee.edu/directory/Warren",
+      "form_url": "https://www.warrencountytn.gov/Public%20Records%20Request%20Form%20feb%2024.pdf?t=202507021727560"
+    },
+    "county-clerk": {
+      "name": "Warren County Clerk",
+      "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+      "purpose": "Locate county commission minutes, recorded resolutions and filings deposited with the clerk.",
+      "locator": "County Court Minutes and Contact Us; Tennessee Department of Revenue, Warren County Clerk",
+      "checked_on": "2026-12-08",
+      "email": "lesa.scott@tn.gov",
+      "phone": "931-473-2623",
+      "email_source": "https://www.tn.gov/content/tn/revenue/title-and-registration/county-clerks-locations.html"
+    },
+    "county-finance": {
+      "name": "Warren County Finance Department",
+      "url": "https://www.warrencountytn.gov/departments/finance_department/finance_staff.php",
+      "purpose": "Ask Finance to identify county budget, purchasing, grant-draw and disbursement records.",
+      "locator": "Finance Staff, Justin Cotten; county and schools insurance solicitation, page 4",
+      "checked_on": "2026-12-08",
+      "email": "jcotten@warrencountytn.gov",
+      "phone": "931-473-2381 ext. 1001",
+      "email_source": "https://www.warrenschools.com/uploaded/personal/Insurance_Broker_Services.Warren_Co_Government_Schools.8.05.20.pdf#page=4"
+    },
+    "county-deeds": {
+      "name": "Warren County Register of Deeds",
+      "url": "https://www.warrencountytn.gov/government/register_of_deeds/index.php",
+      "purpose": "Locate the recording date and instrument number of a named public deed.",
+      "locator": "Contact Us, Email Us",
+      "checked_on": "2026-12-08",
+      "email": "wwilliams@warrencountytn.gov",
+      "phone": "931-473-2926"
+    },
+    "schools": {
+      "name": "Warren County Schools, Director’s Office",
+      "url": "https://www.warrenschools.com/district-departmentsandservices/director-of-schools-office",
+      "purpose": "Route requests for district contracts, board actions and aggregate grant or service records.",
+      "locator": "Director’s Office, Grant Swallows; signed 2026–27 partnership, page 1, LEA contact",
+      "checked_on": "2026-12-08",
+      "email": "swallowsg@warrenschools.com",
+      "phone": "931-668-4022 ext. 11103",
+      "email_source": "https://www.tntech.edu/education/pdf/teachered/tep_schoolpartnerships/2026_27_Signed_Warren_Co.pdf#page=1"
+    },
+    "county-utility": {
+      "name": "Warren County Utility District office",
+      "url": "https://wcudonline.com/",
+      "purpose": "Ask for the district’s own rates, loan draws, grant agreements and board actions.",
+      "locator": "Office contact, email link and McMinnville office details",
+      "checked_on": "2026-12-08",
+      "email": "office@wcudtn.com",
+      "phone": "931-668-4175"
+    },
+    "west-warren-viola": {
+      "name": "West Warren–Viola Utility District office",
+      "url": "https://wwvudtn.com/contact/",
+      "purpose": "Contact the district about its board appointments, notices, rates or projects.",
+      "locator": "Contact, office phone",
+      "checked_on": "2026-12-08",
+      "phone": "931-259-4060"
+    },
+    "city-electric": {
+      "name": "McMinnville Electric System",
+      "url": "https://www.mesystem.net/about-us/contact-us/",
+      "purpose": "Use the utility’s public message form for rate schedules, board actions and pilot results.",
+      "locator": "Contact Us, Name/Email/Message form",
+      "checked_on": "2026-12-08",
+      "phone": "931-473-3144",
+      "form_url": "https://www.mesystem.net/about-us/contact-us/"
+    },
+    "caney-fork-electric": {
+      "name": "Caney Fork Electric Cooperative, McMinnville office",
+      "url": "https://caneyforkec.com/contact-information/",
+      "purpose": "Ask the cooperative about its own local rate schedules or program records.",
+      "locator": "Warren County, McMinnville office; Contact Us form (JavaScript required)",
+      "checked_on": "2026-12-08",
+      "phone": "931-473-3116",
+      "form_url": "https://caneyforkec.com/contact-information/"
+    },
+    "idb": {
+      "name": "McMinnville–Warren County Industrial Development Board",
+      "url": "https://warrencountyecd.com/about-warren-county/",
+      "purpose": "Ask the joint board for its project records, authorized payments, board minutes or appointment documents.",
+      "locator": "County Contact, Wendy Sneed, Executive Director",
+      "checked_on": "2026-12-08",
+      "email": "wendy.sneed@wcidb.com",
+      "phone": "931-474-4769"
+    },
+    "tnecd-cdbg": {
+      "name": "Tennessee Economic and Community Development, CDBG program",
+      "url": "https://tnecd.com/meet-the-team/",
+      "purpose": "Ask the grantor to locate a state CDBG agreement, approved scope, payment history or acceptance record.",
+      "locator": "Community Infrastructure team, Lynn Tutor, CDBG Assistant Director",
+      "checked_on": "2026-12-08",
+      "email": "p.lynn.tutor@tn.gov"
+    },
+    "state-funding": {
+      "name": "Tennessee state agency public records contacts",
+      "url": "https://www.comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/state-contacts-for-record-requests.html",
+      "purpose": "Open the state contacts list and choose the department identified on the award. Each agency handles the records it keeps.",
+      "locator": "State Contacts for Public Record Requests",
+      "checked_on": "2026-12-08"
+    },
+    "tcat-workforce": {
+      "name": "TCAT McMinnville Workforce Development",
+      "url": "https://tcatmcminnville.edu/about/contact-us",
+      "purpose": "Request the workforce training grant agreement, budget or aggregate program results from the college.",
+      "locator": "Contact Us, Quick Contacts, Workforce Development",
+      "checked_on": "2026-12-08",
+      "email": "workforce@tcatmcminnville.edu",
+      "phone": "931-473-5587"
+    },
+    "main-street": {
+      "name": "Main Street McMinnville",
+      "url": "https://www.mainstreetmcminnville.org/contact",
+      "purpose": "Ask this local nonprofit for shareable downtown project or mural records.",
+      "locator": "Contact Main Street McMinnville, organization office number",
+      "checked_on": "2026-12-08",
+      "phone": "931-506-5335"
+    },
+    "uthsc": {
+      "name": "University of Tennessee System public records office",
+      "url": "https://tennessee.edu/about/divisions/communications/public-records/",
+      "purpose": "Request UT Health Science Center’s grant agreement, transfer or aggregate report for the Warren County rural health project.",
+      "locator": "UT System public records request instructions; UT Health Science Center public records routing",
+      "checked_on": "2026-12-08",
+      "form_url": "https://tennessee.edu/about/divisions/communications/public-records/",
+      "routing_source": "https://www.uthsc.edu/communications/media-relations.php"
+    },
+    "ascension": {
+      "name": "Ascension Saint Thomas Community Benefit team",
+      "url": "https://about.ascension.org/community-impact/community-health",
+      "purpose": "Ask the nonprofit grantor whether a public award summary, amount or aggregate delivery report is available.",
+      "locator": "Tennessee, Ascension Saint Thomas Community Investment Information",
+      "checked_on": "2026-12-08",
+      "email": "ASTcommunityinvestments@ascension.org"
+    },
+    "thso": {
+      "name": "Tennessee Highway Safety Office",
+      "url": "https://tntrafficsafety.org/sites/default/files/gmm_2024.05.14.pdf#page=3",
+      "purpose": "Contact the grantor about award IDs, approved activities and reimbursements for the named recipient.",
+      "locator": "Grant Management Manual, page 3, office contact information",
+      "checked_on": "2026-12-08",
+      "phone": "615-741-2589"
+    },
+    "senior-center": {
+      "name": "McMinnville–Warren County Senior Center",
+      "url": "https://www.tn.gov/content/dam/tn/disability-and-aging/documents/resource-directory/senior-centers/Senior%20Center%20Contact%20List%20-%20Website%20.pdf#page=3",
+      "purpose": "Ask the recipient where to find an award letter or aggregate description of the services funded.",
+      "locator": "Tennessee senior center directory, page 3, Warren row",
+      "checked_on": "2026-12-08",
+      "phone": "931-473-6559"
+    },
+    "historic-preservation": {
+      "name": "Tennessee Historical Commission, Federal Programs",
+      "url": "https://www.tn.gov/historicalcommission/thc-staff.html",
+      "purpose": "Ask the Historic Preservation Fund office for an award scope, reimbursement or accepted restoration work.",
+      "locator": "Staff, Holly Barnett, Assistant Director for Federal Programs",
+      "checked_on": "2026-12-08",
+      "email": "Holly.M.Barnett@tn.gov",
+      "phone": "615-770-1089"
+    },
+    "fire-grants": {
+      "name": "Tennessee State Fire Marshal’s Office, grants team",
+      "url": "https://www.tn.gov/commerce/fire/departments/grant-opportunities.html",
+      "purpose": "Ask the grant office to distinguish rescue squad recipients and identify an award letter or reimbursement.",
+      "locator": "Grant Opportunities, Rescue Squad Grant Program; grant FAQ, contact Director of Grants",
+      "checked_on": "2026-12-08",
+      "email": "sfmo.grants@tn.gov",
+      "email_source": "https://comptroller.extglb.tn.gov/commerce/fire/departments/grant-opportunities/vfeat-faq.html"
+    }
+  }
+}
