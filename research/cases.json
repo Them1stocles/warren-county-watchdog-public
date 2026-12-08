@@ -889,8 +889,8 @@
         "County",
         "Budget"
       ],
-      "priority": "Moderate",
-      "brief": "A county resolution lists $784,066.65 across 22 funding lines. Commissioners voted to move $5,000 from an aviation group to the Emergency Food Bank, but the certified budget still shows the aviation group. The payment record would tell us who received it.",
+      "priority": "High",
+      "brief": "Warren County approved $784,066.65 across 22 lines for 2026–27. The list includes 911, fire departments, the library and local charities. One $5,000 line changed in a public vote. We’re tracing who actually got paid and what each payment bought.",
       "expected": "Resolution 5-2026 directs funded nonprofit charitable organizations to file a certified annual report with the County Clerk and the disbursing official and describes conditions for use of the funds. Match those conditions to each recipient’s legal status.",
       "observed": "The signed schedule has 22 lines and 21 distinct printed names. The Chamber appears twice, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The June 22 meeting recording identifies the $5,000 transfer from the Experimental Aircraft Association to the Warren County Emergency Food Bank. The minutes record 19 ayes and one pass. The certified budget still lists $5,000 for EAA Chapter 1700. Its $766,066.65 supplemental subtotal is $18,000 below the resolution. Two separately budgeted lines total $18,000, and the $5,500 line names no payee.",
       "why": "A budget line authorizes spending. A disbursement records money actually sent. A filed annual report can explain how a recipient proposed to use the funds. Residents need the three records together.",
@@ -904,7 +904,7 @@
         "phone": "931-473-2623",
         "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
         "why": "The resolution directs covered organizations to file reports with the County Clerk and the disbursing official. County Finance can identify the related disbursements.",
-        "script": "Could the Clerk point me to the final amended schedule for Resolution 5-2026 and the filing register or reports received under it? Could Finance identify the corresponding FY2027 payments and the $5,000 Food Bank reallocation?"
+        "script": "I’m following Warren County Resolution 5-2026. Could Finance share the public FY2026–27 payments to date, by recipient, date, amount and reference, including voids or refunds? I’m especially interested in the $5,000 moved to the Emergency Food Bank and the two Chamber lines. Could the Clerk share the amended schedule, the filing register and any certified reports on file? Public copies with bank details and client identities removed are fine."
       },
       "evidence": [
         {
@@ -962,12 +962,106 @@
           "observation": "A separate $5,500 contributions line names no payee. Together with the $12,500 soil amount, this exactly bridges the $18,000 subtotal difference. The ledger and funding resolution are needed to identify the payee.",
           "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
           "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "title": "Warren County FY2026–27 certified budget",
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=30",
+          "locator": "PDF page 30, C-1, Actual 2024–2025 column",
+          "observation": "For the earlier FY2024–25 the county reported $195,000 for Emergency Communications, $140,000 for volunteer fire departments, $120,000 for Magness Library and $28,500 for the Rescue Squad. The supplemental schedule’s actual subtotal was $596,499.95.",
+          "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Tennessee Comptroller · Warren County FY2025 audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=163",
+          "locator": "PDF page 163, Exhibit K-6, Libraries / Contributions",
+          "observation": "The county audit records $120,000 under library contributions for FY2024–25. This agrees with the budget’s historical actual for Magness. The audit entry gives no check number.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Tennessee Comptroller · Warren County FY2025 audit",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/documents/county/2025/FY25WarrenAFR.pdf#page=37",
+          "locator": "PDF page 37, Note I.A, Emergency Communications District",
+          "observation": "The 911 district is a legally separate public entity. The county audit identifies the district’s administrative office as the source of its separate financial statements.",
+          "sha256": "af5af5afc58e110dec7299069010ab42d9882abf45d0627f903453aa918c0911",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Magness library operator · 2025 IRS Form 990 as reproduced by ProPublica",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202631529349300528/IRS990",
+          "locator": "Calendar 2025, Parts III line 4e, VIII line 1e, IX line 24d",
+          "observation": "The library reported $240,504 in government grants from all sources and $182,893 in program expenses, including $3,831 for library materials. This return predates the county’s FY2026–27 award and cannot trace it.",
+          "sha256": "eb90bc10accc55778c4969dd20560c3d2ccce3fbe7e3c1974f7b556ab95a8273",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "City of McMinnville · ordinance 2025-17",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet%2008%2012%202025.pdf?t=202508081200500#page=49",
+          "locator": "August 12 packet, PDF pages 49–51, sections 1–16",
+          "observation": "The separate city schedule for FY2025–26 lists 15 appropriations totaling $437,870, including tourism, library and community services. A city line can overlap a county recipient.",
+          "sha256": "09e3ce2230a8dfbdf7f3ccfd6605f8711ae44d07373d57375ae173ab204800da",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "City of McMinnville · adopted meeting minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2008%2026%202025.docx?t=202509151127420",
+          "locator": "August 26, 2025, second reading of ordinance 2025-17",
+          "observation": "The city board adopted its own appropriations ordinance 7–0. The city and county have separate budgets and records.",
+          "sha256": "336aab14c331e5cca1c142586c1135fdbf6904fdb91b4b33240b88d74268235c",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "May 14 Budget and Finance Committee minutes",
+          "url": "https://drive.google.com/file/d/11BAFyzXrwjoiaZIaEmCMNrlY23AE5Wua/view#page=1",
+          "locator": "PDF page 1, item 6",
+          "observation": "The committee recommended removing the aviation group by a 5–0 vote. The June 22 commission recording identifies the group and the Emergency Food Bank reallocation.",
+          "sha256": "834b0cebd97bd07ffb78233479e977158c02e2ed6a481fed5b27871266183f3e",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "July 20 County Commission minutes",
+          "url": "https://drive.google.com/file/d/1qv-gWthEoYmOSA1NyLDkhvwTbe-lRGVj/view#page=1",
+          "locator": "PDF pages 1–7",
+          "observation": "The posted meeting file contains no recipient payment register or certified recipient reports.",
+          "sha256": "481126d2816b3de7a4552a6b0cf9df6e96f6fd936e47ab164f1cd31898cea1de",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "August 17 County Commission minutes",
+          "url": "https://drive.google.com/file/d/1HU20vmcz9CswGkA-loeWgpH6koeMFPQL/view#page=1",
+          "locator": "PDF pages 1–8",
+          "observation": "The posted meeting file contains no recipient payment register or certified recipient reports.",
+          "sha256": "ec92aba9d1cbb32c36bae627041ed24b2e49f7e858113c61cefc19b3cb01375f",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "September 1 special County Commission minutes",
+          "url": "https://drive.google.com/file/d/1JgpBNb3DmBTYH5yrXIuOtn2vor3FaBwz/view#page=1",
+          "locator": "PDF pages 1–2",
+          "observation": "The posted special-session minutes contain no recipient payment register or certified recipient reports.",
+          "sha256": "b7e5935b59123c1a30e923aad2ce3a53f4652e817557c4f057dd847e4fa1d327",
+          "date": "2026-12-08"
         }
       ],
-      "roadmap": [],
+      "roadmap": [
+        {
+          "label": "December 8 · follow-up already completed",
+          "detail": "Researchers read the full commission files posted for July 20, August 17 and September 1. They found no recipient payment register or certified spending reports in those files. The latest named record in the Non-Profit Review Committee folder was from May 2025. The Clerk may hold additional records.",
+          "url": "https://drive.google.com/drive/folders/1xmI0Ilf-D3K6OqM0vo6_WZzQ-KCwJ3RE"
+        },
+        {
+          "label": "Trace the $5,000 amendment first",
+          "detail": "Compare the adopted vote with the final amended schedule and the county ledger. Identify the actual payee and any reversal."
+        },
+        {
+          "label": "Check all 22 lines",
+          "detail": "Match each county payment to a recipient receipt and spending or service record. Record the period, eligible purpose and any unspent or returned balance. Keep each unmatched line open."
+        }
+      ],
       "reading": {
-        "known": "The signed schedule has 22 lines and 21 distinct printed names. The Chamber appears twice, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The June 22 meeting recording identifies the $5,000 transfer from the Experimental Aircraft Association to the Warren County Emergency Food Bank. The minutes record 19 ayes and one pass. The certified budget still lists $5,000 for EAA Chapter 1700. Its $766,066.65 supplemental subtotal is $18,000 below the resolution. Two separately budgeted lines total $18,000, and the $5,500 line names no payee.",
-        "missing": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
+        "known": "Seven volunteer fire departments were allocated $35,000 each. With $230,000 for emergency communications and $35,000 for rescue, public safety accounts for $510,000. Magness Memorial Library accounts for another $120,000.",
+        "missing": "The county payment ledger, any refunds and recipients’ spending reports for July 2026 through June 2027. The year is underway. We have yet to match any of the 22 lines to both a current county payment and documented use.",
         "next": "Look for subsequent amendments and trace the $5,000 EAA-to-Food-Bank vote to the actual payee, date and amount in the ledger. Then match each contribution to receipts and check the applicable filing conditions and both custodians’ records.",
         "task_id": "trace-baseline-7",
         "citations": [
@@ -985,135 +1079,158 @@
           "section": 1,
           "recipient": "Warren County Soil and Conservation District",
           "authorized_cents": 1250000,
-          "pdf_page": 6
+          "pdf_page": 6,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 2,
           "recipient": "Main Street McMinnville",
           "authorized_cents": 640000,
-          "pdf_page": 6
+          "pdf_page": 6,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 3,
           "recipient": "Warren County Memorial Airport Pilots and Tech Corporation – EAA Chapter 1700",
           "authorized_cents": 500000,
-          "pdf_page": 6
+          "pdf_page": 6,
+          "purpose": "High-school scholarships and flight training as printed. The June 22 vote redirected this $5,000 to the Warren County Emergency Food Bank. Actual payee unverified."
         },
         {
           "section": 4,
           "recipient": "Young Men United",
           "authorized_cents": 300000,
-          "pdf_page": 6
+          "pdf_page": 6,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 5,
           "recipient": "Families in Crisis",
           "authorized_cents": 1000000,
-          "pdf_page": 6
+          "pdf_page": 6,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 6,
           "recipient": "McMinnville Special Games",
           "authorized_cents": 1250000,
-          "pdf_page": 6
+          "pdf_page": 6,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 7,
           "recipient": "Pregnancy Care Center of McMinnville",
           "authorized_cents": 500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 8,
           "recipient": "McMinnville-Warren County Senior Citizens Center/Warren County C.A.R.E.S.",
           "authorized_cents": 4500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 9,
           "recipient": "Warren County Home Delivery Meals",
           "authorized_cents": 2500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 10,
           "recipient": "Magness Memorial Library",
           "authorized_cents": 12000000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 11,
           "recipient": "Warren County A & L Fair",
           "authorized_cents": 1716665,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 12,
           "recipient": "McMinnville-Warren County Chamber of Commerce",
           "authorized_cents": 550000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 13,
           "recipient": "McMinnville-Warren County Chamber of Commerce",
           "authorized_cents": 700000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "An annual investment in the Chamber. The resolution gives no itemized use."
         },
         {
           "section": 14,
           "recipient": "Warren County Emergency Communications District",
           "authorized_cents": 23000000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 15,
           "recipient": "Centertown Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 16,
           "recipient": "Collins River Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 17,
           "recipient": "Harrison Ferry Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 18,
           "recipient": "Morrison Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 19,
           "recipient": "North Warren Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 7
+          "pdf_page": 7,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 20,
           "recipient": "Rock Island/Campaign Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 8
+          "pdf_page": 8,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 21,
           "recipient": "Viola Volunteer Fire Department",
           "authorized_cents": 3500000,
-          "pdf_page": 8
+          "pdf_page": 8,
+          "purpose": "Health and general welfare. No specific expense is listed."
         },
         {
           "section": 22,
           "recipient": "Warren County Rescue Squad",
           "authorized_cents": 3500000,
-          "pdf_page": 8
+          "pdf_page": 8,
+          "purpose": "Health and general welfare. No specific expense is listed."
         }
-      ]
+      ],
+      "as_of": "2026-12-08"
     }
   ],
   "lead_groups": [

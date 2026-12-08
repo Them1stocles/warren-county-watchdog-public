@@ -69,6 +69,7 @@ HOST_PATH = {
 
 
 }
+COUNTY_NONPROFIT_FOLDER = "https://drive.google.com/drive/folders/1OJOWXRdosoRWKzR4XBh92w_ceQoY_icn"
 KEY = re.compile(r"^[a-z0-9][a-z0-9_-]{0,89}$")
 
 
@@ -98,6 +99,7 @@ def official(url):
     if parts.hostname == "meeting.boeconnect.net":
         return bool(re.fullmatch(r"https://meeting\.boeconnect\.net/Public/(?:Organization/3213|(?:Agenda|Minutes)/3213\?meeting=[0-9]{1,9})", url))
     if url.split("#", 1)[0] in {
+        COUNTY_NONPROFIT_FOLDER,
         "https://wwvud.nexbillpayonline.com/notices-alerts/",
         "https://wwvudtn.com/news/",
         "https://wcudonline.com/board-of-commissioners/",
@@ -189,12 +191,18 @@ class Index(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.links = []
+        self.file_ids = set()
         self.text = []
         self.anchor = None
         self.hidden = 0
         self.lines = [[]]
 
     def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            values = dict(attrs)
+            ident = values.get("data-id") or ""
+            if values.get("role") == "row" and re.fullmatch(r"[A-Za-z0-9_-]{10,100}", ident):
+                self.file_ids.add(ident)
         if tag in ("br", "p", "h4"):
             self.lines.append([])
         if tag in ("script", "style", "noscript"):
@@ -437,7 +445,15 @@ def check_source(fetcher, source, checked, registered, sequence):
                            status="checked", detail=f"{len(targets)} eligible document links matched the link terms; {min(MAX_LINKS,len(targets))} selected.")
                 if len(targets) > MAX_LINKS:
                     row["status"] = "limited"
-                if source.get("county_listing"):
+                if source.get("reviewed_file_ids") and not linked:
+                    row.update(method="Compare visible public folder file IDs", locator=source["locator"])
+                    if not index.file_ids:
+                        row.update(status="limited", detail="The public folder did not return a readable file listing.")
+                    elif index.file_ids != set(source["reviewed_file_ids"]):
+                        row.update(status="candidate", detail="The visible committee file list changed. Review the affected entries to establish their period and contents.")
+                    else:
+                        row["detail"] = f"All {len(index.file_ids)} reviewed file IDs are still listed. This checks the index only. A filing held by an office may be absent from the index."
+                elif source.get("county_listing"):
                     lines = [normalized("".join(line)) for line in index.lines]
                     names = [line for line in lines if re.fullmatch(r"\*?\s*warren\s*\*?", line)]
                     legend = any("audit report available for fiscal year ended june 30, 2026" in line for line in lines)
@@ -449,7 +465,10 @@ def check_source(fetcher, source, checked, registered, sequence):
                     else:
                         row["detail"] = "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
                 elif not targets and source.get("dynamic_index"):
-                    row.update(status="limited",detail="The search interface needs an interactive results check. Reading its landing page did not search the audit catalog.")
+                    if source.get("index_gap"):
+                        row.update(status="limited", detail=source["index_gap"])
+                    else:
+                        row.update(status="limited",detail="The search interface needs an interactive results check. Reading its landing page did not search the audit catalog.")
                 elif source.get("grant_followup") and source.get("link_terms") and not targets and not linked:
                     row.update(status="limited", detail="The index returned no eligible linked records in this search. The underlying documents were not checked.")
                 elif linked or not source.get("link_terms"):
@@ -522,6 +541,12 @@ def validate_registry(registry):
             if "ocr_page" in s and (type(s["ocr_page"]) is not int or not 1 <= s["ocr_page"] <= MAX_PAGES
                     or not urlsplit(s["url"]).path.lower().endswith(".pdf")):
                 raise ValueError("Targeted OCR requires one bounded page in a registered PDF")
+            if "reviewed_file_ids" in s:
+                ids_to_check = s["reviewed_file_ids"]
+                if (s["url"] != COUNTY_NONPROFIT_FOLDER or not s.get("locator") or not isinstance(ids_to_check, list)
+                        or not 1 <= len(ids_to_check) <= 100 or not all(isinstance(k,str) and re.fullmatch(r"[A-Za-z0-9_-]{10,100}",k) for k in ids_to_check)
+                        or len(set(ids_to_check)) != len(ids_to_check)):
+                    raise ValueError("Invalid county committee listing")
             if "minimum_meeting" in s and (s["url"] != "https://meeting.boeconnect.net/Public/Organization/3213"
                     or type(s["minimum_meeting"]) is not int or s["minimum_meeting"] <= 0):
                 raise ValueError("Invalid school meeting scope")
@@ -691,11 +716,18 @@ def run(registry, previous, now, fetcher):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, default=ROOT, help="Directory containing tasks.json and log.json")
+    parser.add_argument("--task", help="Check one registered assignment if due")
     args = parser.parse_args()
     directory = args.directory
     target = directory / "log.json"
     registry = json.loads((directory / "tasks.json").read_text())
     previous = json.loads(target.read_text()) if target.exists() else {"schema_version":1,"attempts":[]}
+    if args.task:
+        validate_registry(registry)
+        selected = [task for task in registry["tasks"] if task["id"] == args.task]
+        if not selected:
+            parser.error("Unknown research task")
+        registry = dict(registry, tasks=selected)
     result = run(registry, previous, datetime.now(timezone.utc), Fetcher())
     if result != previous:
         with NamedTemporaryFile("w", encoding="utf-8", dir=directory, delete=False) as out:

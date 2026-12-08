@@ -1,6 +1,11 @@
 name: Research checks
 on:
   workflow_dispatch:
+    inputs:
+      task:
+        description: 'Optional registered task ID. Leave empty to check all due tasks.'
+        type: string
+        required: false
   schedule:
     - cron: '17 1,7,13,19 * * *'
 permissions:
@@ -28,8 +33,12 @@ jobs:
           fi
       - name: Check due research tasks
         id: run
+        env:
+          FOCUS_TASK: ${{ inputs.task }}
         run: |
-          python3 research/runner.py
+          args=()
+          if [[ -n "$FOCUS_TASK" ]]; then args+=(--task "$FOCUS_TASK"); fi
+          python3 research/runner.py "${args[@]}"
           if test -n "$(git status --porcelain -- research/log.json)"; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

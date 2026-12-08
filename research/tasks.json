@@ -1944,43 +1944,80 @@
     },
     {
       "id": "trace-baseline-7",
-      "title": "Follow Community appropriations and reports",
+      "title": "Trace all 22 county appropriations to payments and recipient reports",
       "question": "Who received Warren County’s community funding, and where are the reports?",
       "owner": "County oversight investigator",
       "custodian": "County Commission and Finance",
       "evidence_standard": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
-      "request_draft": "Please point me to existing records for Community appropriations and reports. Records sought: Match each dated community grant resolution to the recipient’s verified legal form, fund and check, any repayment, and the required recipient report. Verify the source period and recalculate totals before comparing.",
-      "cadence_days": 14,
+      "request_draft": "I’m following Warren County Resolution 5-2026. Could Finance share the public FY2026–27 payments to date, by recipient, date, amount and reference, including voids or refunds? I’m especially interested in the $5,000 moved to the Emergency Food Bank and the two Chamber lines. Could the Clerk share the amended schedule, the filing register and any certified reports on file? Public copies with bank details and client identities removed are fine.",
+      "cadence_days": 7,
       "sources": [
         {
-          "id": "commission",
-          "title": "Warren County Commission official attachments",
-          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "id": "signed-budget",
+          "title": "County certified budget · check the reviewed recipient schedule for revisions",
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410",
           "terms": [
-            "appropriation",
-            "nonprofit"
+            "emergency communications",
+            "magness"
           ],
-          "link_terms": [
-            "agenda",
-            "minutes",
-            "resolution"
-          ]
+          "ocr_page": 30,
+          "reviewed_sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "locator": "FY2026–27 certified budget, PDF page 30, C-1"
+        },
+        {
+          "id": "review-committee",
+          "title": "County Non-Profit Review Committee · public file listing",
+          "url": "https://drive.google.com/drive/folders/1OJOWXRdosoRWKzR4XBh92w_ceQoY_icn",
+          "terms": [
+            "non-profit"
+          ],
+          "reviewed_file_ids": [
+            "1-GF3WeypRe5jEydtpDkCtMJjmQ7GNqRr",
+            "12syTCtkHvZPCa47iVlwFVHR9mmi8rKgr",
+            "17iOdX5x713LewUaTM0-WS8AwBuVptwJv",
+            "1JoYE_SpGwNRnsbRGClvPg25dLjA2_D1c",
+            "1N4GjEg5us_3oIZk0dWtCvBhV9vHAMmAA",
+            "1N5N7XJ2LT4ZLbuYFRQzOpYIltK1CCgV2",
+            "1agqmnsdJ-X06JPwEO3LzV9-LTW3MsKzM",
+            "1cO1putRKlXm_yxDqrWvHqt0zzONbE-w4",
+            "1h95-p-JSblqowLo1QRGC4GQ5mZJk13es"
+          ],
+          "locator": "Nine public committee file entries reviewed December 8, 2026"
         },
         {
           "id": "county-finance",
-          "title": "County Finance appropriations and disbursements",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
           "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
           "terms": [
-            "appropriation",
-            "contribution"
+            "food bank",
+            "2026"
           ],
           "link_terms": [
-            "budget",
-            "appropriation",
-            "resolution",
             "disbursement",
-            "grant"
-          ]
+            "check register",
+            "payment register",
+            "amended",
+            "community funding"
+          ],
+          "dynamic_index": true,
+          "index_gap": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "terms": [
+            "annual report",
+            "2026"
+          ],
+          "link_terms": [
+            "nonprofit",
+            "non-profit",
+            "certified report",
+            "filing register"
+          ],
+          "dynamic_index": true,
+          "index_gap": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
         }
       ],
       "evidence": []
