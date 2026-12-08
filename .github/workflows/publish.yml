@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Research checks", "Review new government meetings", "Refresh request inbox"]
+    workflows: ["Research checks", "County charity funding checks", "Review new government meetings", "Refresh request inbox"]
     types: [completed]
     branches: [main]
 

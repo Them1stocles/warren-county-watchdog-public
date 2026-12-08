@@ -1,5 +1,10 @@
 name: Research checks
 on:
+  workflow_call:
+    inputs:
+      charity_desk:
+        type: boolean
+        default: false
   workflow_dispatch:
     inputs:
       task:
@@ -35,10 +40,18 @@ jobs:
         id: run
         env:
           FOCUS_TASK: ${{ inputs.task }}
+          CHARITY_DESK: ${{ inputs.charity_desk }}
         run: |
-          args=()
-          if [[ -n "$FOCUS_TASK" ]]; then args+=(--task "$FOCUS_TASK"); fi
-          python3 research/runner.py "${args[@]}"
+          if [[ "$CHARITY_DESK" == "true" ]]; then
+            ids=$(jq -er '[.tasks[] | select(.desk == "county-charity") | .id] | select(length > 0) | .[]' research/tasks.json)
+            while IFS= read -r id; do
+              python3 research/runner.py --task "$id"
+            done <<< "$ids"
+          elif [[ -n "$FOCUS_TASK" ]]; then
+            python3 research/runner.py --task "$FOCUS_TASK"
+          else
+            python3 research/runner.py
+          fi
           if test -n "$(git status --porcelain -- research/log.json)"; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

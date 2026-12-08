@@ -890,22 +890,33 @@
         "Budget"
       ],
       "priority": "High",
-      "brief": "Warren County approved $784,066.65 across 22 lines for 2026–27. The list includes 911, fire departments, the library and local charities. One $5,000 line changed in a public vote. We’re tracing who actually got paid and what each payment bought.",
+      "brief": "The commission voted to give the Warren County Emergency Food Bank $5,000. The certified budget still names the aviation group. We could verify the vote. We have yet to find a county payment or a Food Bank receipt for that transfer.",
       "expected": "Resolution 5-2026 directs funded nonprofit charitable organizations to file a certified annual report with the County Clerk and the disbursing official and describes conditions for use of the funds. Match those conditions to each recipient’s legal status.",
       "observed": "The signed schedule has 22 lines and 21 distinct printed names. The Chamber appears twice, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The June 22 meeting recording identifies the $5,000 transfer from the Experimental Aircraft Association to the Warren County Emergency Food Bank. The minutes record 19 ayes and one pass. The certified budget still lists $5,000 for EAA Chapter 1700. Its $766,066.65 supplemental subtotal is $18,000 below the resolution. Two separately budgeted lines total $18,000, and the $5,500 line names no payee.",
       "why": "A budget line authorizes spending. A disbursement records money actually sent. A filed annual report can explain how a recipient proposed to use the funds. Residents need the three records together.",
       "resolution": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
       "task_ids": [
-        "trace-baseline-7"
+        "trace-baseline-7",
+        "county-charity-filings"
       ],
-      "contact": {
-        "name": "Lesa Scott",
-        "role": "Warren County Clerk",
-        "phone": "931-473-2623",
-        "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
-        "why": "The resolution directs covered organizations to file reports with the County Clerk and the disbursing official. County Finance can identify the related disbursements.",
-        "script": "I’m following Warren County Resolution 5-2026. Could Finance share the public FY2026–27 payments to date, by recipient, date, amount and reference, including voids or refunds? I’m especially interested in the $5,000 moved to the Emergency Food Bank and the two Chamber lines. Could the Clerk share the amended schedule, the filing register and any certified reports on file? Public copies with bank details and client identities removed are fine."
-      },
+      "contact": [
+        {
+          "name": "Lesa Scott",
+          "role": "Warren County Clerk",
+          "phone": "931-473-2623",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "why": "The resolution directs covered organizations to file reports with the County Clerk and the disbursing official. County Finance can identify the related disbursements.",
+          "script": "I’m following Warren County Resolution 5-2026. Could Finance share the public FY2026–27 payments to date, by recipient, date, amount and reference, including voids or refunds? I’m especially interested in the $5,000 moved to the Emergency Food Bank and the two Chamber lines. Could the Clerk share the amended schedule, the filing register and any certified reports on file? Public copies with bank details and client identities removed are fine."
+        },
+        {
+          "name": "Justin Cotten",
+          "role": "Warren County Finance Director",
+          "phone": "931-473-2381",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "why": "County Finance operates the county’s accounting and cash management system and can identify public payment records.",
+          "script": "Could Finance point me to the dated recipient ledger for the 22 county lines, including any voids, refunds and documentation of settlement?"
+        }
+      ],
       "evidence": [
         {
           "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=6",
@@ -1042,6 +1053,30 @@
           "observation": "The posted special-session minutes contain no recipient payment register or certified recipient reports.",
           "sha256": "b7e5935b59123c1a30e923aad2ce3a53f4652e817557c4f057dd847e4fa1d327",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Warren County Finance · public document center",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "locator": "Finance Documents list, checked December 8, 2026",
+          "observation": "The public list includes the certified budget and administrative forms. We found no recipient payment register showing a payee, date and transaction reference for the $5,000.",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Warren County Clerk · public office index",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "locator": "County Clerk office index, checked December 8, 2026",
+          "observation": "We found no public index of certified recipient filings here. Which reports the Clerk has on file remains open.",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "County Financial Management System · policies and procedures",
+          "url": "https://www.warrencountytn.gov/Documents/Departments/Finance/CFMS%20Policy%20%26%20Procedures%20Manual%201.pdf?t=202507021727530#page=2",
+          "locator": "PDF page 2, section 2.1",
+          "observation": "The Financial Management Committee may request itemized reports from organizations receiving county funds. Any existing reports could help residents check how the money was used.",
+          "sha256": "2f77cad1f553bb680ec54d8a43cffeaac4d6e658a5fc6e1a7526f8ad76dda765",
+          "date": "2026-12-08"
         }
       ],
       "roadmap": [
@@ -1057,12 +1092,16 @@
         {
           "label": "Check all 22 lines",
           "detail": "Match each county payment to a recipient receipt and spending or service record. Record the period, eligible purpose and any unspent or returned balance. Keep each unmatched line open."
+        },
+        {
+          "label": "Check new charity records",
+          "detail": "The charity workflow checks due payment and filing assignments every six hours and records limits and retry dates. A new document or name match goes to review. A case stays open until the payment and actual use can both be traced."
         }
       ],
       "reading": {
         "known": "Seven volunteer fire departments were allocated $35,000 each. With $230,000 for emergency communications and $35,000 for rescue, public safety accounts for $510,000. Magness Memorial Library accounts for another $120,000.",
         "missing": "The county payment ledger, any refunds and recipients’ spending reports for July 2026 through June 2027. The year is underway. We have yet to match any of the 22 lines to both a current county payment and documented use.",
-        "next": "Look for subsequent amendments and trace the $5,000 EAA-to-Food-Bank vote to the actual payee, date and amount in the ledger. Then match each contribution to receipts and check the applicable filing conditions and both custodians’ records.",
+        "next": "The charity investigator checks Finance for payments and reversals and checks the Clerk and committee for amendments and recipient reports. First match the Food Bank transfer to a county payment and evidence the Food Bank received it.",
         "task_id": "trace-baseline-7",
         "citations": [
           0,

@@ -24,6 +24,7 @@ import time
 import unicodedata
 import zipfile
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -188,7 +189,8 @@ class Fetcher:
 
 
 class Index(HTMLParser):
-    def __init__(self):
+    def __init__(self, charity_blocks=False):
+        self.charity_blocks = charity_blocks
         super().__init__(convert_charrefs=True)
         self.links = []
         self.file_ids = set()
@@ -203,7 +205,7 @@ class Index(HTMLParser):
             ident = values.get("data-id") or ""
             if values.get("role") == "row" and re.fullmatch(r"[A-Za-z0-9_-]{10,100}", ident):
                 self.file_ids.add(ident)
-        if tag in ("br", "p", "h4"):
+        if tag in ("br", "p", "h4") or (self.charity_blocks and tag in ("div", "li", "tr", "h1", "h2", "h3", "nav", "section")):
             self.lines.append([])
         if tag in ("script", "style", "noscript"):
             self.hidden += 1
@@ -225,7 +227,7 @@ class Index(HTMLParser):
                 self.anchor[1].append(data)
 
 
-def linked_docs(index, origin, terms, minimum_meeting=None, posted_since=None):
+def linked_docs(index, origin, terms, minimum_meeting=None, posted_since=None, suffixes=(".pdf", ".docx")):
     matches = {}
     for href, label in index.links:
         try:
@@ -240,7 +242,7 @@ def linked_docs(index, origin, terms, minimum_meeting=None, posted_since=None):
             if minimum_meeting is None or not parsed.query or int(parsed.query.split("=")[1]) < minimum_meeting:
                 continue
         else:
-            if not unquote(parsed.path).lower().endswith((".pdf",".docx")):
+            if not unquote(parsed.path).lower().endswith(suffixes):
                 continue
             # Only stable, plainly public identifiers may be persisted or fetched.
             if parsed.query and not re.fullmatch(r"t=\d{1,20}", parsed.query):
@@ -330,8 +332,55 @@ GRANT_SIGNALS = {
 }
 
 
+# Match the language of a record, not a completed stage. Even a finance office
+# asking whether a payment cleared is a lead and still needs the actual record.
+CHARITY_SIGNALS = {
+    "authorization": re.compile(r"\b(?:appropriat(?:ed|ion|ions)|reallocat(?:ed|ion)|funding resolution|award(?:ed)? amount)\b"),
+    "payment": re.compile(r"\b(?:paid|disburs(?:ed|ement|ements)|remittance|warrant|payee|amount paid|check (?:no|number|register)|ach (?:transfer|payment)|refund(?:ed)?|void(?:ed)?|cleared)\b"),
+    "filing": re.compile(r"\b(?:certified (?:annual |financial )?report|annual report|filing (?:register|receipt)|report (?:received|filed)|date filed)\b"),
+    "use": re.compile(r"\b(?:invoice|expenditures?|expenses?|amount spent|unused balance|unspent funds|program spending|services delivered)\b"),
+}
+CHARITY_GROUP = re.compile(r"\b(?:non[ -]?profit(?:s| organizations?)?|charitable organizations?|charities|community agencies)\b")
+CURRENCY = re.compile(r"\$\s*\d")
+SPREADSHEETS = (".csv", ".tsv", ".xls", ".xlsx", ".xlsm", ".ods")
+
+
+def name_words(name):
+    return re.findall(r"[a-z0-9]+", normalized(name).replace("&", " and "))
+
+
+@lru_cache(maxsize=24)
+def charity_names(names):
+    # Allow hyphens, punctuation and spacing (e.g. Rock Island/Campaign).
+    alternatives = []
+    for name in names:
+        tokens = name_words(name)
+        capitals = {word.casefold() for word in re.findall(r"\b[A-Z]{2,5}\b", name)}
+        parts = [r"\.?".join(token) if token in capitals else re.escape(token) for token in tokens]
+        alternatives.append(r"[^a-z0-9]+".join(parts))
+    return re.compile(r"(?<![a-z0-9])(?:" + "|".join(alternatives) + r")(?![a-z0-9])")
+
+
+def charity_passage(passage, source, evidence):
+    passage = passage.replace("&", " and ")
+    matched = False
+    for anchor in (charity_names(tuple(source["recipient_names"])), CHARITY_GROUP):
+        for hit in anchor.finditer(passage):
+            nearby = passage[max(0, hit.start()-125):hit.end()+125]
+            signals = {key for key, pattern in CHARITY_SIGNALS.items() if pattern.search(nearby)}
+            if anchor is CHARITY_GROUP and not ("authorization" in signals and CURRENCY.search(nearby)):
+                continue
+            if signals:
+                evidence["signals"].update(signals)
+                evidence["hashes"].add(digest(nearby.encode()))
+                matched = True
+    return matched
+
+
 def passage_matches(passage, source, evidence):
     """Require a project identity and progress language in the same local context."""
+    if source.get("charity_followup"):
+        return charity_passage(passage, source, evidence)
     if not source.get("grant_followup"):
         return all(normalized(t) in passage for t in source["terms"])
     matched = False
@@ -350,12 +399,18 @@ def passage_matches(passage, source, evidence):
     return matched
 
 
-def describe_grant_match(row, evidence):
-    if evidence["signals"]:
-        row.update(progress_signals=sorted(evidence["signals"]),
-                   passage_sha256=digest("".join(sorted(evidence["hashes"])).encode()),
-                   detail="Project identifiers occur near language about " + ", ".join(sorted(evidence["signals"])) +
-                          ". An editor must verify the award ID, period and original record before updating any fact.")
+def describe_match(row, evidence, source):
+    if not evidence["signals"]:
+        return
+    signals = sorted(evidence["signals"])
+    row["progress_signals"] = signals
+    row["passage_sha256"] = digest("".join(sorted(evidence["hashes"])).encode())
+    if source.get("charity_followup"):
+        row["detail"] = ("Possible charity record concerning " + ", ".join(signals) +
+                         ". Verify the recipient, period and underlying transaction or filing before drawing conclusions.")
+    else:
+        row["detail"] = ("Project identifiers occur near language about " + ", ".join(signals) +
+                         ". An editor must verify the award ID, period and original record before updating any fact.")
 
 
 def check_source(fetcher, source, checked, registered, sequence):
@@ -379,6 +434,8 @@ def check_source(fetcher, source, checked, registered, sequence):
                 row["locator"] = "Linked document from registered index"
         evidence = {"signals": set(), "hashes": set()}
         try:
+            if source.get("charity_followup") and urlsplit(url).path.lower().endswith(SPREADSHEETS):
+                raise CheckFailure("limited", "The registered spreadsheet needs separate tabular review.")
             body, mime, final, retrieved = fetcher.get(url)
             row["checked_at"] = retrieved
             row["sha256"] = digest(body)
@@ -408,7 +465,7 @@ def check_source(fetcher, source, checked, registered, sequence):
                                status="candidate" if matched_terms else "checked",
                                detail="The assigned page matches the terms. Check the figures and period in the original."
                                       if matched_terms else "The assigned page was read. The terms did not all match.")
-                    describe_grant_match(row, evidence)
+                    describe_match(row, evidence, source)
                     rows.append(row)
                     continue
                 if row["sha256"] not in fetcher.pdf_cache:
@@ -422,6 +479,8 @@ def check_source(fetcher, source, checked, registered, sequence):
                 if matched:
                     row.update(status="candidate", locator="PDF page " + ", ".join(map(str, matched[:8])),
                                detail="The specified terms occur together. An editor must check the period, fund and meaning.")
+                elif source.get("charity_followup") and any(len(page) < 24 for page in normalized_pages):
+                    row.update(status="limited", detail="Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.")
                 elif len(pages) >= MAX_PAGES:
                     row.update(status="limited", detail="The first 120 PDF pages were checked. Later pages may remain.")
             elif urlsplit(final).path.lower().endswith(".docx"):
@@ -429,16 +488,30 @@ def check_source(fetcher, source, checked, registered, sequence):
                 hits = [n for n,p in enumerate(map(normalized,passages),1) if passage_matches(p, source, evidence)]
                 row.update(method="Word document · all terms in one paragraph", status="checked",
                            locator=f"Word paragraphs 1–{len(passages)}", detail="The specified terms did not occur together in a paragraph.")
+                if source.get("charity_followup") and not any(p.strip() for p in passages):
+                    raise CheckFailure("limited", "The Word document has no readable paragraph text. It needs an image or manual review.")
                 if hits:
                     row.update(status="candidate", locator="Word paragraph "+", ".join(map(str,hits[:8])),
                                detail="The search terms occur together. A reviewer must verify the record.")
             elif (mime in ("text/html","application/xhtml+xml") or body[:250].lstrip().lower().startswith((b"<!doctype html", b"<html"))):
                 if len(body) > MAX_HTML:
                     raise CheckFailure("limited", "The HTML page exceeded the 2 MiB analysis limit.")
-                index = Index()
+                index = Index(charity_blocks=source.get("charity_followup", False))
                 index.feed(body.decode("utf-8", "replace"))
+                suffixes = (".pdf", ".docx", ".html", ".htm") if source.get("charity_followup") else (".pdf", ".docx")
                 targets = linked_docs(index, final, source.get("link_terms", []), source.get("minimum_meeting"),
-                                      source.get("posted_since")) if not linked else []
+                                      source.get("posted_since"), suffixes) if not linked else []
+                charity_hits = []
+                spreadsheets = []
+                if source.get("charity_followup"):
+                    charity_hits = [n for n, block in enumerate(index.lines, 1)
+                                    if charity_passage(normalized(" ".join(block)), source, evidence)]
+                if source.get("charity_followup") and not linked:
+                    spreadsheets = linked_docs(index, final, source.get("link_terms", []), posted_since=source.get("posted_since"), suffixes=SPREADSHEETS)
+                    if spreadsheets:
+                        rows.append(dict(row, status="limited", locator="Links on the registered agency index",
+                                         method="Identify spreadsheet links without fetching their contents",
+                                         detail=f"{len(spreadsheets)} matching spreadsheet links need separate tabular review."))
                 selected = select_links(targets,sequence)
                 row.update(method="Official index · inspect registered document links",
                            locator=source.get("locator", "Official web page"),
@@ -464,6 +537,11 @@ def check_source(fetcher, source, checked, registered, sequence):
                         row.update(status="candidate", detail="The catalog marks Warren County’s FY2026 audit as available. Retrieve the report and check the relevant exhibit and period.")
                     else:
                         row["detail"] = "The catalog’s Warren County entry does not carry the FY2026 publication marker. The current report remains the comparison record."
+                elif charity_hits:
+                    row.update(status="candidate", method="Read the official HTML for charity funding records",
+                               locator="HTML content block " + ", ".join(map(str, charity_hits[:8])))
+                elif spreadsheets and not targets:
+                    row.update(status="limited", detail="Matching links were spreadsheets. Their contents need a separate review.")
                 elif not targets and source.get("dynamic_index"):
                     if source.get("index_gap"):
                         row.update(status="limited", detail=source["index_gap"])
@@ -474,15 +552,15 @@ def check_source(fetcher, source, checked, registered, sequence):
                 elif linked or not source.get("link_terms"):
                     text = normalized(" ".join(index.text))
                     row.update(method="Read HTML text · check registered search terms", detail="The required terms did not occur together on the registered web page.")
-                    if source.get("grant_followup") and len(text) < 100:
+                    if (source.get("grant_followup") or source.get("charity_followup")) and len(text) < 100:
                         row.update(status="limited", detail="Too little readable text was returned to establish project coverage.")
-                    elif passage_matches(text, source, evidence):
+                    elif not source.get("charity_followup") and passage_matches(text, source, evidence):
                         row.update(status="candidate", detail="The registered terms appear on the web page. A reviewer must verify the supporting record.")
                 for target in selected:
                     pending.append((target, True))
             else:
                 raise CheckFailure("unreadable", "The response was not a supported HTML page or PDF.")
-            describe_grant_match(row, evidence)
+            describe_match(row, evidence, source)
         except CheckFailure as exc:
             row.update(status=exc.status, detail=exc.detail)
         rows.append(row)
@@ -554,6 +632,12 @@ def validate_registry(registry):
                 terms=s.get(key,[])
                 if not isinstance(terms,list) or not all(isinstance(t,str) and t.strip() for t in terms):
                     raise ValueError("Invalid search terms")
+            if "charity_followup" in s or "recipient_names" in s:
+                names = s.get("recipient_names")
+                if (s.get("charity_followup") is not True or s.get("grant_followup") or s.get("ocr_page")
+                        or not isinstance(names, list) or not 1 <= len(names) <= 100
+                        or not all(isinstance(n,str) and 3 <= len(n) <= 160 and name_words(n) for n in names)):
+                    raise ValueError("Invalid charity record search")
             if "alternate_terms" in s:
                 groups = s["alternate_terms"]
                 if (not s.get("grant_followup") or not isinstance(groups, list) or len(groups) > 5 or
@@ -657,7 +741,7 @@ def run(registry, previous, now, fetcher):
         rows = []
         for source in task["sources"]:
             rows.extend(check_source(fetcher, source, stamp(now), registered, sequence))
-        if task.get("grant_id"):
+        if task.get("grant_id") or any(s.get("charity_followup") for s in task["sources"]):
             # Do not report the same source version and passage as a new lead on every tick.
             seen = {(s["source_id"], s["url"], s.get("passage_sha256", s["sha256"]), s["locator"])
                     for attempt in ledger["attempts"] if attempt["task_id"] == task["id"]

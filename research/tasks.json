@@ -1944,12 +1944,12 @@
     },
     {
       "id": "trace-baseline-7",
-      "title": "Trace all 22 county appropriations to payments and recipient reports",
-      "question": "Who received Warren County’s community funding, and where are the reports?",
-      "owner": "County oversight investigator",
-      "custodian": "County Commission and Finance",
-      "evidence_standard": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
-      "request_draft": "I’m following Warren County Resolution 5-2026. Could Finance share the public FY2026–27 payments to date, by recipient, date, amount and reference, including voids or refunds? I’m especially interested in the $5,000 moved to the Emergency Food Bank and the two Chamber lines. Could the Clerk share the amended schedule, the filing register and any certified reports on file? Public copies with bank details and client identities removed are fine.",
+      "title": "Trace the Food Bank transfer and payments on all 22 county lines",
+      "question": "Who actually received each payment, including the $5,000 redirected to the Emergency Food Bank?",
+      "owner": "County charity funding investigator",
+      "custodian": "Warren County Finance Department",
+      "evidence_standard": "Match each appropriation and amendment to the payee, fund, date, amount and transaction reference. Check voids, reversals and refunds. For the $5,000, match the surviving payment to a receipt or other evidence of settlement. Match actual use to the recipient and funding period.",
+      "request_draft": "Locate FY2026–27 county payments through the date of search for all 22 lines of Resolution 5-2026, including the Food Bank amendment. Look for payment and reversal references, recipient acknowledgments and any spending documentation already held.",
       "cadence_days": 7,
       "sources": [
         {
@@ -1964,6 +1964,108 @@
           "reviewed_sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
           "locator": "FY2026–27 certified budget, PDF page 30, C-1"
         },
+        {
+          "id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "terms": [
+            "food bank",
+            "2026"
+          ],
+          "link_terms": [
+            "disbursement",
+            "check register",
+            "payment register",
+            "amended",
+            "community funding",
+            "vendor payments",
+            "accounts payable",
+            "warrants",
+            "contributions",
+            "nonprofit",
+            "non-profit",
+            "non profit",
+            "food bank"
+          ],
+          "dynamic_index": true,
+          "index_gap": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked.",
+          "charity_followup": true,
+          "recipient_names": [
+            "Warren County Soil and Conservation District",
+            "Main Street McMinnville",
+            "Warren County Memorial Airport Pilots and Tech Corporation – EAA Chapter 1700",
+            "Young Men United",
+            "Families in Crisis",
+            "McMinnville Special Games",
+            "Pregnancy Care Center of McMinnville",
+            "McMinnville-Warren County Senior Citizens Center/Warren County C.A.R.E.S.",
+            "Warren County Home Delivery Meals",
+            "Magness Memorial Library",
+            "Warren County A & L Fair",
+            "McMinnville-Warren County Chamber of Commerce",
+            "Warren County Emergency Communications District",
+            "Centertown Volunteer Fire Department",
+            "Collins River Volunteer Fire Department",
+            "Harrison Ferry Volunteer Fire Department",
+            "Morrison Volunteer Fire Department",
+            "North Warren Volunteer Fire Department",
+            "Rock Island/Campaign Volunteer Fire Department",
+            "Viola Volunteer Fire Department",
+            "Warren County Rescue Squad",
+            "Warren County Emergency Food Bank",
+            "Warren County Food Bank",
+            "EAA Chapter 1700",
+            "Experimental Aircraft Association",
+            "County Soil Conservation District",
+            "Warren County Senior Center",
+            "Warren County C.A.R.E.S.",
+            "A & L Fair",
+            "Rock Island Volunteer Fire Department",
+            "Campaign Volunteer Fire Department",
+            "Warren County Chamber of Commerce",
+            "Magness Library"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=3",
+          "title": "Warren County Commission · June 22, 2026 minutes and signed Resolution 5-2026",
+          "locator": "PDF page 3, carryover text before item 6",
+          "observation": "The page begins mid-sentence and records a $5,000 reallocation to the Warren County Emergency Food Bank, with 19 ayes and one pass. The original motion then received 20 ayes. The visible text does not identify the source line.",
+          "sha256": "075c92eb7e840153b90ac19ea4e09f5f70f03b36faa412fd7ee3d26085bd239f",
+          "date": "2026-12-07T23:26:57+00:00"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZR7vruXPSAc&t=1844s",
+          "title": "Warren County Schools Television · June 2026 County Commission meeting",
+          "locator": "Recording 30:44–31:16 (motion), 32:20–32:30 (amendment passed), 33:23 (resolution passed). Hash covers the exported timestamped captions.",
+          "observation": "The amendment removes $5,000 from the EAA and moves it to the Warren County Emergency Food Bank. The announced amendment vote matches the written minutes. The payment to either party remains unverified.",
+          "sha256": "77d28dedc1bda0d45a1e0fc6399325a427dbb46ec0a92aadaa2c771d6e809cd6",
+          "date": "2026-12-07T23:31:33+00:00"
+        },
+        {
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410#page=30",
+          "title": "Warren County FY2026–27 certified budget",
+          "locator": "PDF page 30, C-1, Awarded 2026–2027 column and Total Nonprofits",
+          "observation": "The certified budget still shows $5,000 for EAA Chapter 1700. Its supplemental schedule totals $766,066.65, including $7,000 for the Chamber, $230,000 for Emergency Communications and $120,000 for the library. These are award figures.",
+          "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "date": "2026-12-07T23:26:57+00:00"
+        }
+      ],
+      "desk": "county-charity"
+    },
+    {
+      "id": "county-charity-filings",
+      "desk": "county-charity",
+      "owner": "County charity funding investigator",
+      "title": "Check charity filings, amendments and what recipients delivered",
+      "question": "Which county funding and recipient records identify the approved purpose, actual use and any balance returned?",
+      "custodian": "Warren County Clerk and the disbursing official",
+      "cadence_days": 7,
+      "evidence_standard": "For every covered recipient, match the amended schedule, filing date, fiscal period and certified report. Record proposed use separately from documented expenses or services. Verify later awards and legal coverage individually. An online gap leaves the filing status open.",
+      "request_draft": "Locate the adopted schedule and amendments for Resolution 5-2026, filing register, certified reports and any actual-use, outcome or return records the Clerk already holds for each covered organization. Include the June Food Bank reallocation.",
+      "sources": [
         {
           "id": "review-committee",
           "title": "County Non-Profit Review Committee · public file listing",
@@ -1985,24 +2087,6 @@
           "locator": "Nine public committee file entries reviewed December 8, 2026"
         },
         {
-          "id": "county-finance",
-          "title": "County Finance · payment registers, disbursements and amended schedules",
-          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
-          "terms": [
-            "food bank",
-            "2026"
-          ],
-          "link_terms": [
-            "disbursement",
-            "check register",
-            "payment register",
-            "amended",
-            "community funding"
-          ],
-          "dynamic_index": true,
-          "index_gap": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
-        },
-        {
           "id": "county-clerk",
           "title": "County Clerk · recipient filing register and certified reports",
           "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
@@ -2014,13 +2098,63 @@
             "nonprofit",
             "non-profit",
             "certified report",
-            "filing register"
+            "filing register",
+            "community appropriation",
+            "resolution 5-2026",
+            "food bank",
+            "non profit",
+            "recipient reports"
           ],
           "dynamic_index": true,
-          "index_gap": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+          "index_gap": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked.",
+          "charity_followup": true,
+          "recipient_names": [
+            "Warren County Soil and Conservation District",
+            "Main Street McMinnville",
+            "Warren County Memorial Airport Pilots and Tech Corporation – EAA Chapter 1700",
+            "Young Men United",
+            "Families in Crisis",
+            "McMinnville Special Games",
+            "Pregnancy Care Center of McMinnville",
+            "McMinnville-Warren County Senior Citizens Center/Warren County C.A.R.E.S.",
+            "Warren County Home Delivery Meals",
+            "Magness Memorial Library",
+            "Warren County A & L Fair",
+            "McMinnville-Warren County Chamber of Commerce",
+            "Warren County Emergency Communications District",
+            "Centertown Volunteer Fire Department",
+            "Collins River Volunteer Fire Department",
+            "Harrison Ferry Volunteer Fire Department",
+            "Morrison Volunteer Fire Department",
+            "North Warren Volunteer Fire Department",
+            "Rock Island/Campaign Volunteer Fire Department",
+            "Viola Volunteer Fire Department",
+            "Warren County Rescue Squad",
+            "Warren County Emergency Food Bank",
+            "Warren County Food Bank",
+            "EAA Chapter 1700",
+            "Experimental Aircraft Association",
+            "County Soil Conservation District",
+            "Warren County Senior Center",
+            "Warren County C.A.R.E.S.",
+            "A & L Fair",
+            "Rock Island Volunteer Fire Department",
+            "Campaign Volunteer Fire Department",
+            "Warren County Chamber of Commerce",
+            "Magness Library"
+          ]
         }
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1pPtGB0kU5NNy7MWYrIpuNaxQ49wzNtCg/view#page=8",
+          "title": "Warren County Commission · June 22, 2026 minutes and signed Resolution 5-2026",
+          "locator": "PDF page 8, conditions 1–4 and signatures",
+          "observation": "The resolution records passage June 22. It requires covered charitable organizations to file a certified annual report with the Clerk and disbursing official. The resolution alone supplies no filing receipt or proof of payment.",
+          "sha256": "075c92eb7e840153b90ac19ea4e09f5f70f03b36faa412fd7ee3d26085bd239f",
+          "date": "2026-12-07T23:26:57+00:00"
+        }
+      ]
     },
     {
       "id": "trace-baseline-8",
