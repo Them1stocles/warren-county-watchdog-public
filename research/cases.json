@@ -884,20 +884,23 @@
     },
     {
       "id": "county-community-funding",
-      "title": "Who received Warren County’s community funding, and where are the reports?",
+      "title": "Where did McMinnville and Warren County direct community funding?",
       "subjects": [
+        "City",
         "County",
         "Budget"
       ],
       "priority": "High",
-      "brief": "The commission voted to give the Warren County Emergency Food Bank $5,000. The certified budget still names the aviation group. We could verify the vote. We have yet to find a county payment or a Food Bank receipt for that transfer.",
-      "expected": "Resolution 5-2026 directs funded nonprofit charitable organizations to file a certified annual report with the County Clerk and the disbursing official and describes conditions for use of the funds. Match those conditions to each recipient’s legal status.",
+      "brief": "McMinnville approved $437,870 for 2025–26. Warren County approved $784,066.65 for 2026–27. Both lists include public services and nonprofits. The county’s $5,000 Food Bank transfer still needs a payment record.",
+      "expected": "Resolution 5-2026 directs funded nonprofit charitable organizations to file a certified annual report with the County Clerk and the disbursing official and describes conditions for use of the funds. Match those conditions to each recipient’s legal status. City ordinance 2025-17 directs covered organizations to file certified reports with the City Recorder.",
       "observed": "The signed schedule has 22 lines and 21 distinct printed names. The Chamber appears twice, for $5,500 and $7,000. The largest entries are $230,000 for the Emergency Communications District and $120,000 for Magness Memorial Library. The June 22 meeting recording identifies the $5,000 transfer from the Experimental Aircraft Association to the Warren County Emergency Food Bank. The minutes record 19 ayes and one pass. The certified budget still lists $5,000 for EAA Chapter 1700. Its $766,066.65 supplemental subtotal is $18,000 below the resolution. Two separately budgeted lines total $18,000, and the $5,500 line names no payee.",
       "why": "A budget line authorizes spending. A disbursement records money actually sent. A filed annual report can explain how a recipient proposed to use the funds. Residents need the three records together.",
-      "resolution": "The final amended recipient schedule, actual payments and any refunds, each recipient’s legal category, and the Clerk’s and disbursing official’s dated filing records. As of December 7 the fiscal year was still underway.",
+      "resolution": "For each government and fiscal year, match the approved line and amendments to the payee or receiving fund, the actual payment or transfer, any returns, and records of spending or services delivered.",
       "task_ids": [
         "trace-baseline-7",
-        "county-charity-filings"
+        "county-charity-filings",
+        "city-community-payments",
+        "city-tourism-tax"
       ],
       "contact": [
         {
@@ -1278,6 +1281,275 @@
       "funding_period": {
         "start": "2026-07-01",
         "end": "2027-06-30"
+      },
+      "city_funding": {
+        "jurisdiction": "City of McMinnville",
+        "funding_period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "as_of": "2026-12-08",
+        "evidence": [
+          {
+            "title": "City of McMinnville · ordinance 2025-17",
+            "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet%2008%2012%202025.pdf?t=202508081200500#page=49",
+            "locator": "August 12 packet, PDF pages 49–51, sections 1–16",
+            "observation": "The separate city schedule for FY2025–26 lists 15 appropriations totaling $437,870, including tourism, library and community services. A city line can overlap a county recipient.",
+            "sha256": "09e3ce2230a8dfbdf7f3ccfd6605f8711ae44d07373d57375ae173ab204800da",
+            "date": "2026-12-08"
+          },
+          {
+            "title": "City of McMinnville · adopted meeting minutes",
+            "url": "https://www.mcminnvilletn.gov/Minutes%2008%2026%202025.docx?t=202509151127420",
+            "locator": "August 26, 2025, second reading of ordinance 2025-17",
+            "observation": "The city board adopted its own appropriations ordinance 7–0. The city and county have separate budgets and records.",
+            "sha256": "336aab14c331e5cca1c142586c1135fdbf6904fdb91b4b33240b88d74268235c",
+            "date": "2026-12-08"
+          },
+          {
+            "title": "IRS · Tennessee exempt organizations file",
+            "url": "https://www.irs.gov/pub/irs-soi/eo_tn.csv",
+            "locator": "McMinnville entries, organization names, EIN and SUBSECTION fields",
+            "observation": "Nine local charitable organizations and the Chamber match IRS entries. Federal classification alone does not document a payment.",
+            "date": "2026-12-08",
+            "sha256": "8a4d87421844dc0de95d0288a939c2c6d718850971231dbbfb01d98abb6914c8"
+          },
+          {
+            "title": "McMinnville audited financial statements",
+            "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=47",
+            "locator": "PDF page 47, Note L, Transfers",
+            "observation": "After dissolving the Tourism Board, the city made tourism a city special revenue fund.",
+            "date": "2026-12-08",
+            "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6"
+          },
+          {
+            "title": "Upper Cumberland Development District",
+            "url": "https://ucdd.org/about/about-us-2/",
+            "locator": "About UCDD",
+            "observation": "Regional government agency.",
+            "date": "2026-12-08",
+            "sha256": "d479d86061e67cb95ae38cda4fc6cacf6846116c10990a37d9d3203696b4ca03"
+          },
+          {
+            "title": "Upper Cumberland Human Resource Agency",
+            "url": "https://uchra.org/about-uchra/",
+            "locator": "About UCHRA",
+            "observation": "Regional human services agency established by the Tennessee legislature.",
+            "date": "2026-12-08",
+            "sha256": "a6f155bdddca6c2c3b54c88c788be7003df41a20186e5baf1b948c9f58b90dd4"
+          },
+          {
+            "title": "McMinnville Municipal Code, §§ 5-606 to 5-608",
+            "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=92",
+            "locator": "PDF page 92",
+            "observation": "Tax on stays, monthly remittance to tourism and hotel collection allowance.",
+            "date": "2026-12-08",
+            "sha256": "4850aff7f9135b34188dbfd532b4f2ebd57fdfc9d4bf643bc713fa9090ee8d0a"
+          },
+          {
+            "title": "May 12 city packet, Tourism Fund 153 revenue budget",
+            "url": "https://cms2.revize.com/revize/mcminnville/BoMA%20Packet%205-12-26.pdf?t=202605081620180#page=16",
+            "locator": "PDF page 16",
+            "observation": "The first numeric column lists two occupancy-tax amounts that sum to the original appropriation. The second column proposes a revision.",
+            "date": "2026-12-08",
+            "sha256": "a4f9ee8606f5e8d66ccbdacdfe9e3354ed64515e4efdd77cb4f819a8dc73639e"
+          },
+          {
+            "title": "June 9 city packet, Fund 153 revenue schedule",
+            "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=95",
+            "locator": "PDF page 95",
+            "observation": "FY26 projections distinguish hotel/motel taxes from short-term rental taxes and grants.",
+            "date": "2026-12-08",
+            "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+          },
+          {
+            "title": "June 9 city packet, Fund 153 expense schedule",
+            "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=118",
+            "locator": "PDF page 118",
+            "observation": "The FY26 column contains projections across the whole fund, including professional services and the Main Street lot.",
+            "date": "2026-12-08",
+            "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+          }
+        ],
+        "appropriation_lines": [
+          {
+            "section": 1,
+            "recipient": "McMinnville–Warren County Chamber of Commerce",
+            "authorized_cents": 1200000,
+            "pdf_page": 49,
+            "purpose": "Promote local natural resources and attractions to bring visitors to McMinnville and Warren County.",
+            "kind": "Nonprofit business association",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(6), EIN 62-0468252"
+          },
+          {
+            "section": 2,
+            "recipient": "McMinnville–Warren County Chamber of Commerce",
+            "authorized_cents": 550000,
+            "pdf_page": 49,
+            "purpose": "Annual Chamber membership dues.",
+            "kind": "Nonprofit business association",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(6), EIN 62-0468252"
+          },
+          {
+            "section": 3,
+            "recipient": "Families In Crisis, Inc.",
+            "authorized_cents": 1000000,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1448190"
+          },
+          {
+            "section": 4,
+            "recipient": "Magness Library",
+            "authorized_cents": 9000000,
+            "pdf_page": 50,
+            "purpose": "Social improvement for city residents.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1438696"
+          },
+          {
+            "section": 5,
+            "recipient": "Main Street McMinnville, Inc.",
+            "authorized_cents": 3500000,
+            "pdf_page": 50,
+            "purpose": "Personnel supporting economic development and residents’ general welfare.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1804950"
+          },
+          {
+            "section": 6,
+            "recipient": "McMinnville–Warren County Senior Center, Inc.",
+            "authorized_cents": 3000000,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1048734"
+          },
+          {
+            "section": 7,
+            "recipient": "Warren County Rescue Squad",
+            "authorized_cents": 742500,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Rescue service · exact legal payee unverified"
+          },
+          {
+            "section": 8,
+            "recipient": "Upper Cumberland Development District",
+            "authorized_cents": 427500,
+            "pdf_page": 50,
+            "purpose": "Economic development in McMinnville.",
+            "kind": "Regional public agency",
+            "classification_source": 4,
+            "classification_locator": "About UCDD"
+          },
+          {
+            "section": 9,
+            "recipient": "Upper Cumberland Human Resources Agency",
+            "authorized_cents": 427500,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Regional public agency",
+            "classification_source": 5,
+            "classification_locator": "About UCHRA"
+          },
+          {
+            "section": 10,
+            "recipient": "Young Men United",
+            "authorized_cents": 1000000,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 83-0414127"
+          },
+          {
+            "section": 11,
+            "recipient": "Black History Museum",
+            "authorized_cents": 700000,
+            "pdf_page": 50,
+            "purpose": "Economic development for city residents.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 84-2797583"
+          },
+          {
+            "section": 12,
+            "recipient": "Tourism Development Board Hotel Motel Tax",
+            "authorized_cents": 20339500,
+            "pdf_page": 50,
+            "purpose": "Tourism, economic development and general welfare.",
+            "kind": "City tourism fund",
+            "classification_source": 3,
+            "classification_locator": "PDF page 47, Note L, Transfers",
+            "internal_transfer": true,
+            "trace": [
+              {
+                "title": "Does this pay hotels?",
+                "text": "Guests pay a 5% city tax on short stays. Hotels collect it and remit it to the city. City code directs the monthly collections to Tourism & Marketing. Hotels may deduct 2% of the tax they remit. For a $100 taxable stay, that is 10 cents out of the $5 city tax. The code establishes the allowance. We still need records of any deductions actually taken.",
+                "source": 6
+              },
+              {
+                "title": "Who controls the money?",
+                "text": "The city audit says the old Tourism Board was dissolved and tourism became a city fund. The 2025 ordinance still uses the old board name. It identifies no hotel as a recipient.",
+                "source": 3
+              },
+              {
+                "title": "Where does $203,395 come from?",
+                "text": "The FY2025–26 Tourism Fund budget shows $193,702 in hotel/motel tax and $9,693 in short-term rental occupancy tax. Together they equal the $203,395 approved in the ordinance.",
+                "source": 7
+              },
+              {
+                "title": "How much came in?",
+                "text": "In June the city projected $142,000 and $12,000 from those two taxes, or $154,000 in total. That is an estimate made before year-end. The final collections and amounts posted to the fund are still open.",
+                "source": 8
+              },
+              {
+                "title": "What was it spent on?",
+                "text": "The June budget lists professional services and the Main Street lot among projected tourism costs. The fund also takes in grants and other revenue. To identify who was paid with lodging-tax dollars, we need the year-end ledger, named payees, invoices and any grant reimbursements.",
+                "source": 9
+              }
+            ],
+            "followup": "city-tourism-tax"
+          },
+          {
+            "section": 13,
+            "recipient": "HOME – Homeless of McMinnville Effort",
+            "authorized_cents": 700000,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 84-4204914"
+          },
+          {
+            "section": 14,
+            "recipient": "Warren County Home Delivery Meals",
+            "authorized_cents": 1000000,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 59-1766201"
+          },
+          {
+            "section": 15,
+            "recipient": "Warren County Emergency Food Bank",
+            "authorized_cents": 200000,
+            "pdf_page": 50,
+            "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+            "kind": "Charitable nonprofit",
+            "classification_source": 2,
+            "classification_locator": "IRS subsection 501(c)(3), EIN 58-1504895"
+          }
+        ]
       }
     }
   ],

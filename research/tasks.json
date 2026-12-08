@@ -3551,6 +3551,184 @@
       "evidence": []
     },
     {
+      "id": "city-community-payments",
+      "desk": "county-charity",
+      "owner": "City community funding investigator",
+      "title": "Trace McMinnville’s 15 community funding lines for FY2025–26",
+      "custodian": "McMinnville City Finance and City Recorder",
+      "question": "Which city payments or fund transfers cleared, who received them, and what did they pay for?",
+      "evidence_standard": "Match ordinance 2025-17 and any amendment to dated city ledger entries, net payments or transfer postings, recipient filings, actual uses and amounts returned or retained. Keep the two Chamber lines distinct. Trace the hotel/motel tax line between funds.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "contributions"
+          ],
+          "link_terms": [
+            "2026",
+            "check register",
+            "disbursement",
+            "nonprofit",
+            "contributions",
+            "tourism fund"
+          ],
+          "charity_followup": true,
+          "recipient_names": [
+            "McMinnville–Warren County Chamber of Commerce",
+            "Families In Crisis, Inc.",
+            "Magness Library",
+            "Main Street McMinnville, Inc.",
+            "McMinnville–Warren County Senior Center, Inc.",
+            "Warren County Rescue Squad",
+            "Upper Cumberland Development District",
+            "Upper Cumberland Human Resources Agency",
+            "Young Men United",
+            "Black History Museum",
+            "Tourism Development Board Hotel Motel Tax",
+            "HOME – Homeless of McMinnville Effort",
+            "Warren County Home Delivery Meals",
+            "Warren County Emergency Food Bank",
+            "Tourism Fund",
+            "Warren County Food Bank",
+            "Magness Memorial Library",
+            "Upper Cumberland Human Resource Agency"
+          ],
+          "dynamic_index": true,
+          "index_gap": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        }
+      ],
+      "evidence": [
+        {
+          "title": "City of McMinnville · ordinance 2025-17",
+          "url": "https://cms2.revize.com/revize/mcminnville/BOMA%20Packet%2008%2012%202025.pdf?t=202508081200500#page=49",
+          "locator": "August 12 packet, PDF pages 49–51, sections 1–16",
+          "observation": "The separate city schedule for FY2025–26 lists 15 appropriations totaling $437,870, including tourism, library and community services. A city line can overlap a county recipient.",
+          "sha256": "09e3ce2230a8dfbdf7f3ccfd6605f8711ae44d07373d57375ae173ab204800da",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "City of McMinnville · adopted meeting minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2008%2026%202025.docx?t=202509151127420",
+          "locator": "August 26, 2025, second reading of ordinance 2025-17",
+          "observation": "The city board adopted its own appropriations ordinance 7–0. The city and county have separate budgets and records.",
+          "sha256": "336aab14c331e5cca1c142586c1135fdbf6904fdb91b4b33240b88d74268235c",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "city-tourism-tax",
+      "desk": "county-charity",
+      "title": "Trace the city’s $203,395 lodging-tax appropriation",
+      "question": "How much lodging tax reached Fund 153, what deductions were taken, and did any hotel receive a payment or subsidy?",
+      "owner": "City community funding investigator",
+      "custodian": "McMinnville City Finance and City Recorder; Tennessee Department of Tourist Development for the filed annual report",
+      "evidence_standard": "Obtain the FY2025–26 filed municipal hotel/motel tax report, monthly aggregate tax collections and deductions, both sides of fund postings, and the Fund 153 year-end ledger. Match payees, purposes, payments, invoices, reimbursements and remaining restricted funds. Distinguish collection allowances, vendor payments and subsidies. Exclude private tax returns and guest details.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "terms": [
+            "occupancy tax",
+            "tourism fund"
+          ],
+          "link_terms": [
+            "tourism",
+            "occupancy",
+            "hotel",
+            "2026",
+            "financial",
+            "audit",
+            "ledger",
+            "register"
+          ],
+          "charity_followup": true,
+          "recipient_names": [
+            "Tourism Fund",
+            "Tourism and Marketing",
+            "Hotel Motel Tax",
+            "Hotel/Motel Tax",
+            "Occupancy Tax",
+            "Fund 153"
+          ],
+          "dynamic_index": true,
+          "index_gap": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "terms": [
+            "occupancy tax",
+            "tourism fund"
+          ],
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "charity_followup": true,
+          "recipient_names": [
+            "Tourism Fund",
+            "Tourism and Marketing",
+            "Hotel Motel Tax",
+            "Hotel/Motel Tax",
+            "Occupancy Tax",
+            "Fund 153"
+          ],
+          "dynamic_index": true,
+          "index_gap": "No eligible new city meeting file appeared on the checked index.",
+          "posted_since": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "McMinnville audited financial statements",
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2025/city/1771-2025-c-mcminnville-rpt-cpa437-1-15-26-rev1.pdf#page=47",
+          "locator": "PDF page 47, Note L, Transfers",
+          "observation": "After dissolving the Tourism Board, the city made tourism a city special revenue fund.",
+          "date": "2026-12-08",
+          "sha256": "22beef33ea89bce73ead3ff7743144cb603bf4fab4276581928c2ee7c3619fe6"
+        },
+        {
+          "title": "McMinnville Municipal Code, §§ 5-606 to 5-608",
+          "url": "https://www.mtas.tennessee.edu/system/files/codes/combined/McMinnville-code.pdf#page=92",
+          "locator": "PDF page 92",
+          "observation": "Tax on stays, monthly remittance to tourism and hotel collection allowance.",
+          "date": "2026-12-08",
+          "sha256": "4850aff7f9135b34188dbfd532b4f2ebd57fdfc9d4bf643bc713fa9090ee8d0a"
+        },
+        {
+          "title": "May 12 city packet, Tourism Fund 153 revenue budget",
+          "url": "https://cms2.revize.com/revize/mcminnville/BoMA%20Packet%205-12-26.pdf?t=202605081620180#page=16",
+          "locator": "PDF page 16",
+          "observation": "The first numeric column lists two occupancy-tax amounts that sum to the original appropriation. The second column proposes a revision.",
+          "date": "2026-12-08",
+          "sha256": "a4f9ee8606f5e8d66ccbdacdfe9e3354ed64515e4efdd77cb4f819a8dc73639e"
+        },
+        {
+          "title": "June 9 city packet, Fund 153 revenue schedule",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=95",
+          "locator": "PDF page 95",
+          "observation": "FY26 projections distinguish hotel/motel taxes from short-term rental taxes and grants.",
+          "date": "2026-12-08",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        },
+        {
+          "title": "June 9 city packet, Fund 153 expense schedule",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=118",
+          "locator": "PDF page 118",
+          "observation": "The FY26 column contains projections across the whole fund, including professional services and the Main Street lot.",
+          "date": "2026-12-08",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        }
+      ]
+    },
+    {
       "id": "grant-bigbee",
       "title": "Follow up on Bigbee River Trail and linear parks",
       "question": "What records establish the scope, funds received, actual spending and delivery for Bigbee River Trail and linear parks?",

@@ -160,6 +160,11 @@ def inventory(root):
             {"office": person.get("role") or next((t["custodian"] for t in assigned), ""),
              "message": message, "collect": standard, "office_url": person.get("url"),
              "basis": next((e["url"] for e in row["evidence"] if e.get("url")), ""), "task_ids": row["task_ids"]})
+        if row.get("city_funding"):
+            city = tasks["city-community-payments"]
+            add(city["id"], f"/issues/{row['id']}/", {"office":city["custodian"],
+                "message":city["question"], "collect":city["evidence_standard"],
+                "basis":row["city_funding"]["evidence"][0]["url"], "task_ids":[city["id"]]}, "city-funding")
     for row in load(root,"grants")["records"]:
         proposal = grant_proposal(row)
         add(proposal["task_ids"][0], "/grants/", proposal, row["id"])
