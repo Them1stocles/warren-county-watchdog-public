@@ -14524,7 +14524,91 @@
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48172526685/attempts/1",
       "event": "workflow_dispatch"
+    },
+    {
+      "id": "trace-baseline-7-0005",
+      "sequence": 5,
+      "task_id": "trace-baseline-7",
+      "checked_at": "2026-12-08T22:38:32Z",
+      "owner": "County charity funding investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "6872c7a5638d2505a25cdfbd3512368fba7ad4d0f9a0f6f7bd41286fa1f9682c",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-09T04:38:32Z",
+      "sources": [
+        {
+          "source_id": "signed-budget",
+          "title": "County certified budget · check the reviewed recipient schedule for revisions",
+          "url": "https://www.warrencountytn.gov/Certified%20Budget.pdf?t=202607211452410",
+          "checked_at": "2026-12-08T22:38:32Z",
+          "status": "checked",
+          "locator": "FY2026–27 certified budget, PDF page 30, C-1",
+          "method": "Compare with previously reviewed source bytes",
+          "sha256": "2e1c981949714c910c9a03af71705ab87d70b63f544cce1b3c4b286319a09263",
+          "detail": "The source matches the reviewed version. It adds no new evidence of project progress."
+        },
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-08T22:38:33Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48178489143/attempts/1",
+      "event": "workflow_dispatch"
+    },
+    {
+      "id": "county-charity-filings-0001",
+      "sequence": 1,
+      "task_id": "county-charity-filings",
+      "checked_at": "2026-12-08T22:38:33Z",
+      "owner": "County charity funding investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "c15e1fb6f64668e76d7a67e70fd6fc82219f66afb49e2aa0c3d4f0d158a972ca",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-09T04:38:33Z",
+      "sources": [
+        {
+          "source_id": "review-committee",
+          "title": "County Non-Profit Review Committee · public file listing",
+          "url": "https://drive.google.com/drive/folders/1OJOWXRdosoRWKzR4XBh92w_ceQoY_icn",
+          "checked_at": "2026-12-08T22:38:34Z",
+          "status": "checked",
+          "locator": "Nine public committee file entries reviewed December 8, 2026",
+          "method": "Compare visible public folder file IDs",
+          "sha256": "08cf99c5dbb48ee771e6ec1a04fb372b1589ec1a2bc9b8044205fdcb1d469a69",
+          "detail": "All 9 reviewed file IDs are still listed. This checks the index only. A filing held by an office may be absent from the index."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-08T22:38:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48178489143/attempts/1",
+      "event": "workflow_dispatch"
     }
   ],
-  "as_of": "2026-12-08T22:06:32Z"
+  "as_of": "2026-12-08T22:38:33Z"
 }
