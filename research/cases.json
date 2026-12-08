@@ -10,7 +10,7 @@
         "Budget"
       ],
       "priority": "High",
-      "brief": "Two city records show balances for the same day that differ by $914,370. That doesn’t show money went missing. We’re looking for the city worksheet that explains the difference.",
+      "brief": "Two city records put McMinnville’s General Fund balance $914,370 apart on June 30, 2025. We verified both figures. The records we have don’t explain the gap or establish that money was lost. We’ll keep the question open until we can trace the difference in the city’s books.",
       "expected": "Residents should be able to follow the same fund from the audited year-end statement into the next budget. We do not know whether a worksheet exists. If the city used another record to make the adjustments, that could explain the difference.",
       "observed": "For June 30, 2025 the audit shows $8,429,147 in General Fund balance. The later budget shows $7,514,777 in its FY2025 Actual column. The audit separately reports $7,917,399 in ending cash. The city estimated $5,709,510 for FY2026. These figures alone establish neither a loss nor two years of spending over budget.",
       "resolution": "City Finance could identify the records that bridge the two figures and label each amount by date and accounting method. If presented to the board, link the dated worksheet, final FY2026 statement and adopted minutes so residents can check the explanation.",

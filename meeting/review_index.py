@@ -84,6 +84,10 @@ def render(state):
                       reference(doc['url']) + ' · Case ' + value(key), '',
                       value(case.get('review_question') or case.get('next_record') or
                             'Match the decision to an order, disbursement and signed acceptance, or identify what would disprove the lead.'), ''])
+        lines.extend(["**Before resolving this case**", "",
+                      "Cite the strongest evidence for the working explanation and any record that challenges it. "
+                      "Identify another explanation that fits the facts and the dated record that would distinguish them. "
+                      "Keep unverified parts open.", ""])
         lines.extend(trace_lines(case))
     return '\n'.join(lines)
 
