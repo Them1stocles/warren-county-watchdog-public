@@ -47,6 +47,7 @@ HOST_PATH = {
     "www.warrenschools.com": "/",
     "mcminnvilletn.gov": "/",
     "cms2.revize.com": "/revize/mcminnville/",
+    "cms3.revize.com": "/revize/warrencounty/",
     "comptroller.tn.gov": "/",
     "www.comptroller.tn.gov": "/",
 }
@@ -107,6 +108,8 @@ class OfficialRedirect(HTTPRedirectHandler):
     max_redirections = 4
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # County CDN Location headers can contain literal spaces in public PDF names.
+        newurl = newurl.replace(" ", "%20")
         if not official(newurl):
             raise CheckFailure("restricted", "The response pointed outside the registered official sources.")
         return super().redirect_request(req, fp, code, msg, headers, newurl)

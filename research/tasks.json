@@ -2683,7 +2683,8 @@
             "resolution",
             "minutes",
             "agenda"
-          ]
+          ],
+          "locator": "Warren County’s official County Commission page"
         },
         {
           "id": "meetings",
@@ -2736,7 +2737,8 @@
             "budget",
             "disbursement",
             "register"
-          ]
+          ],
+          "locator": "Warren County’s official Finance Department page"
         },
         {
           "id": "minutes",
