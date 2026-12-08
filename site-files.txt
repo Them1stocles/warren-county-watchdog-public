@@ -35,6 +35,7 @@ assets/issues/edupoint.png
 assets/issues/engine-procurement.png
 assets/issues/ford-of-murfreesboro.png
 assets/issues/foster-and-foster.png
+assets/issues/how-watchdog-works.png
 assets/issues/independent-southern-gate.png
 assets/issues/instructure.png
 assets/issues/last-outlaws.png
@@ -87,6 +88,7 @@ county-commission/index.html
 electricity/day.json
 electricity/index.html
 guide/index.html
+how-watchdog-works/index.html
 index.html
 issues/camera-procurement/index.html
 issues/city-general-fund/index.html
