@@ -1,0 +1,38 @@
+.water-desk {max-width: 860px; margin: 0 auto; color: #173638}
+.water-hero {padding: clamp(2rem,6vw,5rem) 0 1.5rem}
+.water-hero h1 {max-width: 16ch}
+.water-nav {border-block: 1px solid var(--rule); gap: 0 1.4rem; padding: .3rem 0}
+.water-section {padding: clamp(2rem,5vw,3.5rem) 0; border-bottom: 1px solid var(--rule)}
+.water-section p {max-width: 72ch}
+.bill-control label {font-weight: 650; margin-right: .8rem}
+.bill-control select {background: white; color: var(--ink); border: 1px solid #647775; border-radius: .35rem; padding: .55rem; font: inherit}
+.bill-figure, .funding {margin: 1rem 0; background: #f0f5f4; border: 1px solid #c6d6d4; border-radius: .6rem; padding: clamp(1rem,3vw,1.75rem)}
+.water-desk figcaption {font-weight: 650; margin-bottom: .6rem}
+.water-key {display: flex; gap: 1rem; font-size: .9rem}
+.water-key span::before {content: ''; display: inline-block; width: .8rem; height: .8rem; margin-right: .4rem; background: #236575}
+.water-key span:nth-child(2)::before {background: #ac7634}
+.bill-row {margin: 1.35rem 0}
+.bill-heading,.funding-labels {display: flex; justify-content: space-between; gap: .3rem 1rem; flex-wrap: wrap}
+.bill-heading b, .funding-labels b {font-variant-numeric: tabular-nums}
+.water-bar,.funding-bar {display:flex; height: .8rem; margin: .4rem 0; background: #dce6e3; border-radius: .2rem; overflow:hidden}
+.water-bar i:first-child,.funding-bar i:first-child {background:#236575}
+.water-bar i:nth-child(2),.funding-bar i:nth-child(2) {background:#ac7634}
+.bill-row small {font-size:.91rem}
+#water-difference {margin-bottom: 0; font-weight:650}
+.water-section summary {padding: .55rem 0; cursor:pointer; color:var(--green); font-weight:650}
+.water-desk :focus-visible {outline: 3px solid #9b471c; outline-offset: 3px}
+.water-alert {background:#fff0e9; color:#682f20; border-left:4px solid #a84f38; padding:1rem 1.2rem; margin:1rem 0}
+.funding-bar {height:1.25rem; margin-bottom:.85rem}
+.funding-bar i:first-child {width:70%}
+.funding-bar i:nth-child(2) {width:30%}
+.funding-labels b,.water-trail span {display:block}
+.water-trail {padding-left:1.6rem}
+.water-trail li {padding: .45rem 0 .45rem .3rem}
+.water-desk .sources {line-height:1.9}
+.water-table table {width:100%; border-collapse:collapse; font-size:1rem}
+.water-table caption {text-align:left;font-weight:660; margin:.65rem 0}
+.water-table th,.water-table td {text-align:left; border-bottom:1px solid var(--rule); padding:.5rem .4rem; overflow-wrap:anywhere}
+.water-table thead {background:#eaf1ef}
+.water-foot {padding:2rem 0 3rem}
+.water-foot a {margin: .3rem .7rem .3rem 0}
+@media(max-width:500px){.bill-control label {display:block}.water-table table{font-size:.94rem}.water-table th,.water-table td{padding:.5rem .22rem}.funding-labels {display:grid}}

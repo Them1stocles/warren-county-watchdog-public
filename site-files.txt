@@ -51,6 +51,7 @@ assets/issues/school-time-records.png
 assets/issues/swope-consulting.png
 assets/issues/volunteer-behavioral-health.png
 assets/issues/wascon-pump.png
+assets/issues/water-desk.png
 assets/issues/wholesalers-property.png
 assets/public-desk.png
 assets/replay.css
@@ -59,6 +60,8 @@ assets/site.css
 assets/site.js
 assets/watchdog-rider-small.png
 assets/watchdog-rider.png
+assets/water.css
+assets/water.js
 contractors/applied-industrial/index.html
 contractors/axon-cameras/index.html
 contractors/baker-realty/index.html
@@ -115,3 +118,4 @@ research/meeting-log.json
 research/purchasing-rules.json
 research/tasks.json
 sample/library-repair/index.html
+water/index.html
