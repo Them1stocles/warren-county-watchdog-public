@@ -18,6 +18,17 @@
     if (path === '/grants/') {
       file = 'research/grants.json';
       find = data => data.records.find(row => row.id === fragment)?.title;
+    } else if (path === '/issues/county-community-funding/') {
+      file = 'research/cases.json';
+      find = data => {
+        const funding = data.cases.find(c => c.id === 'county-community-funding');
+        if (fragment === 'city-funding') return 'McMinnville community funding';
+        const match = /^(city-)?funding-line-([1-9][0-9]?)$/.exec(fragment);
+        if (!match || !funding) return;
+        const group = match[1] ? funding.city_funding : funding;
+        const line = group.appropriation_lines.find(row => row.section === Number(match[2]));
+        if (line) return (match[1] ? 'McMinnville' : 'Warren County') + ' · Line ' + line.section + ' · ' + (line.amended_recipient?.name || line.recipient);
+      };
     } else if (path === '/research/assignments/' && fragment.startsWith('lead-')) {
       file = 'research/lead-assignments.json';
       find = data => [...data.assignments, ...data.independent_assignments]

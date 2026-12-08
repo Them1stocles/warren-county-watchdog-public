@@ -1122,14 +1122,16 @@
           "recipient": "Warren County Soil and Conservation District",
           "authorized_cents": 1250000,
           "pdf_page": 6,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the district’s use report and a project invoice or work record tied to this allocation"
         },
         {
           "section": 2,
           "recipient": "Main Street McMinnville",
           "authorized_cents": 640000,
           "pdf_page": 6,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the funded downtown activity, its invoice and a dated record showing what was delivered"
         },
         {
           "section": 3,
@@ -1141,140 +1143,160 @@
             "name": "Warren County Emergency Food Bank",
             "source": 2,
             "purpose": "The commission redirected this line to the Food Bank. Its motion does not itemize the purchases."
-          }
+          },
+          "use_record": "the amended authorization and the Food Bank’s food-purchase invoices or an aggregate distribution report tied to the county’s $5,000"
         },
         {
           "section": 4,
           "recipient": "Young Men United",
           "authorized_cents": 300000,
           "pdf_page": 6,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the funded program’s expense report and an aggregate service count or other evidence of delivery"
         },
         {
           "section": 5,
           "recipient": "Families in Crisis",
           "authorized_cents": 1000000,
           "pdf_page": 6,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "a redacted program expense report and aggregate service totals without client or shelter details"
         },
         {
           "section": 6,
           "recipient": "McMinnville Special Games",
           "authorized_cents": 1250000,
           "pdf_page": 6,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "event expenses and a dated program or aggregate participation report without participant names"
         },
         {
           "section": 7,
           "recipient": "Pregnancy Care Center of McMinnville",
           "authorized_cents": 500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "a redacted use report and aggregate service totals without patient or family information"
         },
         {
           "section": 8,
           "recipient": "McMinnville-Warren County Senior Citizens Center/Warren County C.A.R.E.S.",
           "authorized_cents": 4500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the legal payee, program costs and aggregate services delivered under the center or C.A.R.E.S. name"
         },
         {
           "section": 9,
           "recipient": "Warren County Home Delivery Meals",
           "authorized_cents": 2500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "meal or supply invoices and aggregate meals delivered during the funded period"
         },
         {
           "section": 10,
           "recipient": "Magness Memorial Library",
           "authorized_cents": 12000000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the library expense statement and materials or services purchased with this county allocation"
         },
         {
           "section": 11,
           "recipient": "Warren County A & L Fair",
           "authorized_cents": 1716665,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the fair’s itemized use statement and evidence of the activity or equipment funded"
         },
         {
           "section": 12,
           "recipient": "McMinnville-Warren County Chamber of Commerce",
           "authorized_cents": 550000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the Chamber’s expense and activity report specific to county line 12, separate from its annual investment on line 13"
         },
         {
           "section": 13,
           "recipient": "McMinnville-Warren County Chamber of Commerce",
           "authorized_cents": 700000,
           "pdf_page": 7,
-          "purpose": "An annual investment in the Chamber. The resolution gives no itemized use."
+          "purpose": "An annual investment in the Chamber. The resolution gives no itemized use.",
+          "use_record": "the terms of the annual Chamber investment, the benefits or activities covered and dated evidence they were provided, separate from line 12"
         },
         {
           "section": 14,
           "recipient": "Warren County Emergency Communications District",
           "authorized_cents": 23000000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the district’s approved use and a redacted equipment invoice or service acceptance record"
         },
         {
           "section": 15,
           "recipient": "Centertown Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 16,
           "recipient": "Collins River Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 17,
           "recipient": "Harrison Ferry Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 18,
           "recipient": "Morrison Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 19,
           "recipient": "North Warren Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 7,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 20,
           "recipient": "Rock Island/Campaign Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 8,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 21,
           "recipient": "Viola Volunteer Fire Department",
           "authorized_cents": 3500000,
           "pdf_page": 8,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the department’s use report and a paid equipment or service invoice with a delivery or acceptance record"
         },
         {
           "section": 22,
           "recipient": "Warren County Rescue Squad",
           "authorized_cents": 3500000,
           "pdf_page": 8,
-          "purpose": "Health and general welfare. No specific expense is listed."
+          "purpose": "Health and general welfare. No specific expense is listed.",
+          "use_record": "the squad’s use report, a paid invoice and evidence the equipment or service was received"
         }
       ],
       "as_of": "2026-12-08",
@@ -1484,7 +1506,8 @@
             "purpose": "Promote local natural resources and attractions to bring visitors to McMinnville and Warren County.",
             "kind": "Nonprofit business association",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(6), EIN 62-0468252"
+            "classification_locator": "IRS subsection 501(c)(6), EIN 62-0468252",
+            "use_record": "the Chamber’s tourism-promotion expenses and a dated campaign, placement or visitor-promotion report, separate from city membership dues"
           },
           {
             "section": 2,
@@ -1494,7 +1517,9 @@
             "purpose": "Annual Chamber membership dues.",
             "kind": "Nonprofit business association",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(6), EIN 62-0468252"
+            "classification_locator": "IRS subsection 501(c)(6), EIN 62-0468252",
+            "use_record": "the dues invoice, membership period and confirmation of benefits or membership provided, separate from the Chamber tourism allocation",
+            "dues": true
           },
           {
             "section": 3,
@@ -1504,7 +1529,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1448190"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1448190",
+            "use_record": "a redacted program expense report and aggregate service totals without client or shelter details"
           },
           {
             "section": 4,
@@ -1514,7 +1540,8 @@
             "purpose": "Social improvement for city residents.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1438696"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1438696",
+            "use_record": "the library’s use report and materials or services paid for with the city allocation"
           },
           {
             "section": 5,
@@ -1524,7 +1551,8 @@
             "purpose": "Personnel supporting economic development and residents’ general welfare.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1804950"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1804950",
+            "use_record": "the staffing cost charged to the city and a summary of the economic-development work delivered, with personal payroll details removed"
           },
           {
             "section": 6,
@@ -1534,7 +1562,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1048734"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 62-1048734",
+            "use_record": "a program expense report and a dated aggregate activity or service report"
           },
           {
             "section": 7,
@@ -1542,7 +1571,8 @@
             "authorized_cents": 742500,
             "pdf_page": 50,
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
-            "kind": "Rescue service · exact legal payee unverified"
+            "kind": "Rescue service · exact legal payee unverified",
+            "use_record": "the exact legal payee, rescue-service expenses and evidence of equipment or services received"
           },
           {
             "section": 8,
@@ -1552,7 +1582,8 @@
             "purpose": "Economic development in McMinnville.",
             "kind": "Regional public agency",
             "classification_source": 4,
-            "classification_locator": "About UCDD"
+            "classification_locator": "About UCDD",
+            "use_record": "the development district’s funded project, service agreement and deliverable specific to McMinnville"
           },
           {
             "section": 9,
@@ -1562,7 +1593,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Regional public agency",
             "classification_source": 5,
-            "classification_locator": "About UCHRA"
+            "classification_locator": "About UCHRA",
+            "use_record": "the agency’s service or cost statement and aggregate local services delivered"
           },
           {
             "section": 10,
@@ -1572,7 +1604,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 83-0414127"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 83-0414127",
+            "use_record": "the funded program’s expense report and a dated activity or service record"
           },
           {
             "section": 11,
@@ -1582,7 +1615,8 @@
             "purpose": "Economic development for city residents.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 84-2797583"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 84-2797583",
+            "use_record": "the museum’s funded economic-development activity, corresponding expenses and a dated exhibit or program record"
           },
           {
             "section": 12,
@@ -1681,7 +1715,8 @@
               "subject": "FY2025–26 McMinnville Tourism Fund 153 — professional services and Main Street lot",
               "message": "Dear Ms. Rutledge,\n\nPlease provide the following existing City Finance and Tourism records for July 1, 2025 through June 30, 2026. Electronic copies or public links are welcome.\n\n1. The final Fund 153 ledger and payables detail for Other Professional Services (259) and Lot–Main Street (917), with vendor, date, amount, invoice and payment reference, account and funding source where recorded. Please include related credits, voids and grant reimbursements.\n\n2. The related contracts, amendments, paid invoices and records of delivery or acceptance, including the tourism strategy, campaign reports, lot designs and any completed construction. Please include any existing record showing which account paid each bill if a related charge was booked elsewhere.\n\n3. The filed FY2025–26 hotel/motel tax report and year-end reconciliation showing opening and closing balances, aggregate lodging taxes collected, grant receipts, commitments and carryforward. For any refund or transfer back to the General Fund, please include the authority and both funds’ entries. An existing funding-source breakdown is welcome even if it only covers the fund as a whole.\n\nPlease send the ledger first if that is easiest. Please omit guest details, private taxpayer returns and bank account numbers, and let me know before incurring any fees. Thank you.",
               "collect": "Share the dated ledger, invoices or project acceptance records and any written explanation of funds carried forward or returned. A partial response is useful."
-            }
+            },
+            "use_record": "the Fund 153 ledger, paid invoices, tourism strategy or campaign acceptance records, lot drawings and any construction acceptance"
           },
           {
             "section": 13,
@@ -1691,7 +1726,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 84-4204914"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 84-4204914",
+            "use_record": "the funded program’s costs and aggregate services provided without client identities or locations"
           },
           {
             "section": 14,
@@ -1701,7 +1737,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 59-1766201"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 59-1766201",
+            "use_record": "meal or supply invoices and an aggregate meal-delivery report"
           },
           {
             "section": 15,
@@ -1711,7 +1748,8 @@
             "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
             "kind": "Charitable nonprofit",
             "classification_source": 2,
-            "classification_locator": "IRS subsection 501(c)(3), EIN 58-1504895"
+            "classification_locator": "IRS subsection 501(c)(3), EIN 58-1504895",
+            "use_record": "food-purchase invoices or aggregate distributions tied to the city’s $2,000, separate from the county’s $5,000"
           }
         ]
       }

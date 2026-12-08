@@ -1,6 +1,10 @@
 function showRecord() {
   const record = document.getElementById(location.hash.slice(1));
-  if (record instanceof HTMLDetailsElement) record.open = true;
+  const container = record?.closest('details');
+  if (container && !container.open) {
+    container.open = true;
+    record.scrollIntoView();
+  }
 }
 window.addEventListener('hashchange',showRecord);
 showRecord();

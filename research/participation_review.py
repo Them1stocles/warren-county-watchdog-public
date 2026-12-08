@@ -165,12 +165,14 @@ def inventory(root):
             add(city["id"], f"/issues/{row['id']}/", {"office":city["custodian"],
                 "message":city["question"], "collect":city["evidence_standard"],
                 "basis":row["city_funding"]["evidence"][0]["url"], "task_ids":[city["id"]]}, "city-funding")
-            for line in row["city_funding"]["appropriation_lines"]:
-                if request := line.get("records_request"):
-                    task = tasks[line["followup"]]
-                    add(task["id"], f"/issues/{row['id']}/", {"office":task["custodian"],
-                        "message":request["message"], "collect":request["collect"],
-                        "basis":task["evidence"][0]["url"], "task_ids":[task["id"]]}, f"city-funding-line-{line['section']}")
+            for group, prefix, default_tasks in [(row, "funding-line-", ["trace-baseline-7","county-charity-filings"]),
+                    (row["city_funding"], "city-funding-line-", [city["id"]])]:
+                for line in group["appropriation_lines"]:
+                    anchor = prefix + str(line["section"])
+                    ids = [line["followup"]] if "followup" in line else default_tasks
+                    add(line.get("followup", anchor), f"/issues/{row['id']}/", {
+                        "office":tasks[ids[0]]["custodian"], "message":"", "collect":"",
+                        "basis":group["evidence"][0]["url"], "task_ids":ids}, anchor)
     for row in load(root,"grants")["records"]:
         proposal = grant_proposal(row)
         add(proposal["task_ids"][0], "/grants/", proposal, row["id"])
@@ -401,7 +403,7 @@ def review(root, now, fetch=None, focus=()):
                 status = probes[official[field]]
                 if status != "not probed this run" and not status.startswith("HTTP 2"):
                     reasons.append("Reopen the official contact source for " + official["name"] + " (" + status + ").")
-        if card.get("collect") and not topic["task_ids"] and not topic["basis"]:
+        if card.get("collect") and (not proposal["collect"] or (not topic["task_ids"] and not topic["basis"])):
             proposal["collect"] = " ".join(card["collect"]).strip()
         topic_tasks = topic["task_ids"]
         recorded_requests = [latest_request[t] for t in topic_tasks if t in latest_request]
