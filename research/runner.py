@@ -14,6 +14,7 @@ reopen on the current sequence. Requests are never sent by this worker.
 import argparse
 import hashlib
 import io
+import importlib.util
 import json
 import os
 import re
@@ -247,6 +248,24 @@ def pdf_pages(body):
     return pages[:-1] if pages[-1] == "" else pages
 
 
+def reviewed_scan(body, page, terms):
+    """Read one explicitly assigned image page with the meeting collector's bounded OCR."""
+    spec = importlib.util.spec_from_file_location("watchdog_meeting_ocr", ROOT.parent / "meeting/worker.py")
+    reader = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(reader)
+    try:
+        units, _ = reader.ocr_pages(body, page, 1)
+    except reader.Failure as exc:
+        raise CheckFailure("unreadable", "The assigned page could not be read with OCR.") from exc
+    if not units or not units[0][1].strip():
+        raise CheckFailure("unreadable", "OCR found no readable text at the assigned page.")
+    matched = all(normalized(term) in normalized(units[0][1]) for term in terms)
+    return dict(method="OCR on one assigned PDF page", locator=f"PDF page {page} (OCR)",
+                status="candidate" if matched else "checked",
+                detail="OCR matched the registered terms. Verify the original image and the year and column."
+                       if matched else "OCR read the assigned page. The required terms did not occur together.")
+
+
 def select_links(targets, sequence):
     if len(targets) <= MAX_LINKS:
         return targets
@@ -300,6 +319,10 @@ def check_source(fetcher, source, checked, registered, sequence):
             if body.startswith(b"%PDF-") or mime == "application/pdf":
                 if not body.startswith(b"%PDF-"):
                     raise CheckFailure("unreadable", "The advertised PDF did not contain a PDF header.")
+                if not linked and source.get("ocr_page"):
+                    row.update(reviewed_scan(body, source["ocr_page"], source["terms"]))
+                    rows.append(row)
+                    continue
                 if row["sha256"] not in fetcher.pdf_cache:
                     fetcher.pdf_cache[row["sha256"]] = pdf_pages(body)
                 pages = fetcher.pdf_cache[row["sha256"]]
@@ -410,6 +433,9 @@ def validate_registry(registry):
             if not KEY.fullmatch(s.get("id", "")) or s["id"] in source_ids or not official(s.get("url","")):
                 raise ValueError("Invalid or repeated registered source")
             source_ids.add(s["id"])
+            if "ocr_page" in s and (type(s["ocr_page"]) is not int or not 1 <= s["ocr_page"] <= MAX_PAGES
+                    or not urlsplit(s["url"]).path.lower().endswith(".pdf")):
+                raise ValueError("Targeted OCR requires one bounded page in a registered PDF")
             if "minimum_meeting" in s and (s["url"] != "https://meeting.boeconnect.net/Public/Organization/3213"
                     or type(s["minimum_meeting"]) is not int or s["minimum_meeting"] <= 0):
                 raise ValueError("Invalid school meeting scope")
