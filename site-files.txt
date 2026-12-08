@@ -13,6 +13,9 @@ assets/board-pay.js
 assets/commission-card.png
 assets/commission-powers.png
 assets/commission-seat-comparison.png
+assets/electricity-card.png
+assets/electricity.css
+assets/electricity.js
 assets/governance.css
 assets/issues/applied-industrial.png
 assets/issues/axon-cameras.png
@@ -76,6 +79,7 @@ contractors/volunteer-behavioral-health/index.html
 contractors/wascon-pump/index.html
 contractors/wholesalers-property/index.html
 county-commission/index.html
+electricity/index.html
 guide/index.html
 index.html
 issues/camera-procurement/index.html

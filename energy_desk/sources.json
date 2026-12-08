@@ -1,0 +1,8 @@
+{
+  "index": "https://www.mesystem.net/customer-service/rates/",
+  "robots": "https://www.mesystem.net/robots.txt",
+  "label": "McMinnville Electric System residential rate schedule",
+  "locator": "PDF page 1, MES class 22, Residential - RS, Access Charge and All kWh; base rate with TVA fuel cost adjustment",
+  "scheduled_hour_utc": 14,
+  "scheduled_minute_utc": 17
+}

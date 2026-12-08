@@ -1,0 +1,97 @@
+name: Check electricity prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 14 * * *'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: watchdog-electricity-check
+  cancel-in-progress: false
+jobs:
+  collect-tariff:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Read the tariff index and any permitted rate sheet
+        run: python3 energy_desk/worker.py collect --out collection.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: electricity-collection-${{ github.run_attempt }}
+          path: collection.json
+          retention-days: 30
+  verify-tariff:
+    needs: collect-tariff
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Retrieve collection receipt
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: electricity-collection-*
+          path: collected
+      - name: Load the latest prior coverage receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/electricity-review.yml/runs?branch=$GITHUB_REF_NAME&per_page=20" --jq '.workflow_runs[] | .id' > "$RUNNER_TEMP/energy-runs"
+          while read -r prior; do
+            if [ "$prior" = "$GITHUB_RUN_ID" ]; then continue; fi
+            name=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$prior/artifacts" --jq '[.artifacts[] | select(.expired == false and (.name|test("^electricity-coverage-[0-9]+$")))] | sort_by(.created_at) | last | .name // empty')
+            if [ -n "$name" ]; then
+              gh run download "$prior" --name "$name" --dir previous
+              break
+            fi
+          done < "$RUNNER_TEMP/energy-runs"
+      - name: Independently read the sheet and compare the two passes
+        run: |
+          set -eu
+          # A "rerun failed jobs" may use the successful collection from an earlier attempt.
+          candidate=$(find collected -type f -name collection.json | sort -V | tail -n 1)
+          test -n "$candidate"
+          python3 energy_desk/worker.py verify --collector "$candidate" --previous previous/coverage.json --out coverage.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always() && hashFiles('coverage.json') != ''
+        with:
+          name: electricity-coverage-${{ github.run_attempt }}
+          path: coverage.json
+          retention-days: 90
+  annual-sales:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Recalculate the EIA annual residential sales figures
+        run: python3 energy_desk/annual.py
+  audit-costs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check operating costs and payments against the Comptroller report
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          python3 energy_desk/costs.py
+  regional-generation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Recalculate the dated TVA-area nuclear share
+        run: python3 energy_desk/generation.py

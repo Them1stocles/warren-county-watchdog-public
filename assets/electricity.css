@@ -1,0 +1,32 @@
+.power-desk {--blue:#183f57;--gold:#edbe6b;--line:#c9d3d5;--quiet:#405866;color:#182f3c;margin-bottom:4rem}
+.power-hero {display:grid;grid-template-columns:1.55fr .85fr;gap:clamp(24px,5vw,75px);align-items:center;padding:clamp(32px,5vw,72px) 0 32px}
+.power-hero h1 {font-size:clamp(2.6rem,5.6vw,5rem);max-width:14ch}
+.power-desk .eyebrow {color:var(--blue)}
+.power-stat {background:var(--blue);color:white;border-radius:6px;padding:clamp(22px,3vw,40px);border-left:6px solid var(--gold)}
+.power-stat strong {font:normal clamp(3.3rem,6vw,5rem)/1.1 Georgia,serif;display:block;margin:.2em 0}
+.power-stat a {color:white}
+.power-nav {gap:.1rem 1.25rem;padding-block:.5rem;border-block:1px solid var(--line)}
+.power-desk section {padding-block:clamp(22px,3.4vw,46px);border-bottom:1px solid var(--line)}
+.power-layout {display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(20px,4vw,60px);align-items:start}
+.power-desk p {max-width:72ch}.power-desk section p:last-child {margin-bottom:0}
+.power-desk h2 {font-size:clamp(1.85rem,3vw,2.65rem);color:#153747}
+.power-desk label {display:block;font-weight:650;margin:.6rem 0 .3rem}
+.power-desk input,.power-desk select {font:inherit;padding:.55rem .65rem;border:1px solid #667b84;border-radius:4px;background:white;color:#182f3c;max-width:100%}
+.power-desk input {width:10rem}.power-desk select{width:100%}
+.power-calculator {background:#edf1f2;padding:clamp(18px,3vw,34px);border-radius:6px}
+.power-calculator output {display:block;font-weight:700;margin-top:1.1rem;border-top:1px solid var(--line);padding-top:.8rem}
+.power-source {font-size:.94rem;color:var(--quiet)}
+.power-chart {padding:0;list-style:none}.power-chart li {display:grid;grid-template-columns:minmax(7.1rem,1fr) 2fr 4.5rem;align-items:center;gap:.6rem;padding:.32rem 0;font-variant-numeric:tabular-nums}
+.power-chart .track {height:.7rem;background:#e1e7e7;border-radius:2px}
+.power-chart .bar {height:100%;display:block;background:#7292a1;border-radius:2px}.power-chart .local .bar {background:var(--blue)}
+.power-chart b {text-align:right}
+.power-ledger {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.power-ledger article {border-top:3px solid #79939d;padding:1rem 0}
+.power-ledger strong {display:block;font:normal clamp(1.8rem,3vw,2.55rem) Georgia,serif}
+.power-desk details {border-bottom:1px solid var(--line);padding:.7rem 0}
+.power-desk summary {cursor:pointer;font-weight:670;min-height:44px;padding:.5rem 0}
+.power-claim {font-size:.82rem;display:inline-block;padding:.12rem .45rem;margin-right:.6rem;background:#e5ecee;color:var(--blue);border-radius:3px}
+.power-claim.open {background:#f6e4bc;color:#593e14}
+.power-desk .question {border-left:4px solid #b17c35;padding-left:1.1rem}
+.power-desk ol li {margin:.75rem 0}
+@media(max-width:720px){.power-hero,.power-layout,.power-ledger{grid-template-columns:1fr}.power-stat strong{display:inline}.power-stat strong::before,.power-stat strong::after{content:' ';display:block}.power-ledger{gap:0}.power-chart li{grid-template-columns:minmax(6rem,1.3fr) 1.4fr 3.8rem;gap:.35rem}.power-nav{column-gap:1rem}}
