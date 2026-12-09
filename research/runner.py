@@ -938,6 +938,20 @@ def funding_line_tasks(registry, cases):
     return dict(registry, tasks=lines)
 
 
+def verify_funding_coverage(cases, ledger, checked):
+    case = next(c for c in cases["cases"] if c["id"] == "county-community-funding")
+    latest = {a["task_id"]: a for a in ledger["attempts"] if a.get("funding_scope")}
+    for prefix, group in [("", case), ("city-", case["city_funding"])]:
+        for line in group["appropriation_lines"]:
+            period = group["funding_period"]
+            key = f"{prefix}funding-line-{line['section']}-fy{period['end'][:4]}"
+            row = latest.get(key)
+            if not row or row["funding_scope"]["period"] != period or not row["sources"]:
+                raise ValueError(f"Missing independent source receipt for {key}")
+            if row["status"] != "editor_closed" and (row.get("next_due") or "") <= checked:
+                raise ValueError(f"Funding line {key} has no future recheck")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, default=ROOT, help="Directory containing tasks.json and log.json")
@@ -950,14 +964,18 @@ def main():
     registry = json.loads((directory / "tasks.json").read_text())
     previous = json.loads(target.read_text()) if target.exists() else {"schema_version":1,"attempts":[]}
     if args.funding_lines:
-        registry = funding_line_tasks(registry, json.loads((directory / "cases.json").read_text()))
+        cases = json.loads((directory / "cases.json").read_text())
+        registry = funding_line_tasks(registry, cases)
     if args.task:
         validate_registry(registry)
         selected = [task for task in registry["tasks"] if task["id"] == args.task]
         if not selected:
             parser.error("Unknown research task")
         registry = dict(registry, tasks=selected)
-    result = run(registry, previous, datetime.now(timezone.utc), Fetcher())
+    now = datetime.now(timezone.utc)
+    result = run(registry, previous, now, Fetcher())
+    if args.funding_lines:
+        verify_funding_coverage(cases, result, stamp(now))
     if result != previous:
         with NamedTemporaryFile("w", encoding="utf-8", dir=directory, delete=False) as out:
             json.dump(result, out, indent=2, ensure_ascii=False)
