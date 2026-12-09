@@ -17136,7 +17136,130 @@
         "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
         "authorized_cents": 200000
       }
+    },
+    {
+      "id": "lot-project-followup-0001",
+      "sequence": 1,
+      "task_id": "lot-project-followup",
+      "checked_at": "2026-12-09T00:07:02Z",
+      "owner": "City capital projects investigator",
+      "status": "candidate_for_review",
+      "summary": "Source text matched the task’s search criteria. The evidence standard still requires editorial verification. Some sources could not be fully checked.",
+      "registry_digest": "62495418aef34f23dc40da7b40210b220907f71b5290cf1e7dbd0f724058ffec",
+      "consecutive_failures": 1,
+      "unresolved_checks": 1,
+      "request_status": "not_sent",
+      "next_due": "2026-12-09T06:07:02Z",
+      "sources": [
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-09T00:07:02Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-09T00:07:03Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-09T00:07:06Z",
+          "status": "checked",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-09T00:07:06Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "7 eligible document links matched the link terms; 3 selected."
+        },
+        {
+          "source_id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-09T00:07:07Z",
+          "status": "checked",
+          "locator": "PDF pages 1–17",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "02453d08c4fc3234940632a2adb8fb3b3373a48d69ea2b8f8addf32bcbe1cb9e",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-09T00:07:08Z",
+          "status": "checked",
+          "locator": "PDF pages 1–17",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "18695a9835cf2625d0a8d726b6ac66a8a4ba6cddb691771a14f6995770475980",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-09T00:07:09Z",
+          "status": "checked",
+          "locator": "PDF pages 1–16",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "ef5004435b2ae923f5c718b54395c960f371b79e31ee0397fcc08080f5cf96b7",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-bids",
+          "title": "City purchasing notices and requests for proposals",
+          "url": "https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php",
+          "checked_at": "2026-12-09T00:07:09Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "2c8860b9f47d8504d628a179a5fc4875db36ee67e419e26b2bf30815b2b3dfb1",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        },
+        {
+          "source_id": "project-record",
+          "title": "City project timeline for The Lot",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/the-lot",
+          "checked_at": "2026-12-09T00:07:10Z",
+          "status": "candidate",
+          "locator": "June 5 conceptual design presentation and supporting documents",
+          "method": "Read HTML text · check registered search terms",
+          "sha256": "783582694b909f6e9ccf4e961eefe32d156ef90fb35b8e0ab14aa599650b5882",
+          "detail": "The registered terms appear on the web page. A reviewer must verify the supporting record."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48192692470/attempts/1",
+      "event": "workflow_dispatch"
     }
   ],
-  "as_of": "2026-12-09T00:05:39Z"
+  "as_of": "2026-12-09T00:07:02Z"
 }
