@@ -217,6 +217,15 @@ def funding_check_summary(history):
         items.append(f'<li>{link(source["url"], label)} · {text(source["locator"])}. {text(source["detail"])}</li>')
     parts.append('<details><summary>Sources and limits of this check</summary><ul>'
                  + "".join(items) + '</ul></details>')
+    if len(history) > 1:
+        earlier = []
+        for entry in reversed(history[:-1]):
+            state = TASK_STATES.get(entry["status"], "Check recorded")
+            trigger = {"schedule": "Scheduled cloud run", "workflow_dispatch": "Manually started cloud run"}.get(entry.get("event"), "Worker run")
+            origin = link(entry["run_url"], trigger) if entry.get("run_url") else text(trigger)
+            earlier.append(f'<li>{stamp(entry["checked_at"])} · {origin} · {text(state)}. {text(entry["summary"])}</li>')
+        parts.append('<details><summary>Earlier checks for this line (' + str(len(earlier)) +
+                     ')</summary><ol>' + ''.join(earlier) + '</ol></details>')
     return "".join(parts)
 
 
