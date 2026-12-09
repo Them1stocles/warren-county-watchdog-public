@@ -3805,6 +3805,144 @@
       ]
     },
     {
+      "id": "lot-project-followup",
+      "title": "Trace The Lot from design to the next city decision",
+      "owner": "City capital projects investigator",
+      "question": "What authorized procurement, design acceptance and the next phase of The Lot?",
+      "custodian": "City Recorder, Tourism and City Finance",
+      "evidence_standard": "Match the specific site, phase and period. Trace selection, scope, accepted estimate and payments, reimbursement, implementation decision, construction and delivery. Record a deferral or termination only with the dated decision and any recorded reason.",
+      "cadence_days": 7,
+      "sources": [
+        {
+          "id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "link_terms": [
+            "minutes",
+            "packet"
+          ],
+          "posted_since": "2026-12-01",
+          "grant_followup": true,
+          "terms": [
+            "the lot",
+            "main street"
+          ],
+          "alternate_terms": [
+            [
+              "the lot",
+              "verdantas"
+            ],
+            [
+              "the lot",
+              "tourism"
+            ],
+            [
+              "2024-26",
+              "ct consultants"
+            ],
+            [
+              "the lot",
+              "construction"
+            ],
+            [
+              "lot main street",
+              "917"
+            ]
+          ]
+        },
+        {
+          "id": "city-finance",
+          "title": "City Finance reports and schedules",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "link_terms": [
+            "financial",
+            "audit",
+            "budget",
+            "report"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "the lot",
+            "main street"
+          ],
+          "alternate_terms": [
+            [
+              "the lot",
+              "verdantas"
+            ],
+            [
+              "the lot",
+              "tourism"
+            ],
+            [
+              "2024-26",
+              "ct consultants"
+            ],
+            [
+              "the lot",
+              "construction"
+            ],
+            [
+              "lot main street",
+              "917"
+            ]
+          ]
+        },
+        {
+          "id": "city-bids",
+          "title": "City purchasing notices and requests for proposals",
+          "url": "https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php",
+          "link_terms": [
+            "lot",
+            "downtown",
+            "plaza",
+            "stage",
+            "landscape",
+            "construction"
+          ],
+          "grant_followup": true,
+          "terms": [
+            "the lot",
+            "main street"
+          ],
+          "alternate_terms": [
+            [
+              "the lot",
+              "verdantas"
+            ],
+            [
+              "the lot",
+              "tourism"
+            ],
+            [
+              "2024-26",
+              "ct consultants"
+            ],
+            [
+              "the lot",
+              "construction"
+            ],
+            [
+              "lot main street",
+              "917"
+            ]
+          ]
+        },
+        {
+          "id": "project-record",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/the-lot",
+          "title": "City project timeline for The Lot",
+          "terms": [
+            "conceptual design",
+            "funding"
+          ],
+          "locator": "June 5 conceptual design presentation and supporting documents",
+          "reviewed_sha256": "5035e52f4c4281c4b388bd631af1733a2c88dae27d5b6c6d04ded4e8bff1661b"
+        }
+      ],
+      "evidence": []
+    },
+    {
       "id": "grant-bigbee",
       "title": "Follow up on Bigbee River Trail and linear parks",
       "question": "What records establish the scope, funds received, actual spending and delivery for Bigbee River Trail and linear parks?",

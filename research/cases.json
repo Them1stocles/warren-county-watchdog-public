@@ -1495,6 +1495,14 @@
             "observation": "The vendor reported fall 2025 digital impressions. No independent verification or resulting room-night count established.",
             "date": "2026-12-08",
             "sha256": "e6829b4945dbf0d3ccce6d1fa57dbe1e731148e3569c9363ceb3e44a1203f8df"
+          },
+          {
+            "url": "https://www.mcminnvilletn.gov/Budget%2026%2027%20Tourism.docx?t=202605061639010",
+            "title": "City Tourism Committee budget minutes",
+            "locator": "May 5, 2026, account 917",
+            "observation": "Tourism Manager Jordan Pupols identified $100,000 for The Lot, including $95,000 described as reimbursable by a grant. The other $69,250 discussed under the same line was for Bigbee Trail mountain biking. The minutes give neither a grant agreement number nor a deposit.",
+            "date": "2026-12-08",
+            "sha256": "4d81b57b9686cc4e8c2cdd1c29472cfa222b701dd9c755080d40804f20097edd"
           }
         ],
         "appropriation_lines": [
@@ -1708,6 +1716,11 @@
                   3,
                   6
                 ]
+              },
+              {
+                "title": "Did the entire $169,250 go to The Lot?",
+                "text": "Tourism Manager Jordan Pupols identified $100,000 for The Lot, including $95,000 described as reimbursable by a grant. The other $69,250 discussed under the same line was for Bigbee Trail mountain biking. The minutes give neither a grant agreement number nor a deposit.",
+                "source": 23
               }
             ],
             "followup": "city-tourism-tax",
@@ -1716,7 +1729,8 @@
               "message": "Dear Ms. Rutledge,\n\nPlease provide the following existing City Finance and Tourism records for July 1, 2025 through June 30, 2026. Electronic copies or public links are welcome.\n\n1. The final Fund 153 ledger and payables detail for Other Professional Services (259) and Lot–Main Street (917), with vendor, date, amount, invoice and payment reference, account and funding source where recorded. Please include related credits, voids and grant reimbursements.\n\n2. The related contracts, amendments, paid invoices and records of delivery or acceptance, including the tourism strategy, campaign reports, lot designs and any completed construction. Please include any existing record showing which account paid each bill if a related charge was booked elsewhere.\n\n3. The filed FY2025–26 hotel/motel tax report and year-end reconciliation showing opening and closing balances, aggregate lodging taxes collected, grant receipts, commitments and carryforward. For any refund or transfer back to the General Fund, please include the authority and both funds’ entries. An existing funding-source breakdown is welcome even if it only covers the fund as a whole.\n\nPlease send the ledger first if that is easiest. Please omit guest details, private taxpayer returns and bank account numbers, and let me know before incurring any fees. Thank you.",
               "collect": "Share the dated ledger, invoices or project acceptance records and any written explanation of funds carried forward or returned. A partial response is useful."
             },
-            "use_record": "the Fund 153 ledger, paid invoices, tourism strategy or campaign acceptance records, lot drawings and any construction acceptance"
+            "use_record": "the Fund 153 ledger, paid invoices, tourism strategy or campaign acceptance records, lot drawings and any construction acceptance",
+            "related_project": "main-street-lot"
           },
           {
             "section": 13,
@@ -1752,7 +1766,284 @@
             "use_record": "food-purchase invoices or aggregate distributions tied to the city’s $2,000, separate from the county’s $5,000"
           }
         ]
-      }
+      },
+      "related_issues": [
+        {
+          "id": "main-street-lot"
+        }
+      ]
+    },
+    {
+      "id": "main-street-lot",
+      "title": "What happened after McMinnville approved designs for The Lot?",
+      "subjects": [
+        "City",
+        "Contracts",
+        "Budget"
+      ],
+      "priority": "Moderate",
+      "as_of": "2026-12-08",
+      "brief": "McMinnville approved $34,500 in design fees and presented the plans. A year later, city staff described $100,000 for the next phase. The public record still leaves two questions open. What was actually paid, and who has authorized work to begin?",
+      "expected": "The design agreement should tell residents what they bought. A decision to build should have its own record showing the phase, money, contractor and schedule. A decision to pause or stop should have a date and a recorded reason residents can check.",
+      "observed": "City Administrator Nolan Ming presented the plan to two committees in July 2024. The board hired CT Consultants that August and authorized another design the following April. The city posted the concepts in June 2025. In May 2026 its Tourism Committee discussed funding for development.",
+      "why": "A design can help a city price a project or apply for money. Whether McMinnville received everything it bought and used it to move the project forward can be checked against the agreement, invoices and next decision.",
+      "resolution": [
+        "Match the selection and fee decision to the applicable process, firms considered, dated contracts and amendments.",
+        "Match the design, estimate and acceptance to the invoices, city payments and funding sources.",
+        "Trace each authorized construction phase to its grant, award, start, inspections and final accounting. If the city deferred or closed a phase, record who decided, when, why and how remaining funds were handled."
+      ],
+      "reading": {
+        "known": "The board approved the fee and the city shared the design. Officials later discussed separate funding for implementation.",
+        "missing": "The selection file, design acceptance and final bill, phase financing, and an award to build or dated decision to defer.",
+        "next": "Check the city’s project, board, bid and financial records",
+        "task_id": "lot-project-followup",
+        "citations": [
+          2,
+          4,
+          5,
+          8
+        ]
+      },
+      "task_ids": [
+        "lot-project-followup"
+      ],
+      "contact": {
+        "name": "Libby Rutledge",
+        "role": "City public records coordinator",
+        "url": "https://cms2.revize.com/revize/mcminnville/Public_Records_Request_SF1565%20_LRutledge.pdf",
+        "why": "The coordinator can route this request to the City Recorder, project manager, Purchasing and City Finance.",
+        "script": "Could you share the existing records for The Lot across from City Hall, Resolution 2024-26 and Tourism Fund account 917? We are looking for the original proposal, any qualifications notice, firms considered, selection and fee negotiation, the accepted design and construction estimate, itemized invoices and dated payments. For the next phase, please include the signed grant and reimbursement ledger for the $95,000 discussed May 5, final plans or construction authorization, bids, notices to proceed and inspection records. If work was deferred, changed or ended, please point us to the dated decision and any recorded reason. Please distinguish the Bigbee Trail portion of account 917."
+      },
+      "related_issues": [
+        {
+          "id": "county-community-funding"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mcminnvilletn.gov/BOMA%20Packet%208%2013%202024.pdf?t=202408130944440#page=7",
+          "title": "City Administrator’s recommendation",
+          "locator": "August 13, 2024 packet, PDF page 7",
+          "observation": "Nolan Ming cites April 17 planning by the board and Tourism Development Board and recommends CT Consultants. CT had worked on the earlier downtown revitalization. The memo identifies a $50,000 budget and a proposed $28,500 fee.",
+          "date": "2026-12-08",
+          "sha256": "5b5deb035e20e49d666f5e2cf9d0510a445ae44d53c96d8cf481f2cdfdc0492f"
+        },
+        {
+          "url": "https://www.mcminnvilletn.gov/Joint%20Parks%20&%20Recreation%20and%20Building%20&%20Grounds%20Committee%207%2009%202024.docx?t=202407231219390",
+          "title": "Joint Parks and Building committees",
+          "locator": "July 9, 2024 minutes, second item",
+          "observation": "Ming presented the proposal. Members discussed landscaping, a stage and a visitor center with restrooms. Sally Brock moved to refer the proposal and Deitra Dunlap seconded. Members discussed doing the phases in different orders.",
+          "date": "2026-12-08",
+          "sha256": "00e8172b0574551f009889dc07310ee83349092d4bd01249891989bb83c12817"
+        },
+        {
+          "url": "https://www.mcminnvilletn.gov/Minutes%2008%2013%202024.docx?t=202409181218130",
+          "title": "Board of Mayor and Aldermen",
+          "locator": "August 13, 2024 minutes, Resolution 2024-26",
+          "observation": "Five members voted in favor of the design agreement. Steve Harvey moved approval and Keri Morton seconded.",
+          "date": "2026-12-08",
+          "sha256": "0fa31a73bdf3233b6ced64218c52f554b15049ed6771a0659021137b443f0bd2"
+        },
+        {
+          "url": "https://cms2.revize.com/revize/mcminnville/4.22.2025%20Agenda%20Packet%20-%20%28c%29%20%28002%29.pdf#page=51",
+          "title": "CT Consultants scope and amendment packet",
+          "locator": "April 22, 2025 packet, PDF pages 48–56",
+          "observation": "The agreement calls for community input, site and building drawings, a preliminary construction cost estimate and presentation. It provides for a separate agreement for final construction documents. The original scope also allows for a Christmas tree.",
+          "date": "2026-12-08",
+          "sha256": "2384ca0ea556892d1ea2aad40ce36d73a53bd1d2ad347939d9fd98d81c52cf69"
+        },
+        {
+          "title": "April 22, 2025 city minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2004%2022%202025.docx?t=202505121253180",
+          "locator": "Amendment to resolution 2024-26",
+          "observation": "Board raised CT Consultants’ total design fee from $28,500 to $34,500.",
+          "date": "2026-12-08",
+          "sha256": "c199fd5ce24a0b2b7b98d930e3d681f8362f05ef22455bec0b84afed721e8b42"
+        },
+        {
+          "title": "City’s Downtown Park Improvement Plan",
+          "url": "https://media-assets-eng.zencity.io/builder-documents/2d42e2cb-b82b-4d72-bf67-c6e6b139be59-1773965432181-Conceptual_Design_Presented_6-5-25.pdf",
+          "locator": "PDF pages 3–15, site concepts and building views",
+          "observation": "Concepts presented June 5, 2025, linked by the city project page.",
+          "date": "2026-12-08",
+          "sha256": "b309216cb5568a25605f81daf6c8269d4db2b35b5ff756ab936e08c2b8f9dc9b"
+        },
+        {
+          "title": "City project page for The Lot",
+          "url": "https://engage.zencity.io/mcminnville-tn/en-US/projects/the-lot",
+          "locator": "June 5 conceptual design presentation and supporting documents",
+          "observation": "The city identifies the Verdantas design team and links the concepts.",
+          "date": "2026-12-08",
+          "sha256": "5035e52f4c4281c4b388bd631af1733a2c88dae27d5b6c6d04ded4e8bff1661b"
+        },
+        {
+          "url": "https://www.mcminnvilletn.gov/Minutes%2009%2009%202025.docx?t=202510101222080",
+          "title": "City board departmental reports",
+          "locator": "September 9, 2025 minutes",
+          "observation": "The city reported plans for a 16-foot tree at the left corner of The Lot. This places the tree on the site. It does not document a construction award, acceptance or abandonment.",
+          "date": "2026-12-08",
+          "sha256": "2740d7861c1fcde06489ac778bcd6928bf937f379d09ef801165a0be46209e9d"
+        },
+        {
+          "url": "https://www.mcminnvilletn.gov/Budget%2026%2027%20Tourism.docx?t=202605061639010",
+          "title": "City Tourism Committee budget minutes",
+          "locator": "May 5, 2026, account 917",
+          "observation": "Tourism Manager Jordan Pupols identified $100,000 for The Lot, including $95,000 described as reimbursable by a grant. The other $69,250 discussed under the same line was for Bigbee Trail mountain biking. The minutes give neither a grant agreement number nor a deposit.",
+          "date": "2026-12-08",
+          "sha256": "4d81b57b9686cc4e8c2cdd1c29472cfa222b701dd9c755080d40804f20097edd"
+        },
+        {
+          "title": "June 9 city packet, Fund 153 expense schedule",
+          "url": "https://www.mcminnvilletn.gov/06%2009%202026%20BoMA%20Agenda%20Packet.pdf?t=202606051704520#page=118",
+          "locator": "PDF page 118",
+          "observation": "The FY26 column contains projections across the whole fund, including professional services and the Main Street lot.",
+          "date": "2026-12-08",
+          "sha256": "f0b299acc31950c698eff5e15b4252c7846d54db47c48f4defb4bb617413957b"
+        },
+        {
+          "url": "https://www.oxfordgeorgia.org/Assets/Files/32222.pdf#page=2",
+          "title": "Oxford, Georgia · Whatcoat Street building and plaza",
+          "locator": "February 23, 2022 agreement, PDF pages 2–3 and 7",
+          "observation": "The signed hourly agreement caps fees at $25,000 including an illustrator. Two schemes include site plans, building floor plans and perspective views. Oxford supplied surveys and structural information. A construction cost estimate is absent from the listed deliverables.",
+          "date": "2026-12-08",
+          "sha256": "93049de4662bbf6ae092ffbb7039c113564a511281fcbe230b79149c18573293"
+        },
+        {
+          "url": "https://www.smithfield-nc.com/page/open/4764/0/2023%20Meeting%20Minutes%2006-06.pdf#page=3",
+          "title": "Smithfield, North Carolina · 210 Park",
+          "locator": "June 6, 2023 minutes, item 7 and purchase order on PDF page 10",
+          "observation": "The council approved up to $37,900 for a park master plan and related services. The purchase order encumbers funds.",
+          "date": "2026-12-08",
+          "sha256": "ff37b00632fa4d24f8dad32543ce481b28cdf7e56ddf0a51287a5e1a873b226d"
+        },
+        {
+          "url": "https://www.smithfield-nc.com/page/open/4765/0/2023%20Town%20Council%20Agenda%2006-06.pdf#page=71",
+          "title": "Smithfield · itemized consultant proposal",
+          "locator": "June 2023 packet, PDF pages 71–73",
+          "observation": "The fee schedule separates $16,210 for design and the written master plan, $4,600 for workshops and $4,640 for grant assistance, alongside other work.",
+          "date": "2026-12-08",
+          "sha256": "ec12ff539eafeb5176d6906b952dc1fbc2b78a90ca742c73d82db363c946b1af"
+        },
+        {
+          "url": "https://www.cityofauburn-ga.org/sites/default/files/uploads/agendas/agenda-packet-for-june-12-2025-business-meeting.pdf#page=23",
+          "title": "Auburn, Georgia · 6th Street Dog Park",
+          "locator": "June 12, 2025 packet, PDF page 23",
+          "observation": "The $9,875 proposal covered layout, rendering, estimating and presentation for a dog park with a client-supplied survey.",
+          "date": "2026-12-08",
+          "sha256": "edf36de2d262d199d4367e80c785a43a8bb4a589b87e9291af7a57b4894c2915"
+        },
+        {
+          "url": "https://www.cityofauburn-ga.org/sites/default/files/uploads/minutes/june-12-2025-council-business-minutes.pdf#page=3",
+          "title": "Auburn City Council · approval",
+          "locator": "June 12, 2025 signed minutes, PDF page 3, item 6",
+          "observation": "Council approved the narrower dog park engagement by a 3–2 vote.",
+          "date": "2026-12-08",
+          "sha256": "083e794c72d5d81cb8505c27b181f72c235e9524e7c85130c9b08712b92cdb7c"
+        },
+        {
+          "title": "City Building & Grounds Committee memo",
+          "url": "https://cms2.revize.com/revize/mcminnville/6.24.25_Building_Grounds_Committee_Levitt_AMP_Grant_PDF%20Packet.pdf?t=202506201310100#page=2",
+          "locator": "June 24, 2025 packet, PDF page 2",
+          "observation": "The memo describes plans to pursue a Downtown Improvement Grant for stage coverage alongside a separate concert grant application. The memo does not establish either award.",
+          "date": "2026-12-08",
+          "sha256": "9d777364e80c41ca8ae8662e29b9e0a01d37abafa31c17de5fd8175eee7edadd"
+        },
+        {
+          "title": "University of Tennessee MTAS purchasing guide",
+          "url": "https://www.mtas.tennessee.edu/system/files/mrln/mknowledge/main/MTAS%20Purchasing%20Guide%202023%20Final%20May%202024.pdf#page=9",
+          "locator": "May 2024 guide, PDF page 9",
+          "observation": "MTAS describes qualifications-based selection of engineers and architects. It explains when a city can expand the work of a qualified firm with which it has a satisfactory relationship.",
+          "date": "2026-12-08",
+          "retrieval_note": "Checked the text of page 9 in the indexed official PDF. Direct download did not yield an archived copy."
+        },
+        {
+          "title": "City bid and proposal notices",
+          "url": "https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php",
+          "locator": "Official bid listing checked December 8, 2026",
+          "observation": "Two notices were visible, both for other purchases. The listing has limited coverage.",
+          "date": "2026-12-08",
+          "sha256": "2c8860b9f47d8504d628a179a5fc4875db36ee67e419e26b2bf30815b2b3dfb1"
+        },
+        {
+          "title": "City board meeting packet",
+          "url": "https://www.mcminnvilletn.gov/Agenda%20Packet%202026%2011%2010.pdf?t=202611061623410",
+          "locator": "November 10, 2026 agenda and attached exhibits",
+          "observation": "The review found no matching construction award for The Lot in this packet.",
+          "date": "2026-12-08",
+          "sha256": "fd8424d5be6c0e01057cadc6c25eed27208dad5b073027d87ffa75a1046e93b1"
+        }
+      ],
+      "roadmap": [
+        {
+          "label": "Find the implementation decision",
+          "detail": "Compare the accepted plan and estimate to a signed grant agreement, appropriation and approved construction phase or documented deferral."
+        },
+        {
+          "label": "Follow each later phase",
+          "detail": "Check for an award, signed construction agreement, notice to proceed, inspection and actual payment. Keep separate any work for Bigbee Trail."
+        }
+      ],
+      "project_sections": [
+        {
+          "title": "Who brought the project forward?",
+          "body": "The earliest dated planning reference we found is April 17, 2024, involving the city board and the Tourism Development Board. Ming brought CT’s proposal to the July 9 joint committee. The first person to suggest the idea is still unknown.",
+          "refs": [
+            0,
+            1
+          ]
+        },
+        {
+          "title": "How was the designer chosen?",
+          "body": "Ming cited CT’s earlier downtown work and recommended its $28,500 proposal. The board approved it 5–0 on August 13. Staff later requested another design and the board added $6,000. The records reviewed do not identify a solicitation, competing qualifications, a ranking, or a personal relationship. The selection file would show the basis for the choice. Tennessee’s municipal guide explains when qualifications or satisfactory prior work can support selection. The city’s file would show which procedure it used.",
+          "refs": [
+            0,
+            2,
+            3,
+            4,
+            16
+          ]
+        },
+        {
+          "title": "What came after the drawings?",
+          "body": "The concepts were presented June 5, 2025. The project timeline then called for funding and budget planning. The original scope anticipated a Christmas tree, and that September the board heard where the tree would go. The tree alone tells us little about the stage, landscaping or visitor center. On June 24, staff recorded a plan to seek a grant for stage coverage. Its application and outcome are still open.",
+          "refs": [
+            3,
+            5,
+            6,
+            7,
+            15
+          ]
+        },
+        {
+          "title": "How much was for construction?",
+          "body": "On May 5, 2026, the Tourism Committee discussed $100,000 for The Lot, with $95,000 described as grant-reimbursable. It assigned the other $69,250 under account 917 to Bigbee Trail. We still need the signed award, deposit, construction decision and invoices. This budget line alone cannot establish spending at either site.",
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "title": "Has construction started or stopped?",
+          "body": "We found no award to build The Lot in the city bid listing or the November 10 board packet. The listing showed only two notices. A signed award, notice to proceed, inspection or dated decision to defer would change this assessment. The project remains open.",
+          "refs": [
+            6,
+            17,
+            18
+          ]
+        },
+        {
+          "title": "Was $34,500 a fair design fee?",
+          "body": "Oxford, Georgia signed a $25,000 agreement in 2022 for two plaza and building concepts. That is $9,500 below McMinnville’s amended fee. Oxford supplied surveys, and its listed scope omitted a construction cost estimate. Smithfield approved up to $37,900 for a broader park planning package in 2023. Auburn approved $9,875 for a simpler dog park layout in 2025. These are nominal fees for different work. To test the price, compare hours, rates, deliverables, revisions and amounts actually paid for a similar scope.",
+          "refs": [
+            3,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
     }
   ],
   "lead_groups": [

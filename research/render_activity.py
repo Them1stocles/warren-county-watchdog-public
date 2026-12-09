@@ -132,7 +132,7 @@ def render(site):
             'what they tell us, and when we’ll look again.</p></header><p id="fresh-edition" hidden>'
             '<a href="">New receipts are available. Read the latest checks.</a></p>'
             '<nav class="activity-jumps" aria-label="On this page"><a href="#meeting-checks">Meeting checks</a>'
-            '<a href="#lead-checks">Follow a lead</a><a href="#resident-help-review">Resident participation review</a></nav>'
+            '<a href="#lead-checks">Follow a lead</a><a href="../issues/county-community-funding/#recipient-list">City and county funding checks</a><a href="#resident-help-review">Resident participation review</a></nav>'
             + '<section id="resident-help-review"><h2>Resident participation review</h2>'
               '<p>A separate worker checks the public office, draft message and private return link for each topic. '
               'Its dated report flags contact routes and requests that need an editor’s attention. '
@@ -145,10 +145,10 @@ def render(site):
             + entries + '</section></div>')
 
 
-def eligible_grant_slot(due):
+def eligible_grant_slot(due, minute=17):
     """First UTC cron slot on or after a receipt's due time (research.yml)."""
     when = datetime.fromisoformat(due.replace("Z", "+00:00")).astimezone(timezone.utc)
-    first = when.replace(hour=1, minute=17, second=0, microsecond=0)
+    first = when.replace(hour=1, minute=minute, second=0, microsecond=0)
     for hours in (0, 6, 12, 18, 24):
         slot = first + timedelta(hours=hours)
         if slot >= when:
@@ -190,6 +190,63 @@ def update_grant_checks(site):
     target.write_text(re.sub(pattern, lambda m: m[1] + grant_check_summary(latest.get(m[2])) + m[3], page, flags=re.S))
 
 
+def funding_check_summary(history):
+    if not history:
+        return '<p>Queued for a first line-specific check. Earlier desk checks covered groups of recipients.</p>'
+    latest = history[-1]
+    origin = {"schedule": "Scheduled cloud run", "workflow_dispatch": "Manually started cloud run"}.get(
+        latest.get("event"), "Local check" if latest.get("execution") == "local" else "Worker run")
+    origin_link = link(latest["run_url"], origin) if latest.get("run_url") else text(origin)
+    result = TASK_STATES.get(latest["status"], "Check recorded")
+    if latest["status"] == "source_unavailable":
+        result = "No conclusive source coverage"
+    parts = [f'<p><strong>{text(result)}.</strong> {text(latest["summary"])}</p>',
+             f'<p>{origin_link} · {stamp(latest["checked_at"])}</p>']
+    if latest.get("funding_scope", {}).get("next_record"):
+        parts.append("<p><strong>Next record sought.</strong> " + text(latest["funding_scope"]["next_record"]) + "</p>")
+    if latest.get("request_status") == "private_draft_suggested":
+        parts.append("<p>Repeated checks left this entry open. The yellow box below has the records request and the office to contact.</p>")
+    if latest.get("next_due") and latest["status"] != "editor_closed":
+        parts.append('<p>Next eligible cloud check ' + stamp(eligible_grant_slot(latest["next_due"], minute=37))
+                     + '. Actual start depends on the cloud queue.</p>')
+    if any(s["status"] == "candidate" for s in latest["sources"]):
+        parts.append('<p>A reviewer must match the fiscal year, recipient and purpose. One recipient may have multiple funding lines.</p>')
+    items = []
+    for source in latest["sources"]:
+        label = source["title"] + (" (index link)" if source.get("url_role") == "parent_index" else "")
+        items.append(f'<li>{link(source["url"], label)} · {text(source["locator"])}. {text(source["detail"])}</li>')
+    parts.append('<details><summary>Sources and limits of this check</summary><ul>'
+                 + "".join(items) + '</ul></details>')
+    return "".join(parts)
+
+
+def update_funding_checks(site):
+    target = site / "issues/county-community-funding/index.html"
+    if not target.is_file():
+        return
+    case = next(c for c in json.loads((site / "research/cases.json").read_text())["cases"]
+                if c["id"] == "county-community-funding")
+    expected = {f"{prefix}funding-line-{line['section']}-fy{group['funding_period']['end'][:4]}"
+                for prefix, group in [("", case), ("city-", case["city_funding"])]
+                for line in group["appropriation_lines"]}
+    page = target.read_text()
+    markers = re.findall(r"<!-- funding-check:([a-z0-9_-]+) -->", page)
+    if len(markers) != len(expected) or set(markers) != expected:
+        raise ValueError("Each community funding line must have its own check display")
+    history = {key: [] for key in expected}
+    for row in json.loads((site / "research/log.json").read_text())["attempts"]:
+        if row["task_id"] in history:
+            history[row["task_id"]].append(row)
+    pattern = r"(<!-- funding-check:([a-z0-9_-]+) -->).*?(<!-- /funding-check -->)"
+    page = re.sub(pattern, lambda m: m[1] + funding_check_summary(history[m[2]]) + m[3], page, flags=re.S)
+    recorded = sum(bool(rows) for rows in history.values())
+    scheduled = sum(any(row.get("event") == "schedule" for row in rows) for rows in history.values())
+    counts = f'<p><strong>{recorded} of {len(expected)} city and county lines have an individual check receipt.</strong> '
+    counts += f'{scheduled} have a receipt from an automatic scheduled run. Open any entry for its sources, limits and next check.</p>'
+    target.write_text(re.sub(r"(<!-- funding-coverage -->).*?(<!-- /funding-coverage -->)",
+                             lambda m: m[1] + counts + m[2], page, flags=re.S))
+
+
 def build(site):
     target = site / "activity/index.html"
     page = target.read_text()
@@ -199,6 +256,7 @@ def build(site):
     _, bottom = rest.split(END)
     target.write_text(top + START + render(site) + END + bottom)
     update_grant_checks(site)
+    update_funding_checks(site)
 
 
 if __name__ == "__main__":

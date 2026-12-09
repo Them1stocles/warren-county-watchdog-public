@@ -43,6 +43,7 @@ assets/issues/independent-southern-gate.png
 assets/issues/instructure.png
 assets/issues/last-outlaws.png
 assets/issues/magness-drive.png
+assets/issues/main-street-lot.png
 assets/issues/my-benefits-channel.png
 assets/issues/napa-engine.png
 assets/issues/navigate360.png
@@ -105,6 +106,7 @@ issues/county-insurance-bids/index.html
 issues/county-meeting-packets/index.html
 issues/engine-procurement/index.html
 issues/magness-drive/index.html
+issues/main-street-lot/index.html
 issues/school-amendment/index.html
 issues/school-contract-approvals/index.html
 issues/school-time-records/index.html

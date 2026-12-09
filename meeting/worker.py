@@ -1881,6 +1881,57 @@ def custodian(jurisdiction, stage):
     return agency + " purchasing office and requesting department"
 
 
+# A design contract and authority to build are different decisions. Keep the
+# handoff open even when every design deliverable has been accepted and paid.
+CAPITAL_PROJECT = re.compile(r"\b(?:conceptual design|concept plan|capital project|construction project|park improvements?|redevelopment|streetscape|construction (?:contract|phase)|phase (?:one|1) construction)\b", re.I)
+PROJECT_RECORDS = {
+    "project_presentation": ("decision", "Identify the first dated proposal, presenting office, public purpose and decision to proceed."),
+    "designer_selection": ("solicitation", "Obtain the qualifications request and evaluation or the documented basis for selecting an existing firm."),
+    "design_authority": ("contract", "Match the vote to a signed design agreement, fee, scope and amendments."),
+    "design_handoff": ("acceptance", "Match the delivered plans and costs to the contracted scope and dated acceptance."),
+    "implementation_decision": ("decision", "Find the dated decision to fund, phase, defer or end implementation, including the recorded reason and next milestone."),
+    "construction_delivery": ("acceptance", "If construction was authorized, match the award and notice to proceed to inspections and acceptance."),
+    "project_closeout": ("payment", "Reconcile invoices, actual payments, reimbursements, remaining funds and final disposition."),
+}
+
+
+# Which original records could advance a phase? Agenda promises, unrelated
+# exhibits and negative statements remain candidates for an editor.
+PROJECT_MILESTONES = {
+    "project_presentation": (r"presented|introduced", {"adopted_minutes", "minutes"}),
+    "designer_selection": (r"ranked|qualifications evaluated|existing working relationship|selection memorandum", {"adopted_minutes", "executed_contract"}),
+    "design_authority": (r"executed|signed agreement", {"executed_contract"}),
+    "design_handoff": (r"design accepted|accepted the (?:concept|design)|approved the final design", {"receiving", "adopted_minutes"}),
+    "implementation_decision": (r"construction funding approved|authorized construction|voted to (?:defer|cancel|proceed)|approved phase (?:one|1)", {"adopted_minutes"}),
+    "construction_delivery": (r"final inspection|construction accepted|substantial completion", {"receiving"}),
+    "project_closeout": (r"final reconciliation|closeout statement", {"financial_register"}),
+}
+
+
+def project_review_steps(case, evidence, due):
+    records = [evidence[key] for key in case["observations"] if key in evidence]
+    if not any(CAPITAL_PROJECT.search(text) for text in
+               [case["headline"]] + [r["excerpt"] for r in records]):
+        return []
+    rows = []
+    for stage, (office_stage, question) in PROJECT_RECORDS.items():
+        pattern, sections = PROJECT_MILESTONES[stage]
+        refs = []
+        for record in records:
+            section = record.get("section")
+            line = record["excerpt"]
+            if section not in sections or not re.search(pattern, line, re.I):
+                continue
+            if FUTURE.search(line) or NEGATIVE.search(line):
+                continue
+            refs.append(record["id"])
+        rows.append({"stage": stage, "reason": question, "likely_custodian":
+                     custodian(case["jurisdiction"], office_stage), "next_due": due,
+                     "candidate_evidence": refs[:4],
+                     "status": "check original record" if refs else "record sought"})
+    return rows
+
+
 def decision_review(st, now, net, parser, archive):
     by_id = {e["id"]: e for e in st["evidence"]}
     runtime = stamp(now)
@@ -1901,10 +1952,11 @@ def decision_review(st, now, net, parser, archive):
                 if ref["url"] not in seen_urls and len(media) < 6:
                     media.append(ref)
                     seen_urls.add(ref["url"])
-        signature = digest("|".join(ids) + "|" + ",".join(m["url"] for m in media))
+        signature = digest("project-review-v1|" + "|".join(ids) + "|" + ",".join(m["url"] for m in media))
         before = c.get("decision_review", {})
         if (
             signature == before.get("signature")
+            and (not before.get("project_review") or before.get("project_due") == c["due"])
             and before.get("complete")
             and before.get("retry_at", "9999") > runtime
         ):
@@ -2154,6 +2206,15 @@ def decision_review(st, now, net, parser, archive):
             for stage in stages
             if stage in trace["conflicts"] or stage not in trace["qualified_stages"]
         ]
+        # A matching passage opens a research question. Only editorial review
+        # can decide that the scope was fulfilled, cancelled, or superseded.
+        project_steps = project_review_steps(case, by_id, case["due"])
+        if project_steps:
+            trace["project_review"] = True
+            trace["project_due"] = case["due"]
+            trace["next_records"].extend(project_steps)
+            pending = next((s for s in project_steps if not s["candidate_evidence"]), None)
+            case["next_record"] = pending["reason"] if pending else "Review the underlying project closeout and accounting."
         event(
             st,
             runtime,

@@ -45,7 +45,7 @@ def trace_lines(case):
     else:entries+=['','No attributable commitment has been established in the passages reviewed.']
     entries+=['','**Outstanding records**']
     for step in trace['next_records']:
-        entries.append('- '+value(step['stage'].replace('_',' '))+' · '+value(step['likely_custodian'])+' · Check '+value(step['next_due']))
+        entries.append('- '+value(step['stage'].replace('_',' '))+' · '+value(step['likely_custodian'])+' · Check '+value(step['next_due'])+' · '+value(step['reason']))
     entries+=['','Recording and transcript coverage · '+value(trace['transcript_status'].replace('_',' '))]
     for media in trace['media']:
         entries.append('- '+value(media['kind'])+' · '+reference(media['url'])+' · Listed by '+reference(media['linked_by']))
@@ -92,6 +92,37 @@ def render(state):
     return '\n'.join(lines)
 
 
+def funding_review(attempts):
+    """Retain earlier candidate citations when a later source check is blocked."""
+    latest = {}
+    candidates = {}
+    for attempt in attempts:
+        if not attempt.get('funding_scope'):
+            continue
+        key = attempt['task_id']
+        latest[key] = attempt
+        pending = candidates.setdefault(key, {})
+        for source in attempt['sources']:
+            if source['status'] == 'candidate':
+                identity = (source['url'], source.get('passage_sha256') or source['sha256'], source['locator'])
+                pending.setdefault(identity, source)
+    if not latest:
+        return ''
+    lines = ['## Community funding review', '',
+             'Each row refers to one authorized line and fiscal year. Check named payments against voids or reversals, recipient receipts, spending evidence and the applicable balance rule before an editor records a conclusion.', '']
+    for key, attempt in latest.items():
+        scope = attempt['funding_scope']
+        lines.append('### '+value(key)+' · '+value(scope['recipient']))
+        lines.append('Approved purpose · '+value(scope['purpose'])+' · Fiscal period '+value(scope['period']['start'])+' to '+value(scope['period']['end']))
+        lines.append('Last source check '+value(attempt['checked_at'])+' · '+value(attempt['status'])+' · Next due '+value(attempt.get('next_due') or 'see editorial disposition'))
+        for source in candidates[key].values():
+            lines.append('- Review '+reference(source['url'])+' · '+value(source['locator'])+' · '+value(', '.join(source.get('progress_signals', [])))+' · '+value(source.get('line_identity', 'verify fiscal year, recipient and purpose')))
+        if not candidates[key]:
+            lines.append('Awaiting attributable records. Use the line-specific custodian and draft on the resident funding card.')
+        lines.append('')
+    return '\n'.join(lines)
+
+
 def record_run(directory, state, env):
     event = env.get('GITHUB_EVENT_NAME')
     run = env.get('GITHUB_RUN_ID', '')
@@ -115,5 +146,7 @@ def record_run(directory, state, env):
 if __name__ == '__main__':
     directory = Path(sys.argv[1])
     state = json.loads((directory / 'state.json').read_text())
-    (directory / 'REVIEW.md').write_text(render(state) + '\n')
+    funding_log = Path(__file__).resolve().parents[1] / 'research/log.json'
+    funding = funding_review(json.loads(funding_log.read_text())['attempts'])
+    (directory / 'REVIEW.md').write_text(render(state) + '\n' + funding + '\n')
     record_run(directory, state, os.environ)

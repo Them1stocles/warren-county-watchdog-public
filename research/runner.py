@@ -364,7 +364,10 @@ def charity_names(names):
 def charity_passage(passage, source, evidence):
     passage = passage.replace("&", " and ")
     matched = False
-    for anchor in (charity_names(tuple(source["recipient_names"])), CHARITY_GROUP):
+    anchors = [charity_names(tuple(source["recipient_names"]))]
+    if not source.get("funding_line"):
+        anchors.append(CHARITY_GROUP)
+    for anchor in anchors:
         for hit in anchor.finditer(passage):
             nearby = passage[max(0, hit.start()-125):hit.end()+125]
             signals = {key for key, pattern in CHARITY_SIGNALS.items() if pattern.search(nearby)}
@@ -408,9 +411,58 @@ def describe_match(row, evidence, source):
     if source.get("charity_followup"):
         row["detail"] = ("Possible charity record concerning " + ", ".join(signals) +
                          ". Verify the recipient, period and underlying transaction or filing before drawing conclusions.")
+        if len(source.get("shared_sections", [])) > 1:
+            sections = ", ".join(str(n) for n in source["shared_sections"])
+            row["line_identity"] = "shared_recipient_unresolved"
+            row["detail"] += f" The recipient is listed on lines {sections}. The matching passage needs independent evidence of which purpose it covers."
     else:
         row["detail"] = ("Project identifiers occur near language about " + ", ".join(signals) +
                          ". An editor must verify the award ID, period and original record before updating any fact.")
+
+
+@lru_cache(maxsize=1)
+def funding_table_reader():
+    spec = importlib.util.spec_from_file_location("funding_tables", ROOT / "funding_tables.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def check_funding_table(fetcher, body, ext, row, source, evidence):
+    reader = funding_table_reader()
+    if not hasattr(fetcher, "table_cache"):
+        fetcher.table_cache = {}
+    cache = fetcher.table_cache
+    key = (row["sha256"], ext)
+    if key not in cache:
+        try:
+            cache[key] = reader.read_rows(body, ext)
+        except reader.TableLimit as exc:
+            cache[key] = str(exc)
+    entries = cache[key]
+    if isinstance(entries, str):
+        raise CheckFailure("limited", entries)
+    names = charity_names(tuple(source["recipient_names"]))
+    hits = []
+    for sheet, num, values, dates, has_amount, parties in entries:
+        if parties and not any(names.search(normalized(value).replace("&", " and ")) for value in parties):
+            continue
+        passage = normalized(values).replace("&", " and ")
+        named_amount = has_amount and names.search(passage)
+        matched = charity_passage(passage, source, evidence)
+        if named_amount:
+            evidence["signals"].add("listed amount")
+            evidence["hashes"].add(digest(passage.encode()))
+        if matched or named_amount:
+            where = f"{sheet} row {num}"
+            if dates:
+                where += " (date field: " + ", ".join(dates[:3]) + ")"
+            hits.append(where)
+    row.update(method="Compare recipient names and evidence in individual table rows",
+               status="checked", locator=f"{len(entries)} data rows checked",
+               detail="No row in this table matched the recipient and funding criteria.")
+    if hits:
+        row.update(status="candidate", locator="; ".join(hits[:8]), matched_rows=len(hits))
 
 
 def check_source(fetcher, source, checked, registered, sequence):
@@ -434,7 +486,9 @@ def check_source(fetcher, source, checked, registered, sequence):
                 row["locator"] = "Linked document from registered index"
         evidence = {"signals": set(), "hashes": set()}
         try:
-            if source.get("charity_followup") and urlsplit(url).path.lower().endswith(SPREADSHEETS):
+            file_ext = Path(urlsplit(url).path.lower()).suffix
+            tabular = source.get("funding_line") and file_ext in {".csv", ".tsv", ".xlsx"}
+            if source.get("charity_followup") and file_ext in SPREADSHEETS and not tabular:
                 raise CheckFailure("limited", "The registered spreadsheet needs separate tabular review.")
             body, mime, final, retrieved = fetcher.get(url)
             row["checked_at"] = retrieved
@@ -446,7 +500,9 @@ def check_source(fetcher, source, checked, registered, sequence):
                 rows.append(row)
                 continue
             # A trusted redirect can still lead to an unrelated index or a login page.
-            if body.startswith(b"%PDF-") or mime == "application/pdf":
+            if tabular:
+                check_funding_table(fetcher, body, file_ext, row, source, evidence)
+            elif body.startswith(b"%PDF-") or mime == "application/pdf":
                 if not body.startswith(b"%PDF-"):
                     raise CheckFailure("unreadable", "The advertised PDF did not contain a PDF header.")
                 if not linked and source.get("ocr_page"):
@@ -499,6 +555,8 @@ def check_source(fetcher, source, checked, registered, sequence):
                 index = Index(charity_blocks=source.get("charity_followup", False))
                 index.feed(body.decode("utf-8", "replace"))
                 suffixes = (".pdf", ".docx", ".html", ".htm") if source.get("charity_followup") else (".pdf", ".docx")
+                if source.get("funding_line"):
+                    suffixes += SPREADSHEETS
                 targets = linked_docs(index, final, source.get("link_terms", []), source.get("minimum_meeting"),
                                       source.get("posted_since"), suffixes) if not linked else []
                 charity_hits = []
@@ -506,7 +564,7 @@ def check_source(fetcher, source, checked, registered, sequence):
                 if source.get("charity_followup"):
                     charity_hits = [n for n, block in enumerate(index.lines, 1)
                                     if charity_passage(normalized(" ".join(block)), source, evidence)]
-                if source.get("charity_followup") and not linked:
+                if source.get("charity_followup") and not source.get("funding_line") and not linked:
                     spreadsheets = linked_docs(index, final, source.get("link_terms", []), posted_since=source.get("posted_since"), suffixes=SPREADSHEETS)
                     if spreadsheets:
                         rows.append(dict(row, status="limited", locator="Links on the registered agency index",
@@ -790,6 +848,7 @@ def run(registry, previous, now, fetcher):
             "registry_digest": revision,"consecutive_failures":failures,"unresolved_checks":count_unresolved,
             "request_status":"private_draft_suggested" if count_unresolved >= 2 and not candidates else "not_sent",
             "next_due":next_due,"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context(),
+            **({"funding_scope": task["funding_scope"]} if task.get("funding_scope") else {}),
             **({"deferred_since": (before or {}).get("deferred_since") or stamp(now)} if deferred else {})
         })
     if len(ledger["attempts"]) != len(previous["attempts"]):
@@ -797,15 +856,101 @@ def run(registry, previous, now, fetcher):
     return ledger
 
 
+# Search aliases supplement the printed and amended names; matches always need period
+# and purpose verification, including separate dues and program payments to one payee.
+FUNDING_ALIASES = {
+    ("county", "2027"): {1: ["County Soil Conservation District"],
+               3: ["EAA Chapter 1700", "Experimental Aircraft Association", "Warren County Food Bank"],
+               8: ["Warren County Senior Center", "Warren County C.A.R.E.S."],
+               10: ["Magness Library"], 11: ["A & L Fair"],
+               12: ["Warren County Chamber of Commerce"], 13: ["Warren County Chamber of Commerce"],
+               20: ["Rock Island Volunteer Fire Department", "Campaign Volunteer Fire Department"]},
+    ("city", "2026"): {1: ["Warren County Chamber of Commerce"], 2: ["Warren County Chamber of Commerce"],
+             3: ["Families in Crisis"], 4: ["Magness Memorial Library"], 5: ["Main Street McMinnville"],
+             6: ["Warren County Senior Center"], 9: ["Upper Cumberland Human Resource Agency"],
+             12: ["Tourism Fund", "Fund 153", "Tourism Development Board"],
+             13: ["Homeless of McMinnville Effort"], 15: ["Warren County Food Bank"]},
+}
+
+
+def next_funding_record(line):
+    if line.get("closeout"):
+        return "A later amendment, correction, reversal or supplemental payment that changes the reviewed closeout."
+    facts = line.get("accounting", {})
+    stages = [
+        ("issued", "The dated posting in the city's sending fund." if line.get("internal_transfer")
+         else "The dated payment register entry naming the payee, amount and funding line."),
+        ("received", "The matching receipt entry in the tourism fund." if line.get("internal_transfer")
+         else "The cleared payment or recipient receipt tied to the payment entry."),
+        ("spent", line["use_record"]),
+        ("returned", "The governing terms and final statement for any refund or unused money."),
+        ("held", "The authorized balance still held and its dated reconciliation."),
+    ]
+    return next((record for stage, record in stages if not facts.get(stage, {}).get("complete")),
+                "The final reconciliation of all receipts, uses, refunds and balances for editorial closeout.")
+
+
+def funding_line_tasks(registry, cases):
+    case = next(c for c in cases["cases"] if c["id"] == "county-community-funding")
+    tasks = {task["id"]: task for task in registry["tasks"]}
+    sources = {key: {s["id"]: s for s in tasks[key]["sources"]} for key in (
+        "trace-baseline-7", "county-charity-filings", "city-community-payments", "city-tourism-tax")}
+    groups = [
+        ("county", case, [sources["trace-baseline-7"]["county-finance"], sources["county-charity-filings"]["county-clerk"]]),
+        ("city", case["city_funding"], [sources["city-community-payments"]["city-accounts"], sources["city-tourism-tax"]["city-board"]]),
+    ]
+    lines = []
+    for jurisdiction, group, official_sources in groups:
+        period = group["funding_period"]
+        sections_by_recipient = {}
+        for entry in group["appropriation_lines"]:
+            active = entry.get("amended_recipient", {}).get("name", entry["recipient"])
+            sections_by_recipient.setdefault(tuple(name_words(active)), []).append(entry["section"])
+        for line in group["appropriation_lines"]:
+            number = line["section"]
+            names = [line["recipient"]]
+            if line.get("amended_recipient"):
+                names.append(line["amended_recipient"]["name"])
+            payee = names[-1]
+            aliases = FUNDING_ALIASES.get((jurisdiction, period["end"][:4]), {})
+            names.extend(aliases.get(number, []))
+            prefix = "city-" if jurisdiction == "city" else ""
+            task_id = f"{prefix}funding-line-{number}-fy{period['end'][:4]}"
+            purpose = line.get("amended_recipient", line)["purpose"]
+            lines.append({
+                "id": task_id, "owner": "Community funding records worker",
+                "title": f"{jurisdiction.title()} funding line {number} · {payee}",
+                "question": f"Trace this {line['authorized_cents'] / 100:,.2f} dollar authorization for {purpose} "
+                            f"from {period['start']} through {period['end']}.",
+                "custodian": "City Finance and City Recorder" if jurisdiction == "city" else "County Finance and County Clerk",
+                "evidence_standard": "Identify the payer, recipient, fiscal period and purpose. Match dated disbursements, "
+                                     "receipts, service and spending records, and the disposition of unused money. "
+                                     + line["use_record"],
+                "funding_reader_version": 1,
+                "funding_scope": {"next_record": next_funding_record(line), "jurisdiction": jurisdiction, "period": period, "section": number,
+                                  "recipient": payee, "purpose": purpose, "authorized_cents": line["authorized_cents"]},
+                "cadence_days": 7,
+                "sources": [dict(s, recipient_names=names, funding_line=True,
+                                 shared_sections=sections_by_recipient[tuple(name_words(payee))],
+                                 link_terms=list(dict.fromkeys([*s.get("link_terms", []), *names])))
+                            for s in official_sources],
+            })
+    return dict(registry, tasks=lines)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, default=ROOT, help="Directory containing tasks.json and log.json")
-    parser.add_argument("--task", help="Check one registered assignment if due")
+    focus = parser.add_mutually_exclusive_group()
+    focus.add_argument("--funding-lines", action="store_true", help="Check every due city and county funding line in one bounded source pass")
+    focus.add_argument("--task", help="Check one registered assignment if due")
     args = parser.parse_args()
     directory = args.directory
     target = directory / "log.json"
     registry = json.loads((directory / "tasks.json").read_text())
     previous = json.loads(target.read_text()) if target.exists() else {"schema_version":1,"attempts":[]}
+    if args.funding_lines:
+        registry = funding_line_tasks(registry, json.loads((directory / "cases.json").read_text()))
     if args.task:
         validate_registry(registry)
         selected = [task for task in registry["tasks"] if task["id"] == args.task]
