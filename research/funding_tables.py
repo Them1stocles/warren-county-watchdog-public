@@ -152,7 +152,7 @@ def read_rows(body, ext):
                         dt = row_date(value, epoch)
                         if dt:
                             dates.append(dt)
-                    parts.append(header + " " + value if header else value)
+                    parts.append(header + " " + value if header and header not in PARTY_HEADERS else value)
                 if parts:
                     output.append((label, number, " | ".join(parts), tuple(dict.fromkeys(dates)), listed_amount, parties))
         if not output:
