@@ -154,6 +154,83 @@
           "changed_listing_dates": 0
         }
       ]
+    },
+    {
+      "run_id": "48192865457",
+      "attempt": 1,
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "checked_at": "2026-12-09T00:06:16Z",
+      "next_scheduled_at": "2026-12-09T02:43:00Z",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48192865457/attempts/1",
+      "sources": [
+        {
+          "id": "city-board",
+          "label": "McMinnville Board of Mayor and Aldermen",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "status": "checked",
+          "summary": "The reader found 1,217 matching document links. The links and listing dates matched the previous successful check.",
+          "listed_records": 1217,
+          "newly_listed": 0,
+          "no_longer_listed": 0,
+          "changed_listing_dates": 0
+        },
+        {
+          "id": "city-committees",
+          "label": "McMinnville city committees",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/agendas_and_minutes.php",
+          "status": "checked",
+          "summary": "The reader found 841 matching document links. The links and listing dates matched the previous successful check.",
+          "listed_records": 841,
+          "newly_listed": 0,
+          "no_longer_listed": 0,
+          "changed_listing_dates": 0
+        },
+        {
+          "id": "county-minutes",
+          "label": "Warren County Commission minutes",
+          "url": "https://drive.google.com/drive/folders/1hKf_bVlq-sTZIvUIBPCFtO7N9LrJ2fgI",
+          "status": "checked",
+          "summary": "The reader found 9 matching document links. The links and listing dates matched the previous successful check.",
+          "listed_records": 9,
+          "newly_listed": 0,
+          "no_longer_listed": 0,
+          "changed_listing_dates": 0
+        },
+        {
+          "id": "school-board",
+          "label": "Warren County Board of Education",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "status": "checked",
+          "summary": "The reader found 19 matching document links. The links and listing dates matched the previous successful check.",
+          "listed_records": 19,
+          "newly_listed": 0,
+          "no_longer_listed": 0,
+          "changed_listing_dates": 0
+        },
+        {
+          "id": "city-bids",
+          "label": "McMinnville bid notices",
+          "url": "https://www.mcminnvilletn.gov/city_government/bid_notices_and_requests_for_proposals.php",
+          "status": "checked",
+          "summary": "The reader found 2 matching document links. The links and listing dates matched the previous successful check.",
+          "listed_records": 2,
+          "newly_listed": 0,
+          "no_longer_listed": 0,
+          "changed_listing_dates": 0
+        },
+        {
+          "id": "city-finance",
+          "label": "McMinnville finance reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "status": "checked",
+          "summary": "The reader found 9 matching document links. The links and listing dates matched the previous successful check.",
+          "listed_records": 9,
+          "newly_listed": 0,
+          "no_longer_listed": 0,
+          "changed_listing_dates": 0
+        }
+      ]
     }
   ]
 }
