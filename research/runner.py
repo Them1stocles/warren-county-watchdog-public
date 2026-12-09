@@ -227,6 +227,13 @@ class Index(HTMLParser):
                 self.anchor[1].append(data)
 
 
+def timeline_digest(index, origin):
+    exhibits = sorted({urljoin(origin, url) for url, _ in index.links
+                      if urlsplit(url).path.lower().endswith((".pdf", ".docx", ".xlsx"))})
+    return digest(json.dumps([normalized(" ".join(index.text)), exhibits],
+                             ensure_ascii=False).encode())
+
+
 def linked_docs(index, origin, terms, minimum_meeting=None, posted_since=None, suffixes=(".pdf", ".docx")):
     matches = {}
     for href, label in index.links:
@@ -554,6 +561,15 @@ def check_source(fetcher, source, checked, registered, sequence):
                     raise CheckFailure("limited", "The HTML page exceeded the 2 MiB analysis limit.")
                 index = Index(charity_blocks=source.get("charity_followup", False))
                 index.feed(body.decode("utf-8", "replace"))
+                if not linked and source.get("reviewed_timeline_sha256"):
+                    fingerprint = timeline_digest(index, final)
+                    same = fingerprint == source["reviewed_timeline_sha256"]
+                    row.update(status="checked" if same else "candidate", passage_sha256=fingerprint,
+                               method="Compare visible timeline text and linked exhibits with the reviewed city page",
+                               detail="The reviewed project timeline and exhibit links are unchanged." if same else
+                               "The project page or its exhibit links changed. Compare against the reviewed version.")
+                    rows.append(row)
+                    continue
                 suffixes = (".pdf", ".docx", ".html", ".htm") if source.get("charity_followup") else (".pdf", ".docx")
                 if source.get("funding_line"):
                     suffixes += SPREADSHEETS
@@ -702,6 +718,8 @@ def validate_registry(registry):
                         any(not isinstance(g, list) or not 1 <= len(g) <= 8 or
                             any(not isinstance(t, str) or not t.strip() for t in g) for g in groups)):
                     raise ValueError("Invalid alternate project identifiers")
+            if "reviewed_timeline_sha256" in s and (not re.fullmatch(r"[a-f0-9]{64}", s["reviewed_timeline_sha256"]) or s.get("link_terms")):
+                raise ValueError("A reviewed timeline must have a valid baseline and a dedicated source")
             if "reviewed_sha256" in s and not re.fullmatch(r"[a-f0-9]{64}", s["reviewed_sha256"]):
                 raise ValueError("Invalid reviewed source fingerprint")
             if not s.get("title") or not s.get("terms"):
@@ -799,7 +817,7 @@ def run(registry, previous, now, fetcher):
         rows = []
         for source in task["sources"]:
             rows.extend(check_source(fetcher, source, stamp(now), registered, sequence))
-        if task.get("grant_id") or any(s.get("charity_followup") for s in task["sources"]):
+        if any(s.get("grant_followup") or s.get("charity_followup") or s.get("reviewed_timeline_sha256") for s in task["sources"]):
             # Do not report the same source version and passage as a new lead on every tick.
             seen = {(s["source_id"], s["url"], s.get("passage_sha256", s["sha256"]), s["locator"])
                     for attempt in ledger["attempts"] if attempt["task_id"] == task["id"]
