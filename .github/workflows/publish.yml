@@ -74,3 +74,37 @@ jobs:
           ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
           TRIGGER: ${{ github.event.workflow_run.event }}
         run: python3 -B research/verify_activity.py "$RUN_ID" "$ATTEMPT" "$TRIGGER"
+      - name: Verify refreshed inbox status on the resident site
+        if: github.event_name == 'workflow_run' && github.event.workflow_run.name == 'Refresh request inbox'
+        env:
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          TRIGGER: ${{ github.event.workflow_run.event }}
+          STARTED: ${{ github.event.workflow_run.created_at }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time
+          from datetime import datetime
+          from pathlib import Path
+          from urllib.request import urlopen
+          from zoneinfo import ZoneInfo
+          expected = json.loads(Path("_site/research/request-status.json").read_text())
+          run_id, trigger = os.environ["RUN_ID"], os.environ["TRIGGER"]
+          day = datetime.fromisoformat(os.environ["STARTED"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/Chicago")).date().isoformat()
+          if not run_id.isdecimal() or trigger not in {"schedule", "workflow_dispatch"} or expected["checked"] < day:
+              raise SystemExit("The inbox projection predates the refresh or lacks run attribution.")
+          for attempt in range(8):
+              try:
+                  url = f"https://wcwatchdog.com/research/request-status.json?refresh={run_id}-{attempt}"
+                  with urlopen(url, timeout=8) as response:
+                      observed = json.load(response)
+                  if observed == expected:
+                      break
+              except (OSError, ValueError):
+                  pass
+              if attempt < 7:
+                  time.sleep(5)
+          else:
+              raise SystemExit("The public inbox projection could not be verified.")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print(f"Inbox refresh [{run_id}](https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/{run_id}) · {trigger} · public status verified for {expected['checked']}.", file=summary)
+          PY
