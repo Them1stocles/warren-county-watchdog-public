@@ -14,6 +14,7 @@ import tempfile
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -409,34 +410,49 @@ def transcript_units(body, url, parser):
 def discover(source, net, now):
     if source["role"] == "county_years":
         root = source["url"].rsplit("/", 1)[1]
+        year = now.astimezone(ZoneInfo("America/Chicago")).year
+        parent = source["official_folder"]
+        base = "https://drive.google.com/drive/folders/"
+        authority_bytes = net.get(source["authority"])
+        # Confirm the labeled official link, pinned parent and minutes child on
+        # every check. An unrelated link elsewhere on the same page is insufficient.
+        parents = {
+            url.split("?", 1)[0] for url, title in html(authority_bytes).links
+            if clean(title).casefold() == "county commission court docket/minutes"
+        }
+        if parents != {base + parent}:
+            raise Failure("county_authority_changed")
+        net.allow.drive_ids.add(parent)
+        parent_bytes = net.get(base + parent)
+        children = {
+            did for did, name in html(parent_bytes).drive
+            if re.fullmatch(r"full court\s*-\s*commission minutes\s*-\s*july 2024 to present(?: shared)? folder", clean(name), re.I)
+        }
+        if children != {root}:
+            raise Failure("county_minutes_path_changed")
         net.allow.drive_ids.add(root)
-        p = html(net.get(source["url"]))
+        root_bytes = net.get(source["url"])
+        years = {did for did, label in html(root_bytes).drive
+                 if re.fullmatch(fr"{year} full court(?: shared)? folder", clean(label), re.I)}
+        if len(years) != 1:
+            raise Failure("county_year_unverified")
+        year_id = years.pop()
+        net.allow.drive_ids.add(year_id)
+        year_bytes = net.get(base + year_id)
+        source["county_provenance"] = {
+            "year": year,
+            "path": [source["authority"], base + parent, source["url"], base + year_id],
+            "sha256": [sha(body) for body in (authority_bytes, parent_bytes, root_bytes, year_bytes)],
+        }
         matches = []
-        for did, label in p.drive:
-            if str(now.year) in label and "folder" in label.lower():
-                net.allow.drive_ids.add(did)
-                folder = "https://drive.google.com/drive/folders/" + did
-                for fid, name in html(net.get(folder)).drive:
-                    if "pdf" in name.lower():
-                        net.allow.drive_ids.add(fid)
-                        month = next(
-                            (
-                                i
-                                for i in range(1, 13)
-                                if datetime(2000, i, 1).strftime("%B").lower()
-                                in name.lower()
-                            ),
-                            0,
-                        )
-                        matches.append(
-                            (
-                                f"{now.year}{month:02}01",
-                                "https://drive.usercontent.google.com/download?id="
-                                + fid
-                                + "&export=download",
-                                name,
-                            )
-                        )
+        for fid, name in html(year_bytes).drive:
+            if "pdf" in name.lower():
+                net.allow.drive_ids.add(fid)
+                month = next((i for i in range(1, 13)
+                              if datetime(2000, i, 1).strftime("%B").lower() in name.lower()), 0)
+                matches.append((f"{year}{month:02}01",
+                                "https://drive.usercontent.google.com/download?id=" + fid + "&export=download",
+                                name))
         return sorted(matches, reverse=True)
     p = html(net.get(source["url"]))
     source["official_media"] = collect_media(p, source["url"], net.allow)
@@ -1461,6 +1477,8 @@ def review(
             scan = dict(src)
             rows = discover(scan, net, now)
             record["official_media"] = scan.get("official_media", [])
+            if "county_provenance" in scan:
+                record["county_provenance"] = scan["county_provenance"]
             first = "last_ok" not in record
             if not rows:
                 raise Failure("no_documents_listed")

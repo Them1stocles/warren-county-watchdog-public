@@ -123,7 +123,38 @@ def funding_review(attempts):
     return '\n'.join(lines)
 
 
-def record_run(directory, state, env):
+def new_meeting_evidence(state, previous):
+    """Private proof when a single run both discovers the listing and opens the case."""
+    if state["revision"] != previous.get("revision", 0) + 1:
+        raise ValueError("Nonconsecutive meeting snapshots")
+    checked = state["as_of"]
+    evidence = {e["id"]: e for e in state["evidence"]}
+    found = []
+    for key in state["cases"].keys() - previous.get("cases", {}).keys():
+        case = state["cases"][key]
+        did = case["origin"]
+        doc = state["documents"][did]
+        source = doc["source"]
+        if source not in {"city-board", "city-committees", "school-board", "county-minutes"}:
+            continue
+        old = previous.get("indexes", {}).get(source, {})
+        current = state["indexes"][source]
+        if (not old.get("last_ok") or did in old["seen"] or did in previous.get("documents", {})
+                or current.get("last_ok") != checked or did not in current["seen"]
+                or did in current.get("unlisted", []) or case.get("opened_at") != checked
+                or not case.get("next_record") or case["due"] <= checked):
+            continue
+        archived = {v["sha256"] for v in doc["versions"] if v.get("archive") == "preserved" and v["fetched_at"] == checked}
+        for rid in case["observations"]:
+            r = evidence[rid]
+            if r["document"] == did and r.get("locator") and r["digest"] in archived:
+                found.append(dict(case_id=key, source_id=source, document_id=did, evidence_id=rid,
+                                  sha256=r["digest"], locator=r["locator"], next_due=case["due"]))
+                break
+    return sorted(found, key=lambda r: r["case_id"])
+
+
+def record_run(directory, state, env, previous=None):
     event = env.get('GITHUB_EVENT_NAME')
     run = env.get('GITHUB_RUN_ID', '')
     attempt = env.get('GITHUB_RUN_ATTEMPT', '')
@@ -136,6 +167,8 @@ def record_run(directory, state, env):
                'url': f'https://github.com/{repo}/actions/runs/{run}/attempts/{attempt}'}
     runs = directory / 'runs'
     runs.mkdir(exist_ok=True)
+    if previous is not None and event == 'schedule' and attempt == '1':
+        receipt['new_listing_case_evidence'] = new_meeting_evidence(state, previous)
     data = json.dumps(receipt, indent=2) + '\n'
     (runs / f'{run}-{attempt}.json').write_text(data)
     first = runs / 'first-scheduled.json'
@@ -149,4 +182,5 @@ if __name__ == '__main__':
     funding_log = Path(__file__).resolve().parents[1] / 'research/log.json'
     funding = funding_review(json.loads(funding_log.read_text())['attempts'])
     (directory / 'REVIEW.md').write_text(render(state) + '\n' + funding + '\n')
-    record_run(directory, state, os.environ)
+    previous = json.loads(Path(sys.argv[2]).read_text()) if len(sys.argv) > 2 else None
+    record_run(directory, state, os.environ, previous)

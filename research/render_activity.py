@@ -45,7 +45,10 @@ def meeting_run(run):
     label = "Check completed" if complete else "Check failed"
     rows = []
     for source in run["sources"]:
-        rows.append(f'<li><strong>{link(source["url"], source["label"])}</strong><p>{text(source["summary"])}</p></li>')
+        path = ""
+        if source.get("authority_url") and source.get("parent_url"):
+            path = '<p>' + link(source["authority_url"], "County Commission page") + ' → ' + link(source["parent_url"], "Docket and minutes folder") + ' → ' + link(source["url"], "Full-court minutes") + '</p>'
+        rows.append(f'<li><strong>{link(source["url"], source["label"])}</strong><p>{text(source["summary"])}</p>{path}</li>')
     return (f'<article class="run-card" data-run-id="{text(run["run_id"])}" data-trigger="{text(run["event"])}" data-run-attempt="{text(run["attempt"])}">'
             f'<p class="origin">{origin} · {label}</p><h3>{stamp(run["checked_at"])}</h3>'
             f'<ul class="channels">{"".join(rows)}</ul><p class="run-foot">{link(run["run_url"], "Verify this run on GitHub")}'

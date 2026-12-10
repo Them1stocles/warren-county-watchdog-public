@@ -52,7 +52,7 @@ jobs:
           if grep -q '^::warning::Private source storage' "$RUNNER_TEMP/meeting-check.txt"; then
             echo '::warning::Private source storage is approaching its configured limit.'
           fi
-          python3 meeting/review_index.py private-store
+          python3 meeting/review_index.py private-store "$RUNNER_TEMP/previous-meeting-state.json"
       - name: Preserve private research receipts
         env:
           LEDGER_KEY: ${{ secrets.WATCHDOG_MEETING_LEDGER_KEY }}

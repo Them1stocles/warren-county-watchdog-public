@@ -1,6 +1,7 @@
 """Publish coverage of the six declared government indexes. Source content stays private."""
 import argparse
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 import json
 import os
 from pathlib import Path
@@ -18,6 +19,9 @@ LABELS = {
 }
 COUNTS = ("listed_records", "newly_listed", "no_longer_listed", "changed_listing_dates")
 REASONS = {
+    "county_authority_changed": ("limited", "The county page did not confirm the expected docket and minutes folder."),
+    "county_minutes_path_changed": ("limited", "The county’s folder did not confirm the current full-court minutes archive."),
+    "county_year_unverified": ("limited", "The current year’s full-court minutes folder could not be uniquely identified."),
     "no_documents_listed": ("limited", "The index opened. The reader could not identify any matching documents."),
     "size_limit": ("limited", "The source exceeded the download limit."),
     "html_size_limit": ("limited", "The index exceeded the reading limit."),
@@ -108,7 +112,9 @@ def evidence(state, previous, checked_at):
             seen = current["seen"]
             visible = set(seen).difference(current.get("unlisted", []))
             counts["listed_records"] = current["published_links"]
-            if old.get("last_ok"):
+            comparable = (ident != "county-minutes" or
+                          current.get("county_provenance", {}).get("path") == old.get("county_provenance", {}).get("path"))
+            if old.get("last_ok") and comparable:
                 before = old["seen"]
                 visible_before = set(before).difference(old.get("unlisted", []))
                 counts.update(newly_listed=len(visible - visible_before),
@@ -116,7 +122,12 @@ def evidence(state, previous, checked_at):
                               changed_listing_dates=sum(before[key] != seen[key] for key in visible & visible_before))
         elif reason == "checked":
             reason = "not_verified"
-        outcomes.append({"id": ident, "reason": reason, **counts})
+        row = {"id": ident, "reason": reason, **counts}
+        if ident == "county-minutes" and reason == "checked":
+            trail = current.get("county_provenance", {})
+            if trail.get("year") == parsed(checked_at).astimezone(ZoneInfo("America/Chicago")).year and len(trail.get("path", [])) == 4:
+                row["verified_year"] = trail["year"]
+        outcomes.append(row)
     return outcomes
 
 
@@ -145,6 +156,15 @@ def compose(observation, result, env, now):
     if len(checks) != len(registry) or [s["id"] for s in checks] != [s[0] for s in registry]:
         raise ValueError("Unrecognized coverage")
     rows = [displayed_source(s, c["reason"], {k: c[k] for k in COUNTS}) for s, c in zip(registry, checks)]
+    for row, check in zip(rows, checks):
+        if "verified_year" in check:
+            year = check["verified_year"]
+            if row["id"] != "county-minutes" or check["reason"] != "checked" or type(year) is not int or year != parsed(checked).astimezone(ZoneInfo("America/Chicago")).year:
+                raise ValueError("Unexpected county coverage year")
+            county = next(s for s in json.loads((DIR / "sources.json").read_text())["sources"] if s["id"] == "county-minutes")
+            row["authority_url"] = county["authority"]
+            row["parent_url"] = "https://drive.google.com/drive/folders/" + county["official_folder"]
+            row["summary"] += f" Verified the county page, its docket folder and the {year} full-court minutes listing. This count covers listed PDFs for that year."
     return {"run_id": run, "attempt": attempt, "event": event, "status": "completed" if result == "success" else "failed",
             "checked_at": checked, "next_scheduled_at": next_slot(checked),
             "run_url": f"https://github.com/{REPOSITORY}/actions/runs/{run}/attempts/{attempt}", "sources": rows}
