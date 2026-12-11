@@ -149,6 +149,12 @@ def main():
     data=build(datetime.now(timezone.utc),trigger,os.getenv("GITHUB_RUN_ID",""),os.getenv("GITHUB_RUN_ATTEMPT",""),
                previous,[("activity","Tennessee bill and vote data","https://github.com/govbot-data/tn-115",legislature_source.check),
                          ("roster","Open States member directory","https://github.com/openstates/people",legislature_current.check)])
+    finished=datetime.now(timezone.utc)
+    data["started_at"]=data["checked_at"]
+    data["checked_at"]=timestamp(finished)
+    data["next_due"]=timestamp(next_slot(finished))
+    if data["first_scheduled"] and not previous.get("first_scheduled"):
+        data["first_scheduled"]["checked_at"]=data["checked_at"]
     temp=args.receipt.with_suffix(".tmp")
     temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
     temp.replace(args.receipt)

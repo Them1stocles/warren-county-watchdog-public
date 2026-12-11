@@ -76,7 +76,8 @@
     const view = document.createDocumentFragment();
     view.append(element('h3', states[receipt.status]));
     if (checked) {
-      view.append(dated(triggers[receipt.trigger] + ' ·', checked));
+      const label = receipt.trigger === 'schedule' && receipt.attempt > 1 ? 'Retry of a scheduled cloud check' : triggers[receipt.trigger];
+      view.append(dated(label + ' ·', checked));
       if (receipt.run_url) view.append(link('Open this run on GitHub', receipt.run_url, true));
     } else {
       view.append(element('p', 'No completed check has been recorded yet.'));
@@ -125,7 +126,7 @@
     const firstTime = instant(first?.checked_at);
     const proofLink = link('View the scheduled run', first?.run_url, true);
     if (firstTime && proofLink.tagName === 'A') {
-      const proof = dated('First verified scheduled check ·', firstTime);
+      const proof = dated('First scheduled source receipt ·', firstTime);
       proof.append(document.createTextNode(' · '), proofLink);
       view.append(proof);
     } else {

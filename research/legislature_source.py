@@ -1,4 +1,4 @@
-"""Bounded, read-only discovery from Chi Hack Night's open GA115 gift of public data.
+"""Bounded, read-only discovery from Chi Hack Night's public GA115 legislative dataset.
 
 GitHub serves the provider's published data API and Git transport. Only the two
 enrolled JSON formats are materialized, never PDFs or provider workflow code.
@@ -114,8 +114,7 @@ def obtain(root):
     git("remote", "add", "origin", HOME + ".git")
     git("config", "remote.origin.promisor", "true")
     git("config", "remote.origin.partialclonefilter", "blob:none")
-    git("sparse-checkout", "set", "--no-cone", "--stdin",
-        stdin="".join("/" + path + "\n" for path in sorted(selected)).encode())
+    git("sparse-checkout", "set", "--no-cone", *("/" + PREFIX + "*/" + name for name in FILES))
     git("fetch", "--quiet", "--no-tags", "--depth=1", "--filter=blob:none", "origin", sha)
     git("checkout", "--quiet", "--detach", sha)
     return sha, date, selected
@@ -159,6 +158,9 @@ def read_bill(row, bill, signals):
     if not isinstance(row["sponsorships"], list) or not isinstance(row["actions"], list):
         raise Gap("A bill no longer exposes the expected sponsorship or action lists.")
     chamber = chamber_of(bill)
+    org = row["from_organization"]
+    if not isinstance(org, str) or not org.startswith("~") or json.loads(org[1:]).get("classification") != chamber:
+        raise Gap("The originating chamber differs from the registered bill identifier.")
     for sponsor in row["sponsorships"]:
         if sponsor.get("entity_type") != "person":
             continue
@@ -237,8 +239,8 @@ def summarize(root, sha, snapshot_time, selected, observed):
         counts = Counter(k for _,k in matches)
         measures = [{"bill": b, "kind": k, "url": f"https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber={b}&GA=115"}
                     for b,k in matches[:8]]
-        summary = (f"{counts['sponsor_lead']} measures with a matching sponsor label; "
-                   f"{counts['vote_lead']} with a matching voter label in this snapshot.")
+        summary = (f"Measures with a matching sponsor label: {counts['sponsor_lead']}. "
+                   f"Measures with a matching voter label: {counts['vote_lead']}.")
         if measures:
             summary += " For primary-record review: " + ", ".join(sorted({r["bill"] for r in measures})) + "."
         if stale or unnamed:
