@@ -45546,7 +45546,2350 @@
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48824825714/attempts/1",
       "event": "schedule",
       "deferred_since": "2026-12-11T16:26:25Z"
+    },
+    {
+      "id": "funding-line-1-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-1-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "af6ace5a9a415c972dbc90af0ce10945cf8656b14d761b3cb2cdbf7b17f4675d",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 1,
+        "recipient": "Warren County Soil and Conservation District",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 1250000
+      }
+    },
+    {
+      "id": "funding-line-2-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-2-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "de722b9727bb2c5c9eeb95218f8f0004bcfba20f0bcba3ef9a93b04fd7e766ff",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 2,
+        "recipient": "Main Street McMinnville",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 640000
+      }
+    },
+    {
+      "id": "funding-line-3-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-3-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "556516c2aa95a4f796f2d5e174cee2886ab40c76b5f0ba6e8dd9ff957ff6d5bc",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 3,
+        "recipient": "Warren County Emergency Food Bank",
+        "purpose": "The commission redirected this line to the Food Bank. Its motion does not itemize the purchases.",
+        "authorized_cents": 500000
+      }
+    },
+    {
+      "id": "funding-line-4-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-4-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "1781a53cd939988f023df07ab7f83c96d901d6f8bab586cc23c896b3fad8f8c6",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 4,
+        "recipient": "Young Men United",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 300000
+      }
+    },
+    {
+      "id": "funding-line-5-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-5-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "7adfd270dc20b2cc17e92b8a36623b2b6deed986136cde15eeb7aea684f22fc8",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 5,
+        "recipient": "Families in Crisis",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 1000000
+      }
+    },
+    {
+      "id": "funding-line-6-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-6-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "1925752bea8f4b090f92a26d806a25d26de63941e6fd2e04df8b2827d52d91e1",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 6,
+        "recipient": "McMinnville Special Games",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 1250000
+      }
+    },
+    {
+      "id": "funding-line-7-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-7-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "c199ee61f6b21d2bf66de33d04a1978ce38869cdb7027321a1962c42c531ff53",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 7,
+        "recipient": "Pregnancy Care Center of McMinnville",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 500000
+      }
+    },
+    {
+      "id": "funding-line-8-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-8-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "5ef41c98c74ba01688d78b201d08641286c6354b93057dba0da5f1a6b85c4762",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 8,
+        "recipient": "McMinnville-Warren County Senior Citizens Center/Warren County C.A.R.E.S.",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 4500000
+      }
+    },
+    {
+      "id": "funding-line-9-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-9-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "878e0154576ad61e86478b08df41cf3b65fd930b97aa2f32044fdd5f9e62e152",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 9,
+        "recipient": "Warren County Home Delivery Meals",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 2500000
+      }
+    },
+    {
+      "id": "funding-line-10-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-10-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "2eafa0767746d33ba5453f5f876b8bba7cd6d454ac0e0e3419c4b1d027e23c63",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 10,
+        "recipient": "Magness Memorial Library",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 12000000
+      }
+    },
+    {
+      "id": "funding-line-11-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-11-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "a5304e4269be76d68f0132680fb4c486ab0e15d36213a1aa519d2b80e4594937",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 11,
+        "recipient": "Warren County A & L Fair",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 1716665
+      }
+    },
+    {
+      "id": "funding-line-12-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-12-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "d26cd5170faab6534404bd8156f432b89cb06149919e24dbcf4d196558141d47",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 12,
+        "recipient": "McMinnville-Warren County Chamber of Commerce",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 550000
+      }
+    },
+    {
+      "id": "funding-line-13-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-13-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "7241d30a042b5912bd8b1b274465c32135e9c956b237ceb032e6b2f33790eec9",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 13,
+        "recipient": "McMinnville-Warren County Chamber of Commerce",
+        "purpose": "An annual investment in the Chamber. The resolution gives no itemized use.",
+        "authorized_cents": 700000
+      }
+    },
+    {
+      "id": "funding-line-14-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-14-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "b4d243715d426f3bbc0b232ba178d6505b9b1839713b06d0d9863daf06ad74f3",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 14,
+        "recipient": "Warren County Emergency Communications District",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 23000000
+      }
+    },
+    {
+      "id": "funding-line-15-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-15-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "267677480759c660c1b9a9c9862308647a77936d37fe46f3f5d10d0677674d98",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 15,
+        "recipient": "Centertown Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-16-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-16-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "0f9656b53de84b16ba0db157789f80f2ea25b82132c8446fd59d9fae451223f4",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 16,
+        "recipient": "Collins River Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-17-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-17-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "78d053f7d54b83b67b32e6856a0119584d63436941650e16297fb71ae03f3eee",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 17,
+        "recipient": "Harrison Ferry Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-18-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-18-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "61c4783832c76ae3cd18dc8ce72083c1ca57b515fbe42c3adae321375728ede9",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 18,
+        "recipient": "Morrison Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-19-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-19-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "fb1f7c6fecc40658bda2c6b207b2811e59549ca93863028440635d82ba515fa2",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 19,
+        "recipient": "North Warren Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-20-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-20-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "f9f1acc095643e325ee7ecb398da097daf71a2e44452dbd673a2a35fa68b01df",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 20,
+        "recipient": "Rock Island/Campaign Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-21-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-21-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "f7b768f31e6853ee3612fde82788b4ac5bd1b3c0038533390d88c52b4cf3ea13",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 21,
+        "recipient": "Viola Volunteer Fire Department",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "funding-line-22-fy2027-0004",
+      "sequence": 4,
+      "task_id": "funding-line-22-fy2027",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "source_unavailable",
+      "summary": "The registered checks could not establish an answer. The coverage problem and another check are recorded.",
+      "registry_digest": "609ec7ae0e281313b774663d66ca38a4f17e3ef3d0358d49ae6e806b2229c9aa",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "county-finance",
+          "title": "County Finance · payment registers, disbursements and amended schedules",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-11T17:07:34Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        },
+        {
+          "source_id": "county-clerk",
+          "title": "County Clerk · recipient filing register and certified reports",
+          "url": "https://www.warrencountytn.gov/government/county_clerk/index.php",
+          "checked_at": "2026-12-11T17:07:35Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "5857b236341b07f152fccb069fa00b737af8746bacf7543c659a356e702b39c4",
+          "detail": "No eligible register or report link appeared in the office index. Records held offline or elsewhere remain unchecked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "county",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2027-06-30"
+        },
+        "section": 22,
+        "recipient": "Warren County Rescue Squad",
+        "purpose": "Health and general welfare. No specific expense is listed.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "city-funding-line-1-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-1-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "fab55a2b04f0f557382154f1f7b7e782b16a8a0efc1f1799ee5cee6f886c301f",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 1,
+        "recipient": "McMinnville–Warren County Chamber of Commerce",
+        "purpose": "Promote local natural resources and attractions to bring visitors to McMinnville and Warren County.",
+        "authorized_cents": 1200000
+      }
+    },
+    {
+      "id": "city-funding-line-2-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-2-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "41597301ce445da5877a46f37eddb045e23fa75b835c3eab706ce3d06ae0bede",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 2,
+        "recipient": "McMinnville–Warren County Chamber of Commerce",
+        "purpose": "Annual Chamber membership dues.",
+        "authorized_cents": 550000
+      }
+    },
+    {
+      "id": "city-funding-line-3-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-3-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "a60c93ef361c253e7c39dbf78d21ce35ce41c0268db0a2e911609b9a92b2b8b3",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 3,
+        "recipient": "Families In Crisis, Inc.",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 1000000
+      }
+    },
+    {
+      "id": "city-funding-line-4-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-4-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "84d951e3b48b1da133c36c5c2778583ba743e79083b7641cd493894397302dd4",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 4,
+        "recipient": "Magness Library",
+        "purpose": "Social improvement for city residents.",
+        "authorized_cents": 9000000
+      }
+    },
+    {
+      "id": "city-funding-line-5-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-5-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "c23beaa3dc841a14e186c131de9d704b39459304eac2c535bf0fb298b0981241",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 5,
+        "recipient": "Main Street McMinnville, Inc.",
+        "purpose": "Personnel supporting economic development and residents’ general welfare.",
+        "authorized_cents": 3500000
+      }
+    },
+    {
+      "id": "city-funding-line-6-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-6-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "59bae498a989bad0583d73d10fe16df7101c9e48ed7794bd835c9dd4203bc23b",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 6,
+        "recipient": "McMinnville–Warren County Senior Center, Inc.",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 3000000
+      }
+    },
+    {
+      "id": "city-funding-line-7-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-7-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "ce018e6b3e9f399e22fc319c8de40ae8ab54b573a95cd88cd61e4316aed8f71b",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 7,
+        "recipient": "Warren County Rescue Squad",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 742500
+      }
+    },
+    {
+      "id": "city-funding-line-8-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-8-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "ef17c962dc8b4e319b874a79c74246b59108a512bb715a589936e84c71c84519",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 8,
+        "recipient": "Upper Cumberland Development District",
+        "purpose": "Economic development in McMinnville.",
+        "authorized_cents": 427500
+      }
+    },
+    {
+      "id": "city-funding-line-9-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-9-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "97691c893c666f00b890f6e838ef161a8e86f4ec84cabbb3bb2f58f531fbde54",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 9,
+        "recipient": "Upper Cumberland Human Resources Agency",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 427500
+      }
+    },
+    {
+      "id": "city-funding-line-10-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-10-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "904010a278ff09ddfe4a3cb9c2f0e194e35d7bb72c8b36be04c90b910a95f03e",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 10,
+        "recipient": "Young Men United",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 1000000
+      }
+    },
+    {
+      "id": "city-funding-line-11-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-11-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "7de61b57f809247a3ec66c250422787c2c5bbd84ba6b96d3c6e33553970b4d91",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 11,
+        "recipient": "Black History Museum",
+        "purpose": "Economic development for city residents.",
+        "authorized_cents": 700000
+      }
+    },
+    {
+      "id": "city-funding-line-12-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-12-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "b8064643ff183169ea3c5630efc50f0d2e4eaa19e40309b30cd92d8c28ad3ba1",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated posting in the city's sending fund.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 12,
+        "recipient": "Tourism Development Board Hotel Motel Tax",
+        "purpose": "Tourism, economic development and general welfare.",
+        "authorized_cents": 20339500
+      }
+    },
+    {
+      "id": "city-funding-line-13-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-13-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "1c4f6d69b2d1ce562406dcad4c82238911e0d8ae1c93c801eb0be5b1343c46b6",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 13,
+        "recipient": "HOME – Homeless of McMinnville Effort",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 700000
+      }
+    },
+    {
+      "id": "city-funding-line-14-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-14-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "414fccd1ad79ce006ba82d93faaaaf17fb7484801534a88ac1b716df75fd164a",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 14,
+        "recipient": "Warren County Home Delivery Meals",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 1000000
+      }
+    },
+    {
+      "id": "city-funding-line-15-fy2026-0004",
+      "sequence": 4,
+      "task_id": "city-funding-line-15-fy2026",
+      "checked_at": "2026-12-11T17:07:33Z",
+      "owner": "Community funding records worker",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "97857a45fab2f9a26aff7abde5150fdacdcf5bbe46e18e65c312dcabe5bb8a44",
+      "consecutive_failures": 4,
+      "unresolved_checks": 4,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-13T17:07:33Z",
+      "sources": [
+        {
+          "source_id": "city-accounts",
+          "title": "McMinnville Finance · spending and financial reports",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-11T17:07:36Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "No eligible city financial report or register was located on this index. Itemized fiscal-year payments and reports may be held elsewhere."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:37Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-11T17:07:38Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "city-board",
+          "title": "McMinnville board packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-11T17:07:41Z",
+          "status": "limited",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "Some PDF pages have little extractable text. The scan needs a page-level visual or OCR review.",
+          "url_role": "parent_index"
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48832659184/attempts/1",
+      "event": "schedule",
+      "funding_scope": {
+        "next_record": "The dated payment register entry naming the payee, amount and funding line.",
+        "jurisdiction": "city",
+        "period": {
+          "start": "2025-07-01",
+          "end": "2026-06-30"
+        },
+        "section": 15,
+        "recipient": "Warren County Emergency Food Bank",
+        "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
+        "authorized_cents": 200000
+      }
     }
   ],
-  "as_of": "2026-12-11T16:26:25Z"
+  "as_of": "2026-12-11T17:07:33Z"
 }
