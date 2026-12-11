@@ -1,12 +1,74 @@
 {
   "schema_version": 1,
-  "trigger": "pending",
-  "status": "pending",
-  "first_scheduled": null,
-  "run_url": null,
-  "checked_at": null,
+  "checked_at": "2026-12-11T18:38:14Z",
   "next_due": "2026-12-11T18:47:00Z",
-  "members": [],
-  "sources": [],
-  "comparisons": {}
+  "trigger": "workflow_dispatch",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48849438288",
+  "attempt": 1,
+  "status": "ok",
+  "first_scheduled": null,
+  "sources": [
+    {
+      "label": "GovBot · Tennessee 115th General Assembly",
+      "url": "https://github.com/govbot-data/tn-115/tree/494120079dc092757ef99afdfbf57552239688f0",
+      "status": "ok",
+      "detail": "GA 115 snapshot dated 2026-12-10: 62 bills and resolutions, 0 vote records, 0 without named ballots. Same-chamber sponsor and voter labels are screened for each member. Primary-record review is required for attribution."
+    },
+    {
+      "label": "Open States roster · Paul Sherrell",
+      "url": "https://github.com/openstates/people/blob/172bf487e830bf17c488d255e6feee214d2f6489/data/tn/legislature/Paul-Sherrell-3c4af105-7b55-4c00-af88-af574ea05493.yml",
+      "status": "ok",
+      "detail": "The published roster matches Paul Sherrell to Tennessee House District 43. Tennessee roster revision dated 2026-10-29."
+    },
+    {
+      "label": "Open States roster · Janice Bowling",
+      "url": "https://github.com/openstates/people/blob/172bf487e830bf17c488d255e6feee214d2f6489/data/tn/legislature/Janice-Bowling-f48dc5f3-1c31-4654-a6be-1b9d20ecb3b2.yml",
+      "status": "ok",
+      "detail": "The published roster matches Janice Bowling to Tennessee Senate District 16. Tennessee roster revision dated 2026-10-29."
+    },
+    {
+      "label": "Open States roster · Paul Bailey",
+      "url": "https://github.com/openstates/people/blob/172bf487e830bf17c488d255e6feee214d2f6489/data/tn/legislature/Paul-Bailey-8e49fca4-e0d8-4273-adab-265632163d86.yml",
+      "status": "ok",
+      "detail": "The published roster matches Paul Bailey to Tennessee Senate District 15. Tennessee roster revision dated 2026-10-29."
+    }
+  ],
+  "members": [
+    {
+      "slug": "paul-sherrell",
+      "status": "ok",
+      "summary": "1 measures with a matching sponsor label; 0 with a matching voter label in this snapshot. For primary-record review: HB0017. First comparable snapshot. The published roster matches Paul Sherrell to Tennessee House District 43. First comparable snapshot.",
+      "measures": [
+        {
+          "bill": "HB0017",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0017&GA=115",
+          "kind": "sponsor_lead"
+        }
+      ]
+    },
+    {
+      "slug": "janice-bowling",
+      "status": "ok",
+      "summary": "0 measures with a matching sponsor label; 0 with a matching voter label in this snapshot. First comparable snapshot. The published roster matches Janice Bowling to Tennessee Senate District 16. First comparable snapshot.",
+      "measures": []
+    },
+    {
+      "slug": "paul-bailey",
+      "status": "ok",
+      "summary": "0 measures with a matching sponsor label; 0 with a matching voter label in this snapshot. First comparable snapshot. The published roster matches Paul Bailey to Tennessee Senate District 15. First comparable snapshot.",
+      "measures": []
+    }
+  ],
+  "comparisons": {
+    "activity": {
+      "paul-sherrell": "f4e35d0b801412c2247759ca3ae6fea0856a4a44ee7087c2b7807d4c130a1518",
+      "janice-bowling": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "paul-bailey": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "roster": {
+      "paul-sherrell": "0578844939b7b95d3e2c99ac79457fcca07375fd81d2e9a378cb685e2d5c750e",
+      "janice-bowling": "989398c5dc2f38dacc429a71ed7b17bdf7eedbef440bb1c8ed7c8b0dee569157",
+      "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
+    }
+  }
 }
