@@ -1,0 +1,54 @@
+name: Check Tennessee representatives
+on:
+  schedule:
+    - cron: '47 0,6,12,18 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: state-representative-monitor
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          ref: main
+      - name: Confirm standard public runner scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = false
+      - name: Read the public legislative sources
+        env:
+          MONITOR_CRON: ${{ github.event.schedule }}
+        run: python3 -B research/legislature_monitor.py --cloud research/legislature-monitor.json
+      - name: Save only the resident receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh auth setup-git
+          git config user.name 'Watchdog legislative monitor'
+          git config user.email 'watchdog@localhost'
+          git add -- research/legislature-monitor.json
+          git commit -m "Record state legislative check ${GITHUB_RUN_ID} attempt ${GITHUB_RUN_ATTEMPT}"
+          for attempt in 1 2 3; do
+            git fetch --quiet origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
+      - name: Report loss of activity coverage
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          receipt=json.loads(Path('research/legislature-monitor.json').read_text())
+          if receipt['sources'][0]['status'] == 'failed':
+              raise SystemExit('Activity source unavailable; the public receipt records the failure.')
+          PY

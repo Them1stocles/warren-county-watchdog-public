@@ -149,3 +149,5 @@ tn/legislature/people/paul-sherrell/index.html
 tn/legislature/seats/house-43/index.html
 tn/legislature/seats/senate-15/index.html
 tn/legislature/seats/senate-16/index.html
+assets/legislature-monitor.js
+research/legislature-monitor.json

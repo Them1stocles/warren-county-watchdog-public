@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "trigger": "pending",
+  "status": "pending",
+  "first_scheduled": null,
+  "run_url": null,
+  "checked_at": null,
+  "next_due": "2026-12-11T18:47:00Z",
+  "members": [],
+  "sources": [],
+  "comparisons": {}
+}

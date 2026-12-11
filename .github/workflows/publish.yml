@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Research checks", "County charity funding checks", "Review new government meetings", "Refresh request inbox"]
+    workflows: ["Research checks", "County charity funding checks", "Review new government meetings", "Refresh request inbox", "Check Tennessee representatives"]
     types: [completed]
     branches: [main]
 
@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.name == 'Review new government meetings'))
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.name == 'Review new government meetings' || github.event.workflow_run.name == 'Check Tennessee representatives'))
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
