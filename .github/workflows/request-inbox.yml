@@ -1,15 +1,25 @@
 name: Refresh request inbox
+run-name: ${{ github.event.schedule == '42 15 * * *' && 'Backup check · Refresh request inbox' || 'Refresh request inbox' }}
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 13 * * *'
+    - cron: '42 15 * * *'
 permissions: {}
 concurrency:
   group: watchdog-request-inbox
   cancel-in-progress: false
 jobs:
+  backup:
+    if: github.event.schedule == '42 15 * * *'
+    uses: ./.github/workflows/backup-gate.yml
+    with:
+      target: request-inbox.yml
+    permissions:
+      contents: read
   prepare:
-    if: github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main'
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) && (github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -58,6 +68,7 @@ jobs:
           printf 'status=%s\n' "$(cat "$RUNNER_TEMP/outreach.json")" >> "$GITHUB_OUTPUT"
   publish-status:
     needs: prepare
+    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
     runs-on: ubuntu-24.04
     permissions:
       contents: write

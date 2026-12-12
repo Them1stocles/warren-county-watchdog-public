@@ -1,8 +1,10 @@
 name: Check electricity prices
+run-name: ${{ github.event.schedule == '35 16 * * *' && 'Backup check · Check electricity prices' || 'Check electricity prices' }}
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 14 * * *'
+    - cron: '35 16 * * *'
 permissions:
   contents: read
   actions: read
@@ -10,7 +12,16 @@ concurrency:
   group: watchdog-electricity-check
   cancel-in-progress: false
 jobs:
+  backup:
+    if: github.event.schedule == '35 16 * * *'
+    uses: ./.github/workflows/backup-gate.yml
+    with:
+      target: electricity-review.yml
+    permissions:
+      contents: read
   collect-tariff:
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -31,6 +42,7 @@ jobs:
           retention-days: 30
   verify-tariff:
     needs: collect-tariff
+    if: ${{ !cancelled() && needs.collect-tariff.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -94,6 +106,8 @@ jobs:
           path: coverage.json
           retention-days: 90
   annual-sales:
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -103,6 +117,8 @@ jobs:
       - name: Recalculate the EIA annual residential sales figures
         run: python3 energy_desk/annual.py
   audit-costs:
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -116,6 +132,8 @@ jobs:
           fi
           python3 energy_desk/costs.py
   regional-generation:
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -125,6 +143,8 @@ jobs:
       - name: Recalculate the dated TVA-area nuclear share
         run: python3 energy_desk/generation.py
   board-records:
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 6
     steps:

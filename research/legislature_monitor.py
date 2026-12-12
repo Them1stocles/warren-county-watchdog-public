@@ -141,7 +141,7 @@ def main():
                 or os.environ.get("GITHUB_ACTIONS")!="true"):
             raise ValueError("Wrong runner context")
         trigger=os.environ["GITHUB_EVENT_NAME"]
-        if trigger not in ("schedule","workflow_dispatch") or (trigger=="schedule" and os.environ.get("MONITOR_CRON")!=SCHEDULE):
+        if trigger not in ("schedule","workflow_dispatch") or (trigger=="schedule" and os.environ.get("MONITOR_CRON") not in (SCHEDULE, "59 2,8,14,20 * * *")):
             raise ValueError("Wrong trigger")
     previous=json.loads(args.receipt.read_text()) if args.receipt.exists() else {}
     if trigger=="local" and previous.get("run_url"):

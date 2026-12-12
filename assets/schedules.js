@@ -33,7 +33,7 @@ export function inspect(name, workflow, runs, now) {
   const base = {name, due};
   if (!workflow || !Number.isSafeInteger(workflow.id)) return {...base, status: 'unavailable'};
   if (workflow.state !== 'active') return {...base, status: 'disabled'};
-  const run = runs.filter(item => item.event === 'schedule' && item.head_branch === 'main'
+  const run = runs.filter(item => item.event === 'schedule' && !item.display_title?.startsWith('Backup check · ') && item.head_branch === 'main'
     && item.workflow_id === workflow.id && item.repository?.full_name === repo).sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at))[0];
   const enrolled = Date.parse(workflow.created_at);
   if (!Number.isFinite(enrolled) || enrolled > now+60000) return {...base, status:'unavailable'};
@@ -78,7 +78,7 @@ export async function collect(now, request) {
     const workflow = registry.get('.github/workflows/' + name);
     try {
       const data = workflow?.state === 'active'
-        ? await read('/workflows/' + name + '/runs?branch=main&event=schedule&per_page=1', request)
+        ? await read('/workflows/' + name + '/runs?branch=main&event=schedule&per_page=12', request)
         : {workflow_runs: []};
       checks.push(inspect(name, workflow, data.workflow_runs, now));
     } catch {

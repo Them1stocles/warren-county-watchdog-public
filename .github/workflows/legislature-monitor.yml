@@ -1,15 +1,25 @@
 name: Check Tennessee representatives
+run-name: ${{ github.event.schedule == '59 2,8,14,20 * * *' && 'Backup check · Check Tennessee representatives' || 'Check Tennessee representatives' }}
 on:
   schedule:
     - cron: '47 0,6,12,18 * * *'
+    - cron: '59 2,8,14,20 * * *'
   workflow_dispatch:
 permissions: {}
 concurrency:
   group: state-representative-monitor
   cancel-in-progress: false
 jobs:
+  backup:
+    if: github.event.schedule == '59 2,8,14,20 * * *'
+    uses: ./.github/workflows/backup-gate.yml
+    with:
+      target: legislature-monitor.yml
+    permissions:
+      contents: read
   check:
-    if: github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main'
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) && (github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 6
     permissions:

@@ -1,12 +1,22 @@
 name: County charity funding checks
+run-name: ${{ github.event.schedule == '53 3,9,15,21 * * *' && 'Backup check · County charity funding checks' || 'County charity funding checks' }}
 on:
   workflow_dispatch:
   schedule:
     - cron: '37 1,7,13,19 * * *'
+    - cron: '53 3,9,15,21 * * *'
 permissions: {}
 jobs:
+  backup:
+    if: github.event.schedule == '53 3,9,15,21 * * *'
+    uses: ./.github/workflows/backup-gate.yml
+    with:
+      target: charity.yml
+    permissions:
+      contents: read
   check-charity-records:
-    if: github.ref == 'refs/heads/main'
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) && (github.ref == 'refs/heads/main') }}
     uses: ./.github/workflows/research.yml
     with:
       charity_desk: true

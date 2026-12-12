@@ -1,4 +1,5 @@
 name: Research checks
+run-name: ${{ github.event.schedule == '31 3,9,15,21 * * *' && 'Backup check · Research checks' || 'Research checks' }}
 on:
   workflow_call:
     inputs:
@@ -13,14 +14,23 @@ on:
         required: false
   schedule:
     - cron: '17 1,7,13,19 * * *'
+    - cron: '31 3,9,15,21 * * *'
 permissions:
   contents: read
 concurrency:
   group: public-research-log
   cancel-in-progress: false
 jobs:
+  backup:
+    if: github.event.schedule == '31 3,9,15,21 * * *'
+    uses: ./.github/workflows/backup-gate.yml
+    with:
+      target: research.yml
+    permissions:
+      contents: read
   research:
-    if: github.ref == 'refs/heads/main'
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) && (github.ref == 'refs/heads/main') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     outputs:
@@ -69,7 +79,7 @@ jobs:
       group: public-receipt-append
       cancel-in-progress: false
     needs: research
-    if: needs.research.outputs.changed == 'true'
+    if: ${{ !cancelled() && needs.research.result == 'success' && needs.research.outputs.changed == 'true' }}
     permissions:
       contents: write
     runs-on: ubuntu-24.04

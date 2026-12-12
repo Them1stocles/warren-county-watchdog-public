@@ -42,12 +42,12 @@
     unavailable: 'The last check could not verify a current rate. The dated example remains available.'
   };
   const base = 'https://api.github.com/repos/Them1stocles/warren-county-watchdog-public/actions/';
-  const listURL = base + 'workflows/electricity-review.yml/runs?branch=main&event=schedule&per_page=1';
+  const listURL = base + 'workflows/electricity-review.yml/runs?branch=main&event=schedule&per_page=12';
   try {
     const response = await fetch(listURL, {credentials:'omit', referrerPolicy:'no-referrer', signal:AbortSignal.timeout(6500)});
     if (!response.ok) throw Error('Run history unavailable');
     const data = await response.json();
-    const run = data.workflow_runs[0];
+    const run = data.workflow_runs.find(r => !r.display_title?.startsWith('Backup check · '));
     message.textContent = coverageText.unavailable;
     if (!run) {status.textContent = 'No electricity run is listed yet.'; return;}
     if (!Number.isSafeInteger(run.id) || !Number.isSafeInteger(run.run_attempt)) return;

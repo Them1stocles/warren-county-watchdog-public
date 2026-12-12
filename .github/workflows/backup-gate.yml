@@ -1,0 +1,32 @@
+name: Evaluate overdue work
+on:
+  workflow_call:
+    inputs:
+      target:
+        type: string
+        required: true
+    outputs:
+      allow:
+        value: ${{ jobs.eligibility.outputs.allow }}
+permissions: {}
+jobs:
+  eligibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    outputs:
+      allow: ${{ steps.decision.outputs.allow }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: research/backup_gate.py
+          sparse-checkout-cone-mode: false
+      - id: decision
+        env:
+          TARGET: ${{ inputs.target }}
+          BACKUP_CRON: ${{ github.event.schedule }}
+          PARENT_RUN: ${{ github.event.workflow_run.id }}
+          PARENT_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: python3 -B research/backup_gate.py "$TARGET"

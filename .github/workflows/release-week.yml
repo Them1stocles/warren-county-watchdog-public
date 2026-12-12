@@ -1,0 +1,43 @@
+name: Audit December release week
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Review new government meetings", "Check electricity prices"]
+    types: [completed]
+    branches: [main]
+permissions: {}
+concurrency:
+  group: release-week-read-only
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    if: >-
+      github.repository == 'Them1stocles/warren-county-watchdog-public' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.event == 'schedule' &&
+      !startsWith(github.event.workflow_run.display_title, 'Backup check · ') &&
+      (startsWith(github.event.workflow_run.created_at, '2026-12-1') ||
+      startsWith(github.event.workflow_run.created_at, '2026-12-20'))))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Assess the fixed 127 primary slots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B reliability/release_week.py . > "$RUNNER_TEMP/assessment.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: public-schedule-audit-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/assessment.json
+          retention-days: 30
+          if-no-files-found: error

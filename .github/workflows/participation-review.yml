@@ -33,8 +33,16 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  backup:
+    if: github.event_name == 'workflow_run' && startsWith(github.event.workflow_run.display_title, 'Backup check · ') && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main'
+    uses: ./.github/workflows/backup-gate.yml
+    with:
+      target: publish
+    permissions:
+      contents: read
   review-paths:
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main'))
+    needs: backup
+    if: ${{ !cancelled() && (needs.backup.result == 'skipped' || (needs.backup.result == 'success' && needs.backup.outputs.allow == 'true')) && (github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main'))) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:

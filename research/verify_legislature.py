@@ -26,7 +26,7 @@ def find_run(run_id=None):
         row=api(f'actions/runs/{run_id}')
         return [row] if row['workflow_id']==query['id'] else []
     records=api(f"actions/workflows/{query['id']}/runs?event=schedule&branch=main&per_page=100")
-    return sorted((r for r in records['workflow_runs'] if r['event']=='schedule' and r['run_attempt']==1),
+    return sorted((r for r in records['workflow_runs'] if r['event']=='schedule' and r['run_attempt']==1 and not r.get('display_title','').startswith('Backup check · ')),
                   key=lambda r:r['created_at'])
 
 
