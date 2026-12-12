@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T18:38:14Z",
-  "next_due": "2026-12-11T18:47:00Z",
-  "trigger": "workflow_dispatch",
-  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48849438288",
+  "checked_at": "2026-12-12T09:56:29Z",
+  "next_due": "2026-12-12T12:47:00Z",
+  "trigger": "schedule",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48960390447",
   "attempt": 1,
   "status": "ok",
-  "first_scheduled": null,
+  "first_scheduled": {
+    "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48960390447",
+    "checked_at": "2026-12-12T09:56:29Z",
+    "status": "ok"
+  },
   "sources": [
     {
       "label": "GovBot · Tennessee 115th General Assembly",
-      "url": "https://github.com/govbot-data/tn-115/tree/494120079dc092757ef99afdfbf57552239688f0",
+      "url": "https://github.com/govbot-data/tn-115/tree/0e5bed4f7320fc8145b598d53a48be0bc66af06b",
       "status": "ok",
-      "detail": "GA 115 snapshot dated 2026-12-10: 62 bills and resolutions, 0 vote records, 0 without named ballots. Same-chamber sponsor and voter labels are screened for each member. Primary-record review is required for attribution."
+      "detail": "GA 115 snapshot dated 2026-12-12: 65 bills and resolutions, 0 vote records, 0 without named ballots. Same-chamber sponsor and voter labels are screened for each member. Primary-record review is required for attribution."
     },
     {
       "label": "Open States roster · Paul Sherrell",
@@ -37,7 +41,7 @@
     {
       "slug": "paul-sherrell",
       "status": "ok",
-      "summary": "1 measures with a matching sponsor label; 0 with a matching voter label in this snapshot. For primary-record review: HB0017. First comparable snapshot. The published roster matches Paul Sherrell to Tennessee House District 43. First comparable snapshot.",
+      "summary": "Measures with a matching sponsor label: 1. Measures with a matching voter label: 0. For primary-record review: HB0017. Checked fields match the prior snapshot. The published roster matches Paul Sherrell to Tennessee House District 43. Checked fields match the prior snapshot.",
       "measures": [
         {
           "bill": "HB0017",
@@ -49,13 +53,13 @@
     {
       "slug": "janice-bowling",
       "status": "ok",
-      "summary": "0 measures with a matching sponsor label; 0 with a matching voter label in this snapshot. First comparable snapshot. The published roster matches Janice Bowling to Tennessee Senate District 16. First comparable snapshot.",
+      "summary": "Measures with a matching sponsor label: 0. Measures with a matching voter label: 0. Checked fields match the prior snapshot. The published roster matches Janice Bowling to Tennessee Senate District 16. Checked fields match the prior snapshot.",
       "measures": []
     },
     {
       "slug": "paul-bailey",
       "status": "ok",
-      "summary": "0 measures with a matching sponsor label; 0 with a matching voter label in this snapshot. First comparable snapshot. The published roster matches Paul Bailey to Tennessee Senate District 15. First comparable snapshot.",
+      "summary": "Measures with a matching sponsor label: 0. Measures with a matching voter label: 0. Checked fields match the prior snapshot. The published roster matches Paul Bailey to Tennessee Senate District 15. Checked fields match the prior snapshot.",
       "measures": []
     }
   ],
@@ -70,5 +74,6 @@
       "janice-bowling": "989398c5dc2f38dacc429a71ed7b17bdf7eedbef440bb1c8ed7c8b0dee569157",
       "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
     }
-  }
+  },
+  "started_at": "2026-12-12T09:56:27Z"
 }
