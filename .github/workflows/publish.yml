@@ -25,7 +25,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: https://them1stocles.github.io/warren-county-watchdog-public/
+      url: https://wcwatchdog.com/
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -37,10 +37,12 @@ jobs:
           set -eu
           mkdir -p _site
           while IFS= read -r file; do
-            [[ "$file" =~ ^[a-z0-9/-]+\.(html|js|css|json|png)$ && -f "$file" && ! -L "$file" ]]
+            [[ "$file" =~ ^[a-z0-9/-]+\.(html|js|css|json|png|xml)$ && -f "$file" && ! -L "$file" ]]
             cp --parents -- "$file" _site/
           done < site-files.txt
+          python3 -B research/receipt_guard.py _site
           python3 -B research/render_activity.py _site
+          python3 -B research/briefing.py _site
       - id: upload
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:

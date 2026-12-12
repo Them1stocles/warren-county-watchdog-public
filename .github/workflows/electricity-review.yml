@@ -17,6 +17,11 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
+      - name: Ensure the PDF reader is available for permitted editions
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
       - name: Read the tariff index and any permitted rate sheet
         run: python3 energy_desk/worker.py collect --out collection.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -51,13 +56,37 @@ jobs:
               break
             fi
           done < "$RUNNER_TEMP/energy-runs"
+      - name: Ensure the PDF reader is available for permitted editions
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
       - name: Independently read the sheet and compare the two passes
+        id: comparison
         run: |
           set -eu
           # A "rerun failed jobs" may use the successful collection from an earlier attempt.
           candidate=$(find collected -type f -name collection.json | sort -V | tail -n 1)
           test -n "$candidate"
           python3 energy_desk/worker.py verify --collector "$candidate" --previous previous/coverage.json --out coverage.json
+      - name: Tariff coverage · verified
+        if: always() && steps.comparison.outputs.coverage == 'verified'
+        run: echo 'verified'
+      - name: Tariff coverage · listing_only
+        if: always() && steps.comparison.outputs.coverage == 'listing_only'
+        run: echo 'listing_only'
+      - name: Tariff coverage · missing_listing
+        if: always() && steps.comparison.outputs.coverage == 'missing_listing'
+        run: echo 'missing_listing'
+      - name: Tariff coverage · stale
+        if: always() && steps.comparison.outputs.coverage == 'stale'
+        run: echo 'stale'
+      - name: Tariff coverage · disagreement
+        if: always() && steps.comparison.outputs.coverage == 'disagreement'
+        run: echo 'disagreement'
+      - name: Tariff coverage · unavailable
+        if: always() && steps.comparison.outputs.coverage == 'unavailable'
+        run: echo 'unavailable'
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always() && hashFiles('coverage.json') != ''
         with:

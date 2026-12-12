@@ -128,6 +128,10 @@ class CheckFailure(Exception):
         super().__init__(detail)
 
 
+class ImageOnlyPDF(CheckFailure):
+    """Text extraction succeeded but supplied no readable characters."""
+
+
 class OfficialRedirect(HTTPRedirectHandler):
     max_redirections = 4
 
@@ -145,6 +149,7 @@ class Fetcher:
         self.cache = {}
         self.last_finish = 0
         self.pdf_cache = {}
+        self.scan_cache = {}
 
     def get(self, url):
         if not official(url):
@@ -166,7 +171,11 @@ class Fetcher:
         return value
 
     def _download(self, url):
-        req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf,text/html;q=0.9"})
+        ext = Path(urlsplit(url).path.lower()).suffix
+        accept = {".docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                  ".xlsx":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                  ".csv":"text/csv", ".tsv":"text/tab-separated-values"}.get(ext, "application/pdf,text/html;q=0.9")
+        req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
         try:
             with self.opener.open(req, timeout=15) as res:
                 if str(res.status) != "200":
@@ -181,6 +190,7 @@ class Fetcher:
                     raise CheckFailure("unreadable", "The official server returned empty content.")
                 return body, res.headers.get_content_type(), res.geturl(), stamp(datetime.now(timezone.utc))
         except HTTPError as exc:
+            exc.close()
             if exc.code in (401, 403, 429):
                 raise CheckFailure("restricted", f"Official server returned HTTP {exc.code}; access or rate was limited.") from exc
             raise CheckFailure("http_error", f"Official server returned HTTP {exc.code}.") from exc
@@ -280,16 +290,22 @@ def pdf_pages(body, only_page=None):
             raise CheckFailure("unreadable", "PDF text extraction failed or exceeded the text allowance.")
         text = extracted.read().decode("utf-8", "replace")
     if not text.strip():
-        raise CheckFailure("unreadable", "No readable PDF text was available. An image or OCR check may be needed.")
+        raise ImageOnlyPDF("unreadable", "No readable PDF text was available. An image or OCR check may be needed.")
     pages = text.split("\f")
     return pages[:-1] if pages[-1] == "" else pages
 
 
-def reviewed_scan(body, page, terms):
-    """Read one explicitly assigned image page with the meeting collector's bounded OCR."""
+@lru_cache(maxsize=1)
+def meeting_reader():
     spec = importlib.util.spec_from_file_location("watchdog_meeting_ocr", ROOT.parent / "meeting/worker.py")
     reader = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(reader)
+    return reader
+
+
+def reviewed_scan(body, page, terms):
+    """Read one explicitly assigned image page with the meeting collector's bounded OCR."""
+    reader = meeting_reader()
     try:
         units, _ = reader.ocr_pages(body, page, 1)
     except reader.Failure as exc:
@@ -301,6 +317,30 @@ def reviewed_scan(body, page, terms):
                 status="candidate" if matched else "checked",
                 detail="OCR matched the registered terms. Verify the original image and the year and column."
                        if matched else "OCR read the assigned page. The required terms did not occur together.")
+
+
+def scan_lead(fetcher, body, row, source, evidence):
+    """Read up to two pages from at most two distinct scans in one worker pass."""
+    reader = meeting_reader()
+    cache = fetcher.scan_cache
+    key = row["sha256"]
+    if key not in cache:
+        if len(cache) >= 2:
+            raise CheckFailure("limited", "The scan needs OCR. This run used its two-document OCR allowance.")
+        try:
+            cache[key] = reader.ocr_pages(body, 1, 2)
+        except reader.Failure:
+            cache[key] = None
+    if not cache[key]:
+        raise CheckFailure("unreadable", "No readable PDF text was available and bounded OCR was unavailable.")
+    units, total = cache[key]
+    hits = [locator for locator, text in units if passage_matches(normalized(text), source, evidence)]
+    row.update(method="Bounded OCR of an image-only PDF", locator=f"First {len(units)} of {total} PDF pages",
+               status="limited", detail="OCR did not find a matching passage. Review the images and remaining pages.")
+    if hits:
+        row.update(status="candidate", locator=", ".join(hits),
+                   detail="OCR found a possible match. Verify the original image, amount and period.")
+        describe_match(row, evidence, source)
 
 
 def select_links(targets, sequence):
@@ -392,7 +432,17 @@ def passage_matches(passage, source, evidence):
     if source.get("charity_followup"):
         return charity_passage(passage, source, evidence)
     if not source.get("grant_followup"):
-        return all(normalized(t) in passage for t in source["terms"])
+        terms = [normalized(t) for t in source["terms"]]
+        if not all(t in passage for t in terms):
+            return False
+        # Compare visible evidence content, never publish snippets or personal details.
+        anchor = max(terms, key=len)
+        # Bound memory on repetitive or malicious content.
+        for position, hit in enumerate(re.finditer(re.escape(anchor), passage)):
+            if position == 32:
+                break
+            evidence["hashes"].add(digest(passage[max(0, hit.start()-240):hit.end()+240].encode()))
+        return True
     matched = False
     for terms in [source["terms"], *source.get("alternate_terms", [])]:
         terms = [normalized(t) for t in terms]
@@ -410,11 +460,12 @@ def passage_matches(passage, source, evidence):
 
 
 def describe_match(row, evidence, source):
+    if evidence["hashes"]:
+        row["passage_sha256"] = digest("".join(sorted(evidence["hashes"])).encode())
     if not evidence["signals"]:
         return
     signals = sorted(evidence["signals"])
     row["progress_signals"] = signals
-    row["passage_sha256"] = digest("".join(sorted(evidence["hashes"])).encode())
     if source.get("charity_followup"):
         row["detail"] = ("Possible charity record concerning " + ", ".join(signals) +
                          ". Verify the recipient, period and underlying transaction or filing before drawing conclusions.")
@@ -532,8 +583,17 @@ def check_source(fetcher, source, checked, registered, sequence):
                     rows.append(row)
                     continue
                 if row["sha256"] not in fetcher.pdf_cache:
-                    fetcher.pdf_cache[row["sha256"]] = pdf_pages(body)
+                    try:
+                        fetcher.pdf_cache[row["sha256"]] = pdf_pages(body)
+                    except ImageOnlyPDF:
+                        if not hasattr(fetcher, "scan_cache"):
+                            raise
+                        fetcher.pdf_cache[row["sha256"]] = None
                 pages = fetcher.pdf_cache[row["sha256"]]
+                if pages is None:
+                    scan_lead(fetcher, body, row, source, evidence)
+                    rows.append(row)
+                    continue
                 normalized_pages = [normalized(page) for page in pages]
                 matched = [i for i, page in enumerate(normalized_pages, 1) if passage_matches(page, source, evidence)]
                 scope = "PDF pages 1–" + str(len(pages)) if len(pages) != 1 else "PDF page 1"
@@ -621,7 +681,7 @@ def check_source(fetcher, source, checked, registered, sequence):
                         row.update(status="limited", detail=source["index_gap"])
                     else:
                         row.update(status="limited",detail="The search interface needs an interactive results check. Reading its landing page did not search the audit catalog.")
-                elif source.get("grant_followup") and source.get("link_terms") and not targets and not linked:
+                elif (source.get("grant_followup") or source["url"] in ALTERNATE_INDEXES) and source.get("link_terms") and not targets and not linked:
                     row.update(status="limited", detail="The index returned no eligible linked records in this search. The underlying documents were not checked.")
                 elif linked or not source.get("link_terms"):
                     text = normalized(" ".join(index.text))
@@ -644,7 +704,17 @@ def check_source(fetcher, source, checked, registered, sequence):
 def discoverable_public_url(url):
     """Conservative safe filenames for procedure records; editor approval releases other URLs."""
     parts = urlsplit(url)
-    filename = unquote(parts.path.rsplit("/", 1)[-1]).lower()
+    filename = unquote(parts.path.rsplit("/", 1)[-1])
+    # Keep surprising characters, standalone identifiers, phone numbers, and
+    # paths masquerading as metadata out of the public link projection.
+    if not official(url) or not re.fullmatch(r"[A-Za-z0-9 _-]{1,105}\.[Pp][Dd][Ff]",filename):
+        return None
+    filename = filename.lower()
+    numbers = re.findall(r"[0-9]+",filename)
+    if any(len(n)>4 for n in numbers) or sum(map(len,numbers))>8:
+        return None
+    if not re.search(r"[a-z]",filename[:-4]):
+        return None
     words = re.findall(r"[a-z]+", filename)
     public_words = {"fy","fye","year","monthly","month","end","ended","meeting","meetings","board","mayor",
                     "and","of","the","aldermen","boma","council","city","mcminnville","tennessee",
@@ -755,13 +825,17 @@ def editorial_event(task, before, history, revision, now):
             if event["decision_digest"] != fingerprint:
                 raise ValueError("Existing editorial decisions are immutable; issue a new decision")
             return None
+    if set(decision) != {"id", "action", "expected_sequence", "reviewed_at", "reason", "evidence"}:
+        raise ValueError("Unexpected editorial decision fields")
+    if type(decision.get("expected_sequence")) is not int:
+        raise ValueError("Invalid editorial sequence")
     sequence = before["sequence"] if before else 0
     closed = bool(before and before["status"] == "editor_closed")
     expected = "reopen" if closed else "close"
     if decision.get("action") != expected or decision.get("expected_sequence") != sequence:
         raise ValueError("Stale or invalid editorial transition")
     reference = decision.get("evidence")
-    if not isinstance(reference,dict):
+    if not isinstance(reference,dict) or set(reference) != {"url","locator","sha256"}:
         raise ValueError("Evidence required for an editorial disposition")
     citation = next((e for e in task.get("evidence",[])
                      if all(reference.get(k) and e.get(k) == reference[k] for k in ("url","locator","sha256"))), None)
@@ -772,7 +846,8 @@ def editorial_event(task, before, history, revision, now):
     if not isinstance(reason,str) or not 8 <= len(reason.strip()) <= 1200:
         raise ValueError("Editor must give a public reason")
     reviewed = datetime.fromisoformat(decision["reviewed_at"].replace("Z","+00:00"))
-    if reviewed.tzinfo is None or reviewed > now:
+    if (reviewed.tzinfo is None or reviewed > now or
+            (before and reviewed < datetime.fromisoformat(before["checked_at"].replace("Z","+00:00")))):
         raise ValueError("Invalid editorial review timestamp")
     entry = {"id": f"{task['id']}-{sequence+1:04d}", "sequence":sequence+1, "task_id":task["id"],
              "checked_at":stamp(now), "reviewed_at":stamp(reviewed), "owner":"Watchdog editor",
@@ -780,10 +855,117 @@ def editorial_event(task, before, history, revision, now):
              "summary":reason.strip(), "status":"editor_reopened" if closed else "editor_closed",
              "request_status":"not_sent","next_due":stamp(now) if closed else None,
              "sources":[{"source_id":"editor-evidence","title":citation["title"],"url":citation["url"],
-                         "locator":citation["locator"],"checked_at":citation.get("date",stamp(reviewed)),
+                         "locator":citation["locator"],"checked_at":stamp(reviewed),
                          "status":"editor_citation","method":"Editor-verified record cited in the disposition",
                          "sha256":citation["sha256"],"detail":citation["observation"]}]}
     return entry
+
+
+CITY_BOARD = "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php"
+CITY_COMMITTEES = "https://www.mcminnvilletn.gov/city_government/agendas___minutes/agendas_and_minutes.php"
+CITY_REPORTS = "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php"
+COUNTY_FINANCE = "https://www.warrencountytn.gov/departments/finance_department/index.php"
+COUNTY_COMMISSION = "https://www.warrencountytn.gov/government/county_commission/index.php"
+# Only reviewed indexes for the same government. Never follow a suggested source
+# from downloaded prose, a search hit or a resident submission.
+ALTERNATE_INDEXES = {
+    CITY_BOARD: (CITY_COMMITTEES, "McMinnville committee agendas, packets and minutes"),
+    CITY_COMMITTEES: (CITY_BOARD, "McMinnville Board of Mayor and Aldermen records"),
+    CITY_REPORTS: (CITY_BOARD, "McMinnville board financial exhibits"),
+    COUNTY_FINANCE: (COUNTY_COMMISSION, "Warren County Commission financial exhibits"),
+    COUNTY_COMMISSION: (COUNTY_FINANCE, "Warren County Finance reports"),
+}
+FISCAL_LINKS = ("ledger", "disbursement", "expenditure", "check register", "accounts payable",
+                "payment", "vendor", "reconciliation", "annual report", "appropriation")
+MEETING_LINKS = ("minutes", "packet", "exhibit", "resolution", "amendment", "committee")
+
+
+def research_scope(task, prior_checks):
+    """Expand discovery without relaxing the passage, payee or date requirements."""
+    sources = []
+    indexes = {source["url"] for source in task["sources"]}
+    if not prior_checks:
+        return task["sources"], "registered"
+    alternate = None
+    for original in task["sources"]:
+        source = original
+        url = original["url"]
+        if original.get("link_terms"):
+            additions = FISCAL_LINKS if url in (CITY_REPORTS, COUNTY_FINANCE) else MEETING_LINKS
+            # Only discover links by these identifiers. Keep the original, stricter
+            # terms for deciding whether the linked evidence matches the case.
+            identifiers = [t for t in original["terms"] if len(t) >= 5 and not t.isnumeric()]
+            terms = list(dict.fromkeys([*original["link_terms"], *identifiers, *additions]))
+            source = dict(original, link_terms=terms)
+            if prior_checks >= 2 and alternate is None and url in ALTERNATE_INDEXES:
+                other, title = ALTERNATE_INDEXES[url]
+                if other not in indexes:
+                    # These parameters belong only to the original index.
+                    alternate = {key: value for key, value in source.items()
+                                 if key not in {"locator", "reviewed_sha256", "index_gap", "dynamic_index"}}
+                    alternate.update(id="alternative-index", title=title, url=other,
+                                     link_terms=list(dict.fromkeys([*terms, *MEETING_LINKS, *FISCAL_LINKS])))
+        sources.append(source)
+    if alternate:
+        sources.append(alternate)
+        return sources, "alternate_index"
+    return sources, "expanded" if sources != task["sources"] else "registered"
+
+
+def candidate_key(row):
+    # An official cache timestamp may change without altering a record.
+    return (row["url"].split("?t=", 1)[0], row.get("passage_sha256") or row["sha256"],
+            row["locator"])
+
+
+def review_closed_tasks(registry, ledger, now, fetcher):
+    """Append separate follow-up receipts. Only an editor can change the disposition."""
+    prior = ledger.get("post_close_reviews", [])
+    checks = list(prior)
+    latest = {a["task_id"]: a for a in ledger["attempts"]}
+    registered = {s["url"].split("#", 1)[0] for t in registry["tasks"] for s in t["sources"]}
+    for task in registry["tasks"]:
+        closed = latest.get(task["id"])
+        if not closed or closed["status"] != "editor_closed":
+            continue
+        history = [r for r in prior if r["closure_id"] == closed["id"]]
+        due = history[-1]["next_due"] if history else stamp(
+            datetime.fromisoformat(closed["checked_at"].replace("Z", "+00:00")) + timedelta(days=14))
+        if due > stamp(now):
+            continue
+        sources, stage = research_scope(task, 2)
+        rows = [row for source in sources for row in check_source(
+            fetcher, source, stamp(now), registered, len(history) + 1)]
+        seen = {candidate_key(row) for attempt in ledger["attempts"] + history
+                if attempt["task_id"] == task["id"] for row in attempt["sources"]
+                if row["status"] == "candidate"}
+        # One exhibit can include multiple decisions. A new page in the same PDF
+        # deserves review, while a previously cited page alone is not new evidence.
+        signed_off = {(row["sha256"], row.get("locator")) for row in closed["sources"]}
+        fresh = any(row["status"] == "candidate" and candidate_key(row) not in seen
+                    and (row["sha256"],row.get("locator")) not in signed_off for row in rows)
+        limited = any(row["status"] in FAILURES for row in rows)
+        checks.append({"task_id": task["id"], "closure_id": closed["id"], "checked_at": stamp(now),
+                       "search_stage": stage, "sources": rows, "new_candidate": fresh,
+                       "coverage_limited": limited, "next_due": stamp(now + timedelta(days=3 if limited else 14)),
+                       **execution_context()})
+    if len(checks) > len(prior):
+        ledger["post_close_reviews"] = checks
+        ledger["as_of"] = stamp(now)
+
+
+def next_action(unresolved, candidates, deferred):
+    if deferred:
+        return "Retry the deferred sources before evaluating coverage."
+    if candidates:
+        return "Compare the matching passage with the original record and check contrary evidence."
+    if unresolved >= 4:
+        return "Escalate the persistent gap for independent review and check the request ledger."
+    if unresolved >= 3:
+        return "Review the custodian and proposed records request. Check for earlier replies."
+    if unresolved >= 2:
+        return "Check an alternate official index where available and review the evidence gap."
+    return "Expand document discovery on the next check while retaining the evidence standard."
 
 
 def run(registry, previous, now, fetcher):
@@ -814,17 +996,19 @@ def run(registry, previous, now, fetcher):
         if before and before["registry_digest"] == revision and before["next_due"] > stamp(now):
             continue
         sequence = (before["sequence"] + 1) if before else 1
+        previous_unresolved = before.get("unresolved_checks", 0) if before and before["registry_digest"] == revision else 0
+        sources, stage = research_scope(task, previous_unresolved)
         rows = []
-        for source in task["sources"]:
+        for source in sources:
             rows.extend(check_source(fetcher, source, stamp(now), registered, sequence))
-        if any(s.get("grant_followup") or s.get("charity_followup") or s.get("reviewed_timeline_sha256") for s in task["sources"]):
+        if before:
             # Do not report the same source version and passage as a new lead on every tick.
-            seen = {(s["source_id"], s["url"], s.get("passage_sha256", s["sha256"]), s["locator"])
+            seen = {candidate_key(s)
                     for attempt in ledger["attempts"] if attempt["task_id"] == task["id"]
                     and attempt["registry_digest"] == revision
                     for s in attempt["sources"] if s["status"] == "candidate"}
             for row in rows:
-                identity = (row["source_id"], row["url"], row.get("passage_sha256", row["sha256"]), row["locator"])
+                identity = candidate_key(row)
                 if row["status"] == "candidate" and identity in seen:
                     row.update(previously_flagged=True, detail="This project passage was previously flagged for review. Its checked text is unchanged.")
         candidates = sum(r["status"] == "candidate" for r in rows)
@@ -858,13 +1042,18 @@ def run(registry, previous, now, fetcher):
         next_due = stamp(now + delay)
         if task.get("review_at") and stamp(now) < task["review_at"] < next_due:
             next_due = task["review_at"]
-        previous_unresolved = before.get("unresolved_checks", 0) if before and before["registry_digest"] == revision else 0
         count_unresolved = previous_unresolved + int(any(row["status"] != "deferred" for row in rows))
+        repeated = candidates and all(r.get("previously_flagged") for r in rows if r["status"] == "candidate")
+        escalate = repeated and count_unresolved >= 3
+        action = next_action(count_unresolved, candidates, deferred)
+        if escalate:
+            action += " Review the request draft for missing stages and check for earlier replies."
         ledger["attempts"].append({
             "id": f"{task['id']}-{sequence:04d}", "sequence": sequence, "task_id": task["id"],
             "checked_at":stamp(now),"owner":task["owner"],"status":state,"summary":summary,
             "registry_digest": revision,"consecutive_failures":failures,"unresolved_checks":count_unresolved,
-            "request_status":"private_draft_suggested" if count_unresolved >= 2 and not candidates else "not_sent",
+            "search_stage": stage, "next_action": action, "discovery_version": 2,
+            "request_status":"private_draft_suggested" if (count_unresolved >= 2 and not candidates) or escalate else "not_sent",
             "next_due":next_due,"sources":rows,"extractor_version":EXTRACTOR_VERSION,**execution_context(),
             **({"funding_scope": task["funding_scope"]} if task.get("funding_scope") else {}),
             **({"deferred_since": (before or {}).get("deferred_since") or stamp(now)} if deferred else {})
@@ -991,7 +1180,9 @@ def main():
             parser.error("Unknown research task")
         registry = dict(registry, tasks=selected)
     now = datetime.now(timezone.utc)
-    result = run(registry, previous, now, Fetcher())
+    fetcher = Fetcher()
+    result = run(registry, previous, now, fetcher)
+    review_closed_tasks(registry, result, now, fetcher)
     if args.funding_lines:
         verify_funding_coverage(cases, result, stamp(now))
     if result != previous:

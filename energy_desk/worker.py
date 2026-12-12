@@ -7,6 +7,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 from html.parser import HTMLParser
@@ -66,12 +67,19 @@ class Links(HTMLParser):
         if tag == "a":
             value = dict(attrs).get("href")
             if value:
-                self.urls.append(urljoin(CONFIG["index"], value))
+                try:
+                    self.urls.append(urljoin(CONFIG["index"], value))
+                except ValueError:
+                    # A malformed unrelated link cannot hide a legitimate rate sheet.
+                    return
 
 
 def sheet_link(html, today):
+    text = html.decode("utf-8", errors="replace")
+    if re.search(r"<title[^>]*>\s*(?:just a moment|access denied|verify you are human|attention required)", text, re.I):
+        raise ReadLimit("index_access_restricted")
     parser = Links()
-    parser.feed(html.decode("utf-8", errors="replace"))
+    parser.feed(text)
     periods = {}
     for url in parser.urls:
         if not allowed(url) or not TARIFF_PATH.fullmatch(urlsplit(url).path):
@@ -139,30 +147,77 @@ def sha(body):
     return hashlib.sha256(body).hexdigest()
 
 
-def observe(mode, now, reader=fetch):
+def access_policy(body):
+    text = body.decode("utf-8-sig", errors="replace")
+    if not re.search(r"(?im)^\s*user-agent\s*:", text):
+        raise ReadLimit("access_policy_unrecognized")
+    if re.search(r"(?i)<(?:!doctype|html|title|body)\b", text):
+        raise ReadLimit("access_policy_unrecognized")
+    policy = RobotFileParser()
+    policy.parse(text.splitlines())
+    return policy
+
+
+def request_delay(policy):
+    delay = policy.crawl_delay(AGENT) or 0
+    rate = policy.request_rate(AGENT)
+    if rate:
+        if rate.requests <= 0:
+            raise ReadLimit("access_rate_too_low")
+        delay = max(delay, rate.seconds / rate.requests)
+    if delay > 12:
+        raise ReadLimit("access_rate_too_low")
+    return delay
+
+
+def read_listing(reader, today, receipt, delay, sleep):
+    """Repeat a missing link or transient server response once. Never guess a PDF."""
+    attempts = receipt["listing_attempts"] = []
+    for attempt in (1, 2):
+        observation = {"attempt": attempt}
+        attempts.append(observation)
+        try:
+            html = reader(CONFIG["index"])
+            observation["sha256"] = receipt["index_sha256"] = sha(html)
+            observation["bytes"] = len(html)
+            listing = sheet_link(html, today)
+            observation["result"] = "dated_link_found"
+            return listing
+        except ReadLimit as exc:
+            reason = observation["result"] = str(exc)
+            if attempt == 2 or reason not in {
+                "dated_rate_link_missing", "source_unavailable", "http_502", "http_503", "http_504"
+            }:
+                raise
+            sleep(max(8, delay))
+
+
+def observe(mode, now, reader=fetch, sleep=time.sleep):
     today = now.astimezone(ZoneInfo("America/Chicago")).date()
     receipt = {"checked_at":now.isoformat(), "index":CONFIG["index"], "mode":mode,
                "event":os.getenv("GITHUB_EVENT_NAME", "local"), "run_id":os.getenv("GITHUB_RUN_ID"),
                "attempt":os.getenv("GITHUB_RUN_ATTEMPT")}
     try:
-        policy = RobotFileParser()
         try:
             policy_body = reader(CONFIG["robots"])
-            policy.parse(policy_body.decode("utf-8", errors="replace").splitlines())
             receipt["robots_sha256"] = sha(policy_body)
+            policy = access_policy(policy_body)
         except ReadLimit as exc:
             if str(exc) != "http_404":
                 raise
-            policy.parse([])
+            policy = access_policy(b"User-agent: *\nAllow: /")
         if not policy.can_fetch(AGENT, CONFIG["index"]):
             raise ReadLimit("index_access_restricted")
-        index = reader(CONFIG["index"])
-        receipt["index_sha256"] = sha(index)
-        url, period = sheet_link(index, today)
+        delay = request_delay(policy)
+        if delay:
+            sleep(delay)
+        url, period = read_listing(reader, today, receipt, delay, sleep)
         receipt.update(sheet=url, listed_month=period.isoformat()[:7],
                        listing_current_month=(period.year,period.month)==(today.year,today.month))
         if not policy.can_fetch(AGENT, url):
             raise ReadLimit("document_access_restricted")
+        if delay:
+            sleep(delay)
         pdf = reader(url)
         receipt["document_sha256"] = sha(pdf)
         terms = pdf_terms(pdf, mode)
@@ -204,10 +259,30 @@ def compare(collector, verifier, previous, now):
         result.update(status="verified",last_verified_terms=terms,last_verified_at=verifier["checked_at"],
                       rate_change="first_verified" if not prior_terms else
                       ("rates_changed" if different_prices else "rates_unchanged"))
+    if result["status"] == "verified":
+        result["next_step"] = "Compare the next published edition and refer changes to an editor."
+    elif result["status"] == "needs_review":
+        result["next_step"] = "Resolve the disagreement between readers before updating any figures."
     if same_listing and verifier.get("listing_current_month") is False:
         result["freshness"] = "current_month_sheet_unavailable"
         result["next_step"] = "Find a rate sheet whose printed effective date applies this month. Recheck the index at the next scheduled pass."
     return result
+
+
+def coverage_label(report):
+    """Only these constants may cross into the GitHub job output."""
+    if report.get("freshness"):
+        return "stale"
+    if report["status"] == "verified":
+        return "verified"
+    if report["status"] == "needs_review":
+        return "disagreement"
+    reason = report["verifier"].get("reason")
+    if reason == "document_access_restricted":
+        return "listing_only"
+    if reason == "dated_rate_link_missing":
+        return "missing_listing"
+    return "unavailable"
 
 
 def print_summary(report, out):
@@ -243,6 +318,9 @@ def main():
         previous = json.loads(args.previous.read_text()) if args.previous and args.previous.is_file() else {}
         data = compare(json.loads(args.collector.read_text()),observe("raw",now),previous,now)
         print_summary(data,sys.stdout)
+        if os.getenv("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                print("coverage=" + coverage_label(data), file=out)
         if os.getenv("GITHUB_STEP_SUMMARY"):
             with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
                 print_summary(data,f)

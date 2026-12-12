@@ -35,6 +35,7 @@ jobs:
           gh auth setup-git
           git config user.name 'Watchdog legislative monitor'
           git config user.email 'watchdog@localhost'
+          python3 -B research/receipt_guard.py .
           git add -- research/legislature-monitor.json
           git commit -m "Record state legislative check ${GITHUB_RUN_ID} attempt ${GITHUB_RUN_ATTEMPT}"
           for attempt in 1 2 3; do

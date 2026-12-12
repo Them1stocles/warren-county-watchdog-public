@@ -141,6 +141,7 @@ function renderTask(task, attempts, logAvailable) {
   const due = latest ? latest.next_due : task.review_at;
   if (due) metadata.append(caption('Next check due', time(due, true)));
   block.append(metadata);
+  if (latest?.next_action) block.append(element('h4','Next step'),element('p',latest.next_action));
   if (latest?.summary) block.append(element('h4','Latest search result'),element('p',latest.summary));
   if (task.evidence?.length) {
     block.append(element('h4','What the records establish'),element('p',task.evidence[0].observation));
@@ -245,6 +246,7 @@ async function display() {
   const attempts = logAvailable ? log.value.attempts : [];
   const taskList = document.getElementById('task-list');
   const calendar = document.getElementById('calendar');
+  taskList.replaceChildren();
   const due = [];
   let closed = 0;
   for (const task of tasks) {

@@ -5,19 +5,19 @@ import json
 import os
 import re
 import subprocess
+import time
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, build_opener
-from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
 try:
-    from .worker import AGENT, CONFIG, NoRedirect, ReadLimit
+    from .worker import AGENT, CONFIG, NoRedirect, ReadLimit, access_policy, request_delay
 except ImportError:
-    from worker import AGENT, CONFIG, NoRedirect, ReadLimit
+    from worker import AGENT, CONFIG, NoRedirect, ReadLimit, access_policy, request_delay
 
 BASE = "https://www.mesystem.net"
 BOARD = BASE + "/about-us/board/"
@@ -147,6 +147,8 @@ def run(now, previous=None, reader=fetch):
     def read(url):
         if not policy.can_fetch(AGENT,url):
             raise ReadLimit("document_access_restricted")
+        if delay:
+            time.sleep(delay)
         return reader(url)
     def emit(kind,url,locator,**fields):
         record={"kind":kind,"url":url,"locator":locator,**fields}
@@ -161,13 +163,13 @@ def run(now, previous=None, reader=fetch):
         report["current_keys"][key]=token
         report["records"].append(record)
     old=previous.get("current_keys",{})
-    policy=RobotFileParser()
     try:
         try: raw=reader(ROBOTS)
         except ReadLimit as exc:
             if str(exc)!="http_404": raise
-            raw=b""
-        policy.parse(raw.decode("utf-8",errors="replace").splitlines())
+            raw=b"User-agent: *\nAllow: /"
+        policy = access_policy(raw)
+        delay = request_delay(policy)
     except ReadLimit as exc:
         report["checks"].append({"url":ROBOTS,"status":str(exc)})
         return report

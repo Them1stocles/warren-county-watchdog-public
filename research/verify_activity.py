@@ -6,7 +6,7 @@ import time
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 
-PUBLIC = "https://them1stocles.github.io/warren-county-watchdog-public/"
+PUBLIC = "https://wcwatchdog.com/"
 API = "https://api.github.com/repos/Them1stocles/warren-county-watchdog-public/actions/runs/"
 
 

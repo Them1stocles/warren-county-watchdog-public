@@ -1250,7 +1250,9 @@ def relate_published(st, public_cases, public_tasks, checked):
 
 
 def ocr_pages(data, first, limit):
-    if not shutil.which("tesseract") or not shutil.which("pdftoppm"):
+    vision = (sys.platform == "darwin" and not shutil.which("tesseract")
+              and Path("/usr/bin/swift").is_file() and (ROOT/"vision.swift").is_file())
+    if (not vision and not shutil.which("tesseract")) or not shutil.which("pdftoppm"):
         raise Failure("needs_ocr")
     if limit < 1:
         raise Failure("ocr_budget")
@@ -1300,8 +1302,11 @@ def ocr_pages(data, first, limit):
                 12,
             )
             recognized = run(
+                ["/usr/bin/swift", str(ROOT/"vision.swift"), str(out)+".png"] if vision else
                 ["tesseract", str(out) + ".png", "stdout", "-l", "eng"], 15
             )
+            if not recognized.strip():
+                raise Failure("ocr_unavailable")
             if len(recognized) > 512000:
                 raise Failure("ocr_size_limit")
             units.append(
