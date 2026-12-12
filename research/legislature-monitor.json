@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T09:56:29Z",
-  "next_due": "2026-12-12T12:47:00Z",
-  "trigger": "schedule",
-  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48960390447",
+  "checked_at": "2026-12-12T21:16:29Z",
+  "next_due": "2026-12-13T00:47:00Z",
+  "trigger": "workflow_dispatch",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/49027271772",
   "attempt": 1,
   "status": "ok",
   "first_scheduled": {
@@ -14,7 +14,7 @@
   "sources": [
     {
       "label": "GovBot · Tennessee 115th General Assembly",
-      "url": "https://github.com/govbot-data/tn-115/tree/0e5bed4f7320fc8145b598d53a48be0bc66af06b",
+      "url": "https://github.com/govbot-data/tn-115/tree/0a9e56273c58f09939357a0a31a296c3ed861def",
       "status": "ok",
       "detail": "GA 115 snapshot dated 2026-12-12: 65 bills and resolutions, 0 vote records, 0 without named ballots. Same-chamber sponsor and voter labels are screened for each member. Primary-record review is required for attribution."
     },
@@ -75,5 +75,5 @@
       "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
     }
   },
-  "started_at": "2026-12-12T09:56:27Z"
+  "started_at": "2026-12-12T21:16:27Z"
 }
