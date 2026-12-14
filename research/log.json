@@ -65052,7 +65052,98 @@
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/49192171741/attempts/1",
       "event": "workflow_dispatch"
+    },
+    {
+      "id": "engine-award-0006",
+      "sequence": 6,
+      "task_id": "engine-award",
+      "checked_at": "2026-12-14T13:41:28Z",
+      "owner": "Procurement records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "99ec70d3f1d229cfe1b1aaec781da01d99345cd7d00fee86c124473b97b73621",
+      "consecutive_failures": 2,
+      "unresolved_checks": 6,
+      "search_stage": "alternate_index",
+      "next_action": "Escalate the persistent gap for independent review and check the request ledger.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-15T01:41:28Z",
+      "sources": [
+        {
+          "source_id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-14T13:41:28Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-14T13:41:29Z",
+          "status": "checked",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board and committee minutes and packets",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-14T13:41:29Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "finance-reports",
+          "title": "City Finance · monthly reports and attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-14T13:41:30Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c2d27b51d68da5c0d81beb264ef9bb801fad44e720cb19cb8a6de6eaf8ac867e",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "finance-reports",
+          "title": "City Finance · monthly reports and attachments",
+          "url": "https://www.mcminnvilletn.gov/departments/administration/finance/reports.php",
+          "checked_at": "2026-12-14T13:41:31Z",
+          "status": "limited",
+          "locator": "First 2 of 4 PDF pages",
+          "method": "Bounded OCR of an image-only PDF",
+          "sha256": "c1daeabb8cacd57c4465aa57b337582b641294371cb09c7423f1c819c9d3d8d7",
+          "detail": "OCR did not find a matching passage. Review the images and remaining pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "McMinnville committee agendas, packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/agendas_and_minutes.php",
+          "checked_at": "2026-12-14T13:41:33Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "488a0a9488ba93e3ee667583b33c209c4fd43b4c4956847824a746da3ebc8bc9",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/49299659162/attempts/1",
+      "event": "workflow_dispatch"
     }
   ],
-  "as_of": "2026-12-14T01:31:17Z"
+  "as_of": "2026-12-14T13:41:28Z"
 }
