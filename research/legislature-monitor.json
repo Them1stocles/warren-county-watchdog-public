@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T19:00:52Z",
+  "checked_at": "2026-12-17T22:30:29Z",
   "next_due": "2026-12-18T00:47:00Z",
-  "trigger": "workflow_dispatch",
-  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/50132836587",
+  "trigger": "schedule",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/50173424742",
   "attempt": 1,
   "status": "ok",
   "first_scheduled": {
@@ -75,5 +75,5 @@
       "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
     }
   },
-  "started_at": "2026-12-17T19:00:49Z"
+  "started_at": "2026-12-17T22:30:27Z"
 }
