@@ -97722,7 +97722,211 @@
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/50372059386/attempts/1",
       "event": "workflow_dispatch"
+    },
+    {
+      "id": "grant-brownfield-redevelopment-0007",
+      "sequence": 7,
+      "task_id": "grant-brownfield-redevelopment",
+      "checked_at": "2026-12-18T22:49:55Z",
+      "owner": "Public funding records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "847aa3222c453ad7e01c58e3dd56bfe39a85812b8ba828470ad85a8dcc450f23",
+      "consecutive_failures": 5,
+      "unresolved_checks": 7,
+      "search_stage": "alternate_index",
+      "next_action": "Escalate the persistent gap for independent review and check the request ledger.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-21T22:49:55Z",
+      "sources": [
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-18T22:49:56Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-18T22:49:57Z",
+          "status": "checked",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-18T22:49:58Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-18T22:49:59Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-18T22:50:01Z",
+          "status": "checked",
+          "locator": "PDF pages 1–113",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "project-record",
+          "title": "IDB report",
+          "url": "https://cms2.revize.com/revize/mcminnville/Agenda%20Packet%2020260714.pdf?t=202607101736480",
+          "checked_at": "2026-12-18T22:50:04Z",
+          "status": "checked",
+          "locator": "IDB report",
+          "method": "Compare with previously reviewed source bytes",
+          "sha256": "37282794bba6d6a8399b935c0c8ad696b9648a460cb294dec3d837c84a444a0d",
+          "detail": "The source matches the reviewed version. It adds no new evidence of project progress."
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "McMinnville committee agendas, packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/agendas_and_minutes.php",
+          "checked_at": "2026-12-18T22:50:05Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "488a0a9488ba93e3ee667583b33c209c4fd43b4c4956847824a746da3ebc8bc9",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/50404890242/attempts/1",
+      "event": "schedule"
+    },
+    {
+      "id": "grant-linden-site-due-diligence-0007",
+      "sequence": 7,
+      "task_id": "grant-linden-site-due-diligence",
+      "checked_at": "2026-12-18T22:49:55Z",
+      "owner": "Public funding records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "1a122ac6b98ae2d022a9d1eb1e90d3bd540d4eb45ec1ede074de900c3d731d4d",
+      "consecutive_failures": 5,
+      "unresolved_checks": 7,
+      "search_stage": "alternate_index",
+      "next_action": "Escalate the persistent gap for independent review and check the request ledger.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-21T22:49:55Z",
+      "sources": [
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-18T22:49:56Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3b0294366d2acb29029987f7cc9ccce6a286f74c569d26b0e929cfe5cbb4c2eb",
+          "detail": "2 eligible document links matched the link terms; 2 selected."
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/board_of_mayor_and_aldermen_agendas_and_minutes.php",
+          "checked_at": "2026-12-18T22:49:57Z",
+          "status": "checked",
+          "locator": "PDF pages 1–24",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "7abe045f00e3977572a0a3329f98a39cd8789ea0031c19b81ab0b03154855c6d",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "city-minutes",
+          "title": "City board packets and adopted minutes",
+          "url": "https://www.mcminnvilletn.gov/Minutes%2010%2027%202026.pdf",
+          "checked_at": "2026-12-18T22:49:58Z",
+          "status": "checked",
+          "locator": "PDF pages 1–2",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "af830297e8e531db83e919e3c4560f59ab640238fe69546d07a5894274726490",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-18T22:49:59Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "County commission docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-18T22:50:01Z",
+          "status": "checked",
+          "locator": "PDF pages 1–113",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "project-record",
+          "title": "Grantor",
+          "url": "https://www.tn.gov/ecd/news/2024/6/18/governor-lee--commissioner-mcwhorter-announce-15-new-site-development-grant-recipients.html",
+          "checked_at": "2026-12-18T22:49:55Z",
+          "status": "network_error",
+          "locator": "Official source",
+          "method": "HTTPS retrieval",
+          "sha256": null,
+          "detail": "Connection to the official source did not complete."
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "McMinnville committee agendas, packets and minutes",
+          "url": "https://www.mcminnvilletn.gov/city_government/agendas___minutes/agendas_and_minutes.php",
+          "checked_at": "2026-12-18T22:50:05Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "488a0a9488ba93e3ee667583b33c209c4fd43b4c4956847824a746da3ebc8bc9",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/50404890242/attempts/1",
+      "event": "schedule"
     }
   ],
-  "as_of": "2026-12-18T19:30:58Z"
+  "as_of": "2026-12-18T22:49:55Z"
 }
