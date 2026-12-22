@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T19:00:56Z",
+  "checked_at": "2026-12-22T23:34:19Z",
   "next_due": "2026-12-23T00:47:00Z",
-  "trigger": "workflow_dispatch",
-  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51143186924",
+  "trigger": "schedule",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51198885309",
   "attempt": 1,
   "status": "ok",
   "first_scheduled": {
@@ -20,21 +20,21 @@
     },
     {
       "label": "Open States roster · Paul Sherrell",
-      "url": "https://github.com/openstates/people/blob/172bf487e830bf17c488d255e6feee214d2f6489/data/tn/legislature/Paul-Sherrell-3c4af105-7b55-4c00-af88-af574ea05493.yml",
+      "url": "https://github.com/openstates/people/blob/d9fe51608c12683f79e52dd1d8228cea91e01dbc/data/tn/legislature/Paul-Sherrell-3c4af105-7b55-4c00-af88-af574ea05493.yml",
       "status": "ok",
-      "detail": "The published roster matches Paul Sherrell to Tennessee House District 43. Tennessee roster revision dated 2026-10-29."
+      "detail": "The published roster matches Paul Sherrell to Tennessee House District 43. Tennessee roster revision dated 2026-12-22."
     },
     {
       "label": "Open States roster · Janice Bowling",
-      "url": "https://github.com/openstates/people/blob/172bf487e830bf17c488d255e6feee214d2f6489/data/tn/legislature/Janice-Bowling-f48dc5f3-1c31-4654-a6be-1b9d20ecb3b2.yml",
+      "url": "https://github.com/openstates/people/blob/d9fe51608c12683f79e52dd1d8228cea91e01dbc/data/tn/legislature/Janice-Bowling-f48dc5f3-1c31-4654-a6be-1b9d20ecb3b2.yml",
       "status": "ok",
-      "detail": "The published roster matches Janice Bowling to Tennessee Senate District 16. Tennessee roster revision dated 2026-10-29."
+      "detail": "The published roster matches Janice Bowling to Tennessee Senate District 16. Tennessee roster revision dated 2026-12-22."
     },
     {
       "label": "Open States roster · Paul Bailey",
-      "url": "https://github.com/openstates/people/blob/172bf487e830bf17c488d255e6feee214d2f6489/data/tn/legislature/Paul-Bailey-8e49fca4-e0d8-4273-adab-265632163d86.yml",
+      "url": "https://github.com/openstates/people/blob/d9fe51608c12683f79e52dd1d8228cea91e01dbc/data/tn/legislature/Paul-Bailey-8e49fca4-e0d8-4273-adab-265632163d86.yml",
       "status": "ok",
-      "detail": "The published roster matches Paul Bailey to Tennessee Senate District 15. Tennessee roster revision dated 2026-10-29."
+      "detail": "The published roster matches Paul Bailey to Tennessee Senate District 15. Tennessee roster revision dated 2026-12-22."
     }
   ],
   "members": [
@@ -75,5 +75,5 @@
       "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
     }
   },
-  "started_at": "2026-12-22T19:00:54Z"
+  "started_at": "2026-12-22T23:34:16Z"
 }
