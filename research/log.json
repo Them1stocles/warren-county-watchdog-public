@@ -131549,7 +131549,88 @@
         "purpose": "General welfare of McMinnville residents. The ordinance does not specify individual expenses.",
         "authorized_cents": 200000
       }
+    },
+    {
+      "id": "commission-seat-history-0008",
+      "sequence": 8,
+      "task_id": "commission-seat-history",
+      "checked_at": "2026-12-23T07:16:54Z",
+      "owner": "County governance investigator",
+      "status": "candidate_for_review",
+      "summary": "The previously flagged project passage remains available for editorial review. This check found no new matching passage. Some sources could not be fully checked.",
+      "registry_digest": "f9a85575f8b53c4fd1c7f3ae62f0c9435edc74203284b8ffeee89fa1c7586599",
+      "consecutive_failures": 4,
+      "unresolved_checks": 6,
+      "search_stage": "alternate_index",
+      "next_action": "Compare the matching passage with the original record and check contrary evidence. Review the request draft for missing stages and check for earlier replies.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-25T07:16:54Z",
+      "sources": [
+        {
+          "source_id": "commission",
+          "title": "County commission and adopted records",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-23T07:16:55Z",
+          "status": "checked",
+          "locator": "Warren County’s official County Commission page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "commission",
+          "title": "County commission and adopted records",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-23T07:16:56Z",
+          "status": "candidate",
+          "locator": "PDF page 1, 25, 48, 56, 73",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "detail": "This project passage was previously flagged for review. Its checked text is unchanged.",
+          "url_role": "parent_index",
+          "passage_sha256": "1b4301fd456bcb7248953d3b949064467f72b2c6941dd4cec17a21077eaa4da6",
+          "previously_flagged": true
+        },
+        {
+          "source_id": "meetings",
+          "title": "County commission meeting archive",
+          "url": "https://warrencountytn.granicus.com/ViewPublisher.php?view_id=1",
+          "checked_at": "2026-12-23T07:16:57Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Read HTML text · check registered search terms",
+          "sha256": "9099a6f9f2d0a57f8f927a169a3dad0b48f1018ea3358a5aa015128774cc9ff5",
+          "detail": "The required terms did not occur together on the registered web page."
+        },
+        {
+          "source_id": "minute-book-inventory",
+          "title": "State archive inventory for Warren County Clerk minute books",
+          "url": "https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf",
+          "checked_at": "2026-12-23T07:16:57Z",
+          "status": "checked",
+          "locator": "PDF pages 1–20",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "080d63c96d05dbdfe13f5ad80223dbcf9293dd7821933c38e57164af36fb464b",
+          "detail": "The specified terms did not occur together in the checked pages."
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "Warren County Finance reports",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-23T07:16:58Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51274217454/attempts/1",
+      "event": "schedule"
     }
   ],
-  "as_of": "2026-12-23T01:51:01Z"
+  "as_of": "2026-12-23T07:16:54Z"
 }
