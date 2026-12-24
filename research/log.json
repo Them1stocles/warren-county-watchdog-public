@@ -134535,7 +134535,132 @@
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51483018461/attempts/1",
       "event": "workflow_dispatch"
+    },
+    {
+      "id": "grant-county-ledger-0005",
+      "sequence": 5,
+      "task_id": "grant-county-ledger",
+      "checked_at": "2026-12-24T07:27:17Z",
+      "owner": "Public funding records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "738e56d3c5acb2d30dc1083797264d466bf530daf511432681504587d9d5562d",
+      "consecutive_failures": 3,
+      "unresolved_checks": 5,
+      "search_stage": "alternate_index",
+      "next_action": "Escalate the persistent gap for independent review and check the request ledger.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-25T07:27:17Z",
+      "sources": [
+        {
+          "source_id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-24T07:27:17Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-24T07:27:18Z",
+          "status": "checked",
+          "locator": "PDF pages 1–113",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "Warren County Finance reports",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-24T07:27:19Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51535921156/attempts/1",
+      "event": "schedule"
+    },
+    {
+      "id": "grant-schools-0005",
+      "sequence": 5,
+      "task_id": "grant-schools",
+      "checked_at": "2026-12-24T07:27:17Z",
+      "owner": "Public funding records investigator",
+      "status": "partial_coverage",
+      "summary": "Some material was checked. The retrieval or reading limits below leave part of the question open.",
+      "registry_digest": "a4ea41d5a262ded37ce5e92b3998f2aafe55c1806d8810f4926537a4accc1aaa",
+      "consecutive_failures": 3,
+      "unresolved_checks": 5,
+      "search_stage": "alternate_index",
+      "next_action": "Escalate the persistent gap for independent review and check the request ledger.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2026-12-25T07:27:17Z",
+      "sources": [
+        {
+          "source_id": "school-board",
+          "title": "Warren County Schools meeting records",
+          "url": "https://meeting.boeconnect.net/Public/Organization/3213",
+          "checked_at": "2026-12-24T07:27:20Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "7c1b42e6b01043c0ef48399c5a93cc0dc922445bb15c256068e26273c158bdf0",
+          "detail": "0 eligible document links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-24T07:27:17Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "county-docket",
+          "title": "Warren County Commission public docket",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2026-12-24T07:27:18Z",
+          "status": "checked",
+          "locator": "PDF pages 1–113",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "detail": "The specified terms did not occur together in the checked pages.",
+          "url_role": "parent_index"
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "Warren County Finance reports",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2026-12-24T07:27:19Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51535921156/attempts/1",
+      "event": "schedule"
     }
   ],
-  "as_of": "2026-12-24T01:31:25Z"
+  "as_of": "2026-12-24T07:27:17Z"
 }
