@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T07:00:00Z",
-  "next_due": "2026-12-25T12:47:00Z",
-  "trigger": "schedule",
-  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51743735588",
+  "checked_at": "2026-12-25T13:00:46Z",
+  "next_due": "2026-12-25T18:47:00Z",
+  "trigger": "workflow_dispatch",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/51788972921",
   "attempt": 1,
   "status": "ok",
   "first_scheduled": {
@@ -14,9 +14,9 @@
   "sources": [
     {
       "label": "GovBot · Tennessee 115th General Assembly",
-      "url": "https://github.com/govbot-data/tn-115/tree/6e9a2e00fc2d7c860c9997172f7c0dc0b974824d",
+      "url": "https://github.com/govbot-data/tn-115/tree/e0ca3305d1a3524f9cadb7570f86ff9c58503097",
       "status": "ok",
-      "detail": "GA 115 snapshot dated 2026-12-24: 114 bills and resolutions, 0 vote records, 0 without named ballots. Same-chamber sponsor and voter labels are screened for each member. Primary-record review is required for attribution."
+      "detail": "GA 115 snapshot dated 2026-12-25: 114 bills and resolutions, 0 vote records, 0 without named ballots. Same-chamber sponsor and voter labels are screened for each member. Primary-record review is required for attribution."
     },
     {
       "label": "Open States roster · Paul Sherrell",
@@ -75,5 +75,5 @@
       "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
     }
   },
-  "started_at": "2026-12-25T06:59:58Z"
+  "started_at": "2026-12-25T13:00:45Z"
 }
