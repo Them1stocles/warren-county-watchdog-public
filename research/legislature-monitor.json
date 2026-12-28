@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T22:40:16Z",
-  "next_due": "2026-12-28T00:47:00Z",
-  "trigger": "schedule",
-  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/52182606446",
+  "checked_at": "2026-12-28T01:00:46Z",
+  "next_due": "2026-12-28T06:47:00Z",
+  "trigger": "workflow_dispatch",
+  "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/52199035254",
   "attempt": 1,
-  "status": "partial",
+  "status": "ok",
   "first_scheduled": {
     "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/48960390447",
     "checked_at": "2026-12-12T09:56:29Z",
@@ -21,8 +21,8 @@
     {
       "label": "Open States roster · Paul Sherrell",
       "url": "https://github.com/openstates/people/blob/041cd8cb582966758ebcd00bbdf12e7f79e7dae6/data/tn/legislature/Paul-Sherrell-3c4af105-7b55-4c00-af88-af574ea05493.yml",
-      "status": "failed",
-      "detail": "The roster record returned HTTP 503. The seat needs a separate official check. Tennessee roster revision dated 2026-12-23."
+      "status": "ok",
+      "detail": "The published roster matches Paul Sherrell to Tennessee House District 43. Tennessee roster revision dated 2026-12-23."
     },
     {
       "label": "Open States roster · Janice Bowling",
@@ -40,8 +40,8 @@
   "members": [
     {
       "slug": "paul-sherrell",
-      "status": "partial",
-      "summary": "Measures with a matching sponsor label: 1. Measures with a matching voter label: 0. For primary-record review: HB0017. Checked fields match the prior snapshot. The roster record returned HTTP 503. The seat needs a separate official check.",
+      "status": "ok",
+      "summary": "Measures with a matching sponsor label: 1. Measures with a matching voter label: 0. For primary-record review: HB0017. Checked fields match the prior snapshot. The published roster matches Paul Sherrell to Tennessee House District 43. Checked fields match the prior snapshot.",
       "measures": [
         {
           "bill": "HB0017",
@@ -75,5 +75,5 @@
       "paul-bailey": "c91a143826f80616c3518f613cab33f2bb5f28d48509e2df1231568b9fead0a1"
     }
   },
-  "started_at": "2026-12-27T22:40:13Z"
+  "started_at": "2026-12-28T01:00:44Z"
 }
