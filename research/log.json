@@ -188483,7 +188483,90 @@
       "execution": "github_actions",
       "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/53188194862/attempts/1",
       "event": "workflow_dispatch"
+    },
+    {
+      "id": "trace-baseline-8-0009",
+      "sequence": 9,
+      "task_id": "trace-baseline-8",
+      "checked_at": "2027-01-02T07:30:57Z",
+      "owner": "County oversight investigator",
+      "status": "candidate_for_review",
+      "summary": "The previously flagged project passage remains available for editorial review. This check found no new matching passage. Some sources could not be fully checked.",
+      "registry_digest": "772161fe86b466a2849fce14a896c26716418e7e8a22bb83732346dd4796b58b",
+      "consecutive_failures": 7,
+      "unresolved_checks": 9,
+      "search_stage": "alternate_index",
+      "next_action": "Compare the matching passage with the original record and check contrary evidence. Review the request draft for missing stages and check for earlier replies.",
+      "discovery_version": 2,
+      "request_status": "private_draft_suggested",
+      "next_due": "2027-01-05T07:30:57Z",
+      "sources": [
+        {
+          "source_id": "county-levy",
+          "title": "County levy resolution linked by its agency",
+          "url": "https://api.agendas.revize.com/api/meetings/files/4870512e-eb9f-4ef7-9a26-42722748d04e",
+          "checked_at": "2027-01-02T07:30:58Z",
+          "status": "candidate",
+          "locator": "PDF page 1",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "134b9e9cab435979e4c626527162b95eab5370fc381148b7d55eaffb95c2a700",
+          "detail": "This project passage was previously flagged for review. Its checked text is unchanged.",
+          "passage_sha256": "c8594341147ed1f4014283dc77919cde019231a5bb9ba7edb2a4488f925b2c89",
+          "previously_flagged": true
+        },
+        {
+          "source_id": "county-trustee",
+          "title": "County Trustee tax-rate materials",
+          "url": "https://www.warrencountytn.gov/government/new_page/index.php",
+          "checked_at": "2027-01-02T07:30:59Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "c38757a4c90876c78eb28aa23d26756ace137e2f14819ba2503e3897acbd681f",
+          "detail": "0 eligible document links matched the link terms; 0 selected."
+        },
+        {
+          "source_id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2027-01-02T07:31:00Z",
+          "status": "checked",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "3e7131580aa17763ec5861e51d60c2789f8efa29f281410d7774c5cbad70b13f",
+          "detail": "1 eligible document links matched the link terms; 1 selected."
+        },
+        {
+          "source_id": "commission",
+          "title": "Warren County Commission official attachments",
+          "url": "https://www.warrencountytn.gov/government/county_commission/index.php",
+          "checked_at": "2027-01-02T07:31:01Z",
+          "status": "candidate",
+          "locator": "PDF page 52, 61, 63",
+          "method": "PDF text · all search terms on one page",
+          "sha256": "437e68120b153199351135e601bcdb6acc73947813eeebf247bb996e010a6f34",
+          "detail": "This project passage was previously flagged for review. Its checked text is unchanged.",
+          "url_role": "parent_index",
+          "passage_sha256": "b02e714c27294e681a3f2b943a05248421a75aeab5ac1191eaa43d0901165291",
+          "previously_flagged": true
+        },
+        {
+          "source_id": "alternative-index",
+          "title": "Warren County Finance reports",
+          "url": "https://www.warrencountytn.gov/departments/finance_department/index.php",
+          "checked_at": "2027-01-02T07:31:01Z",
+          "status": "limited",
+          "locator": "Official web page",
+          "method": "Official index · inspect registered document links",
+          "sha256": "42a51c7764740cde30f334094b77cef6d44a7e2e0ab686737bb267d815a84516",
+          "detail": "The index returned no eligible linked records in this search. The underlying documents were not checked."
+        }
+      ],
+      "extractor_version": "2026-12-07.2",
+      "execution": "github_actions",
+      "run_url": "https://github.com/Them1stocles/warren-county-watchdog-public/actions/runs/53266479931/attempts/1",
+      "event": "workflow_dispatch"
     }
   ],
-  "as_of": "2027-01-01T19:31:07Z"
+  "as_of": "2027-01-02T07:30:57Z"
 }
